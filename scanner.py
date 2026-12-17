@@ -217,7 +217,6 @@ def resolve_url(url):
             break
 
         try:
-        if    try:
             if r.status_code in (301, 302, 303, 307, 308):
                 loc = r.headers.get("Location", "").strip()
                 if not loc:
