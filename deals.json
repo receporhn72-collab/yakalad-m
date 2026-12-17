@@ -1,6 +1,86 @@
 {
-  "updatedAt": "2026-12-17T19:33:44.920465+00:00",
+  "updatedAt": "2026-12-17T19:35:43.621992+00:00",
   "deals": [
+    {
+      "id": "diğer-xiaomi-robot-vacuum-h50-robot-süpürge",
+      "title": "Xiaomi Robot Vacuum H50 Robot Süpürge",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbr",
+      "image": "",
+      "price": 18499.0,
+      "low180": 18499.0,
+      "avg180": 18499.0,
+      "isLowest180": true,
+      "low60": 18499.0,
+      "avg60": 18499.0,
+      "daysTracked": 1,
+      "history180": [
+        18499.0
+      ],
+      "history60": [
+        18499.0
+      ]
+    },
+    {
+      "id": "trendyol-trendgar-kahve-ve-bej-2li-dik",
+      "title": "Trendgar Kahve Ve Bej 2Li Dik Yakalı Yarım Fermuarlı Oversize Ünisex Sweatshirt",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbt",
+      "image": "https://cdn4.telesco.pe/file/KJ1nQRBrwwQAmtAtNRBdUb3cY3Mo18PZoFtmlvD1cCNMhy9KPYlTB-c2LLJWg2VQnrhVhChLiQuvRUZxex2r7kT0Vg5MSwOooNdmpahHpjWa0Xk1OxAraoC-L9-1djDEDD71HaoUaiBnTW72mSh9nRGhtqMggRnao6X-d8NYQcHQArVarPkzGAmu4UNyYc0GLWz_gpCbQX87OqjAV4OjShFvOwcjMFXkRTicjQC677GgywDvITh0BkNLa_YRjrkH-7lAX2jOU8U-2Uk50YVgdUYRBr37fbQM-r_OIWypeR9MhsKGTldLCEDJ9nWRq0bQsbNi06uTbT0fm9loV2xbfA.jpg",
+      "price": 541.0,
+      "low180": 541.0,
+      "avg180": 541.0,
+      "isLowest180": true,
+      "low60": 541.0,
+      "avg60": 541.0,
+      "daysTracked": 1,
+      "history180": [
+        541.0
+      ],
+      "history60": [
+        541.0
+      ]
+    },
+    {
+      "id": "hepsiburada-philips-lumea-9900-serisi-brı951-03",
+      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma Cihazı Pembe Skinaı Özellikli Kablosuz Ku",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbv",
+      "image": "https://cdn4.telesco.pe/file/mC75lFAAxFKw4j65aVvkknO61m-JcLr64Q_ajg2Xw3XxofrnrYyebSmNu9Ht481QQs-AXYFQuCQ3LasG1AdeNo-i9PdxPaqrJTbcZuyse_svx5gm9domMkHA9-yTkuz1J4nY_dTyK_GcBRCjxkW8_2AS2Ex7THBEDxo_ZUAhDarL0nPVONuP5s5G9zwOUXG--_TRMW1tXK6QOLYUD0a8IkHU8E34d3ymhIwCQ5M6ZC12xJtqhAZ8CtD4iTz2zWr3YwNWzKW9d4QNmGmby_IFqAjnDC5yeZA9ciX6Rm8Pu6EFW-BE1OAiaAj_b_6a06b5-3XYSOEyHfQWsd3yWpj8wQ.jpg",
+      "price": 15999.0,
+      "low180": 15999.0,
+      "avg180": 15999.0,
+      "isLowest180": true,
+      "low60": 15999.0,
+      "avg60": 15999.0,
+      "daysTracked": 1,
+      "history180": [
+        15999.0
+      ],
+      "history60": [
+        15999.0
+      ]
+    },
+    {
+      "id": "amazon-stanley-iceflow",
+      "title": "Stanley Iceflow",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbC",
+      "image": "https://cdn4.telesco.pe/file/JY3BzBreqUSuuyFphHHp0QP0mCZyhwzTp8-OfGVE3lAnvrCoBu_ZzJGyV-yyNXoOFxzLZuZhCnJ7WT6TsyHByQhs5LjHATcQvLWvwms4vJkneBXJ6Kx19gMPbycdJG0ttL48m3CnTKhHOkVcPIEoVnegq3Mj_ybMKTjqxUooomSkjLSWnYWOjYLYZjIeiUpjy09KMlYQVkJoEGl_9m2-jewTyXngggADUtWBfevZwY84AWfZOtQh0W4UbS_SMQqVkhdfQBasAPL71Cfb3HoLTizuaFBlywAQkPQXHfh1ygKJBPLzDrCDHJ9qGRZ8y36p-ym201WnGFlqZ5R5COTScQ.jpg",
+      "price": 1399.0,
+      "low180": 1399.0,
+      "avg180": 1399.0,
+      "isLowest180": true,
+      "low60": 1399.0,
+      "avg60": 1399.0,
+      "daysTracked": 1,
+      "history180": [
+        1399.0
+      ],
+      "history60": [
+        1399.0
+      ]
+    },
     {
       "id": "hepsiburada-prokitchen-3-lü-döküm-granit-sahan",
       "title": "prokitchen 3'lü Döküm Granit Sahan Seti-Tava-Yanmaz Yapışmaz Omlet Seti",
@@ -19,6 +99,46 @@
       ],
       "history60": [
         436.0
+      ]
+    },
+    {
+      "id": "hepsiburada-samsung-vc07r302mvp-tr-toz-torbasız-elektrikli",
+      "title": "Samsung Vc07R302Mvp/Tr Toz Torbasız Elektrikli Süpürge, Mor",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbP",
+      "image": "https://cdn4.telesco.pe/file/rHYBj0fdqjfuWf2LO2KuVySk8y6hKcIMfmuQmjbSzikigesNNHdv-StHgvicdBi2PDYtorXuOI-3-gbwydhEGCUON_-NGTOswcVIGkJ8FDxIfKvTPwlIuyN3TWoVwb2gVRP5xpyfR8PWhEuQxN0XgfnkSlz9l34l4QXXDNTdoU2mSrA98yw_cVx7IsvTHxm9FU4soxEsUrGcsExfQMbv8BKpcfKpuqLNGmb2yoM8k4CU7UzVy1Ux1mzl3E8_ujIsCTnhTqvXOoMmg4hoo_5PdR_raCTBU_v2y_kh-T9qKKTWouaCbnwfnRl5vy2Z2lMAwR-MbcGnYcM1Ws8R9MykCQ.jpg",
+      "price": 3799.0,
+      "low180": 3799.0,
+      "avg180": 3799.0,
+      "isLowest180": true,
+      "low60": 3799.0,
+      "avg60": 3799.0,
+      "daysTracked": 1,
+      "history180": [
+        3799.0
+      ],
+      "history60": [
+        3799.0
+      ]
+    },
+    {
+      "id": "hepsiburada-marateks-granit-döküm-izgara-tavası-çift",
+      "title": "Marateks Granit Döküm Izgara Tavası Çift Taraflı Tava 34 Cm Bulaşık Makinesinde Yıkanabili",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbS",
+      "image": "https://cdn4.telesco.pe/file/oxa4S6rxmKna7rZH1KU6EwwbPj3Lb4oOCvwiNW6sCs-QyzOtV3muJCF1FN3msDm7dpMsGisFKAPd-u9DhC_wyEUNFotxHPIHC4_Qs-wKJ2yL6dcSIJbaqvYkAWmp1WVVkDfUwx_th7DoT0YfUYQBfKNncr5bECkhBjMa5ei7zVqCYl5v7gniZX4OZtr0x32zRBu7O4XH4sj7KNz1aUBTUaS60iFXgNQAqdc6YeFlhVyTRF5KFv8rbNRO0DxocPVP7zp1p86d2J65xZUiQWRGVV-B1cu5PCuUNLRIfkznF_hy7dnYkUKh31ejStyCs-FFaQXgM0KAdxVjtEY6kaDSaw.jpg",
+      "price": 377.0,
+      "low180": 377.0,
+      "avg180": 377.0,
+      "isLowest180": true,
+      "low60": 377.0,
+      "avg60": 377.0,
+      "daysTracked": 1,
+      "history180": [
+        377.0
+      ],
+      "history60": [
+        377.0
       ]
     },
     {
@@ -79,6 +199,186 @@
       ],
       "history60": [
         151.0
+      ]
+    },
+    {
+      "id": "hepsiburada-loobex-şarjlı-beyaz-gürültü-cihazı-ve",
+      "title": "Loobex Şarjlı Beyaz Gürültü Cihazı Ve Uyku Arkadaşı - Anne Kalp Atışı Kayıtlı, 20 Sesli, G",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnb8",
+      "image": "https://cdn4.telesco.pe/file/aczXm8FIzI_imQgnG94LPIAbrzTeaqFIrV5vbGApsgiqGiZwywehUSKy1kC2batuVNkCqSh77z7x12TIx4FYNQBe8fzH4F5Q9m6tuMiIb8bubrzKbIiAzWtyhOAJcOc7LNrlnqGzXKIkT5LYHnlV-r1BXGJenxn4mBBXzI_wNFubHwkWRAA29dr1EfLb-dtUR1SQDtNbt14vTgylDvYFz-MyNWALn5cvsTuMvTReSlpFYU22KNmrc-amkrKgzFiApqzhsVQ8Ef1C5uIiCHptS3OZN622ytaLaQgga3ZBBSlEd2lRZISvS9lRP0v1OPwc_83jUKDgJ7AKmxkEoToBCg.jpg",
+      "price": 989.0,
+      "low180": 989.0,
+      "avg180": 989.0,
+      "isLowest180": true,
+      "low60": 989.0,
+      "avg60": 989.0,
+      "daysTracked": 1,
+      "history180": [
+        989.0
+      ],
+      "history60": [
+        989.0
+      ]
+    },
+    {
+      "id": "hepsiburada-aptamil-4-prebiyotikli-çocuk-devam-sütü",
+      "title": "Aptamil 4 Prebiyotikli Çocuk Devam Sütü 800 Gr",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnca",
+      "image": "https://cdn4.telesco.pe/file/AIe9W_mz1aU6A1AFe_BxiJ3kTNqIqKOUbKl7q263CZyDyPV6BjRXq001rlMVtt1JXbhrcVldg-QH_xm6I2OMqpVQCjQ_wsbjZkh7GJrZqZOBfdAM-xi53B7i-_M-wKQfB_8PdOICRVcaXgrG1sfTvYJhjV3tcreetL8uGKcZpn5Vbu3Q-vXC0QhpotcPxkUIpIwM08f4WcL-Rze2LtI9fuq6yNRC1Yp6P9k2JrOy78TSpimCLfL16rmrTXMwyaW_M3qHfTcidFRCfQOGy6a1TIaaJduvMg-hSHVyQ5gG0zi6aFTOYhJ9uvJZPCtCo7i63H0AoBi7P_ixSXBlpkWNUQ.jpg",
+      "price": 1349.0,
+      "low180": 1349.0,
+      "avg180": 1349.0,
+      "isLowest180": true,
+      "low60": 1349.0,
+      "avg60": 1349.0,
+      "daysTracked": 1,
+      "history180": [
+        1349.0
+      ],
+      "history60": [
+        1349.0
+      ]
+    },
+    {
+      "id": "hepsiburada-vienev-32-li-peggy-saklama-kabı",
+      "title": "Vienev 32'Li Peggy Saklama Kabı Seti 8X(1,75 1,2 0,55 0,8 Lt) Serigrafi Etiketli",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncf",
+      "image": "https://cdn4.telesco.pe/file/OuxXVRBdSShjS3Vji5NTK_1X-Ia4UOwPblXkaaFCa2qeg_cxW2GI47dqAZIHr8kOD0_Emxai9niZe6yihwSL1vTfSvMObMbAuOLEKBUEAgOjjgWEXwwYErqW3nhTxU2MCzcn8M_chVuH0rZwA1qdN3iJ2rtUrGyEkSwBX14-MrDAqiFJTLg_fWEuxSTnqUhbkWLPEOpTK35kawcSmXsuP8z17nO7mpzidCVWI-c1s58M8rlMqHJijNBMnVdEZbw6zaIWdjpX669CvMZLm44J8nVcF3XEu3BgbRQX22q8BPvsGfBdumNj1P2YFhdMrey8PCY_6jmlenMLeuUx9kUXHQ.jpg",
+      "price": 352.0,
+      "low180": 352.0,
+      "avg180": 352.0,
+      "isLowest180": true,
+      "low60": 352.0,
+      "avg60": 352.0,
+      "daysTracked": 1,
+      "history180": [
+        352.0
+      ],
+      "history60": [
+        352.0
+      ]
+    },
+    {
+      "id": "trendyol-belfit-şardonlu-kalın-kışlık-i-çi",
+      "title": "Belfit Şardonlu Kalın Kışlık İçi Polarlı Yüksek Bel Toparlayıcı Tayt",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnci",
+      "image": "https://cdn4.telesco.pe/file/o8Ux16Nolo7UeYlNiHtLIEgxAZqnMoZgcaauZK33AAIAt2xLdl6j_2AbPdoAsQDsa5i9efOoEVZoOPOj32r9GnLx1jA-NROKss5k3zDTorXHFIfMolv_rUUaIjxB3iLl1X5w0LD0X7J2816bp61OuwsJNVovhPtaNAU4fOBdgfJSA6DZlbA7scTnUbMMJg-MocIG0Zqk-uO1FpbXdri_1h8BlACgTOwA6aka8PeIxyTyT7mZyGkQ0iAU1gl3rO5rJsRtpCP3hsflY8au_mWoPmhSH8xyjXn5pYGWWyRwzQ7d6PAjPBkY3cRZC9lkq9ai8JTmePJoU3nCE7ZWIuygqw.jpg",
+      "price": 84.0,
+      "low180": 84.0,
+      "avg180": 84.0,
+      "isLowest180": true,
+      "low60": 84.0,
+      "avg60": 84.0,
+      "daysTracked": 1,
+      "history180": [
+        84.0
+      ],
+      "history60": [
+        84.0
+      ]
+    },
+    {
+      "id": "trendyol-k-kozz-style-kırçıllı-bej-selanik",
+      "title": "K Kozz Style Kırçıllı Bej Selanik Triko Zr Model Bluz Pantolon Takım",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncp",
+      "image": "https://cdn4.telesco.pe/file/f3LBbs8ARllv_FtzpzJUYhJdf-89Iuo5Cr0BG47kUmuhK3mdf5IHoUm41jn5_AFa2BxxVdzXmPIK0nTbKGTLf-1YW2SbyjYidh-wYrCtJVhpZMaXF0BM-R52wwm6RxMlSbgR45jCQmmxugdrdMKWYSbmdPAl71Ok2VGE_deR8rL9ieGJihf3gWo0I1NFef-GEWQEDjQsOeBVrfPnDzm3RBLfQhWTsmDv1zXgl3ZJQC0dgYdBdWGyyxcFZRusyB7Y0sGkwYG396rGYsg4jGSlSxGyaBaapAJuwodx0a8VLEY2QCqddkleYi_XTU2gH1OT-I5ezmJfyT3hIfLtvZXmGw.jpg",
+      "price": 545.0,
+      "low180": 545.0,
+      "avg180": 545.0,
+      "isLowest180": true,
+      "low60": 545.0,
+      "avg60": 545.0,
+      "daysTracked": 1,
+      "history180": [
+        545.0
+      ],
+      "history60": [
+        545.0
+      ]
+    },
+    {
+      "id": "trendyol-farmanow-omega-3-balık-yağı-çinko",
+      "title": "Farmanow Omega 3 Balık Yağı - Çinko - Demir - C Vitamini Epa Dha 30 Gummies",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncq",
+      "image": "https://cdn4.telesco.pe/file/m6ynml9udZ47Y51sIgx11OAdPwFn9Ltb5Tu6zr8an-XeNggufEhaIyRPYSw4Af0CZ5P1pnUQQ1XVTbgZ5gsf8Vy8mZUbOfvGJK9tWH30indByyYgqUs8sw59GXUJwXkdtcDEeB3X_CvhsMqiEF5ua6JpeKPwL9Ju2pxT0typXpPE40gMQQdpXIsoD0RsFC5PI8k_V9rMkjdy5t6LNlafBVtyv1yq0aQ-rBasXhpVC7ex7mLIyGiMSXoqJuZOXzYnMR6kODUG-j4bdJ0KT_b884rAZWgho_FxThCEH6DOY6_Z81vi71kfIOFCMSWdA9s-FtLF2b0_v8n16w8VA8EhCg.jpg",
+      "price": 197.0,
+      "low180": 197.0,
+      "avg180": 197.0,
+      "isLowest180": true,
+      "low60": 197.0,
+      "avg60": 197.0,
+      "daysTracked": 1,
+      "history180": [
+        197.0
+      ],
+      "history60": [
+        197.0
+      ]
+    },
+    {
+      "id": "amazon-fissler-vitaquick-premium-düdüklü-tencere-buhar",
+      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnct",
+      "image": "https://cdn4.telesco.pe/file/FXL8jJpgPF9o08cuxZluOyq-04vSaz6mmanOs32cq9jhBS3N2wh-qMZ3tO5Lb9wMbXmBcxCC-tR52JdLj-hkP2_jpZhbcZ9uWng0iIzCl2DAQuD_I5NHhLfuWbMAjOqOVQThptIpyDlAxRF-lswQXelCleJ5sB8V7_iR7uTfSIg059KEhuCLG1_wKo3rkipqNXsXzvdVnyUAash1qvBh2KxyWL0iNbsXvfBDDvLa_AnkUzyW3M3pfjxexqKvnEpitPPEp_vXhKdIsRAo1ti4tz9YthRZIkgmOuQREG12few03WqgQ8qihO-1ZTExOFfPamtgCbhgIQncgD-PLKaYGQ.jpg",
+      "price": 11499.0,
+      "low180": 11499.0,
+      "avg180": 11499.0,
+      "isLowest180": true,
+      "low60": 11499.0,
+      "avg60": 11499.0,
+      "daysTracked": 1,
+      "history180": [
+        11499.0
+      ],
+      "history60": [
+        11499.0
+      ]
+    },
+    {
+      "id": "hepsiburada-mom-s-natural-foods-3-lü",
+      "title": "Mom's Natural Foods 3'Lü Granola Kakao 280 G / Y.mer 280 G / Çilek 280",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncu",
+      "image": "https://cdn4.telesco.pe/file/CQRcyUkyTGQb0rpBJhRgkwFK4ZkzeQ7Sa-fE-kEMyZhvoyUfJ5badM3e39zZz8nhBr5kqKFF4GsBvPnLL9zgafsQBCEuqiXsVDm2UJSkM9YLOjabfc8sF9cyi9u5M9ifQE6BA1PUxwD_dMEeLSyYc68FAp9c3e21E5WJy4V6Ero0D1KTWmsrcykDAJUrYT49dBBIqTS3RZXYB6kVgcFOb8qoyDI2OqT9mUZ4TDFCfEcyK-jEqbx-3NxDo1InMi19iTuuOH_d2bxNnZWUfKC7ewFYFvYtltYd-2aPzkWD5K80-m0SrsjeQdrktba3INj64uB8sMsczQeR563ZbySLxQ.jpg",
+      "price": 401.0,
+      "low180": 401.0,
+      "avg180": 401.0,
+      "isLowest180": true,
+      "low60": 401.0,
+      "avg60": 401.0,
+      "daysTracked": 1,
+      "history180": [
+        401.0
+      ],
+      "history60": [
+        401.0
+      ]
+    },
+    {
+      "id": "diğer-shark-powerdetect-speed-clean-and-empty",
+      "title": "Shark Powerdetect Speed Clean And Empty Auto Empty Sistemli Pet Başlıklı Şarjlı Dikey Süpü",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncv",
+      "image": "https://cdn4.telesco.pe/file/ESo19wd9mBJDXc848FnFZSjnWA5hXlqT4jNtCNL4WqPIsqQJa3t9SxH3nneFiHlS_lcR6L1hECjtD1HGDTpcorMmFYgue7MmB7fsHk6Qqf_tpRlNQJB5zcoLVx0AIdZ3wxdhA5Mog9LCXvLS_RhM1gxsWWLkj853ZwpYpl3tHMR_UU9Fs3dJr7OYGVpAbKWV6xsaxol6Bu7Csmb3h75CaKM1eNoCNsfU__Mt6A5SvKZEAMTCxU78BiSeKTduvEouPCFmilA_EFRuBuQphn1-T7lREvMu7tL-pfIMfKJb8BjRuB1Xnabr7YrSwSp0HJTsdvrwIYWQ5KpZ6nV5gqxfeQ.jpg",
+      "price": 29999.0,
+      "low180": 29999.0,
+      "avg180": 29999.0,
+      "isLowest180": true,
+      "low60": 29999.0,
+      "avg60": 29999.0,
+      "daysTracked": 1,
+      "history180": [
+        29999.0
+      ],
+      "history60": [
+        29999.0
       ]
     },
     {
@@ -485,7 +785,7 @@
       "id": "amazon-1-litre-soda-10-8",
       "title": "1 litre soda 10,8₺",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DNNQBRJJ?btn_type=ss&btn_ref=srctok-6326ed37ad18f528",
+      "url": "https://www.amazon.com.tr/dp/B0DNNQBRJJ?btn_type=ss&btn_ref=srctok-18d3dab6173d3ab0",
       "image": "https://cdn4.telesco.pe/file/OZaJJ-BloRl8gWgeblmja8tRM6A6hqSYYKKVNzfp9-VjcoVwIUCeUobndQEmqUN4WGBu-PL40UMc_fszb5xIFefL3gbTjDy88zi5txeJRiBPFitwrm3fH2YK2BU5gMBp23qPYUMXVWjCZXc4COvmZFV_Nr1v1GyxkDED4xOixkbKOjChmjdcAPQ78NjKfyawskMsn4GRZbKdkdC0gAadE17NcUAsk36IduiZQUTG6D3cBNyyiPZD3gfF1uVsDmhQrDwc_6muRaAHouN0969ZHrNBCWLhgYm9Sm7waIlbIj7bsqxMC-chNrVJB4GH8P3THEyJVdCOh0dgOxbv1PWJ7g.jpg",
       "price": 10.8,
       "low180": 10.8,
@@ -505,7 +805,7 @@
       "id": "amazon-",
       "title": "🔥",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DXFDZ8QY/ref=cm_sw_r_as_gl_api_gl_i_dl_8V7YS3YW4BJ2F1F6ZR2A?btn_type=ss&btn_ref=srctok-66d1ae2ccacc9d74",
+      "url": "https://www.amazon.com.tr/dp/B0DXFDZ8QY/ref=cm_sw_r_as_gl_api_gl_i_dl_8V7YS3YW4BJ2F1F6ZR2A?btn_type=ss&btn_ref=srctok-4f8799369b7facd9",
       "image": "https://cdn4.telesco.pe/file/ntv-ldvTdlxKoogCSKTtzWxhNO4kwUmfX4WOtVJanwLn4n2kVUjj5SfrfTZ1jKUdBU_NBRKTDStT-bL-v4bOxjw4DIj9-HbbXo33hdVXkz8cw9GSW4_hkhlDZiNT8vyQ7oJ5ToWx6AMwHABzR8UqQoBacZOLG7PmpP7Nauyr6nwFsg8_4YGaJkDERMecYQJOuCoPYtMATgMRzQFse3lzNINHTQt0FRCdRIHm7ROMsDBiS7bI1vXs5IHop4b6ElsjmBrjJuaoqEskvkaRZlqNvnsceet3ZMHtkNVhqhTITfAYtzHjY2oPgtxsl457XPp6O_29oaZaZRWVdhWRBKJa1w.jpg",
       "price": 11499.0,
       "low180": 11499.0,
@@ -822,6 +1122,26 @@
       ]
     },
     {
+      "id": "trendyol-og-natural-organik-kayısı-püresi-100",
+      "title": "Og Natural Organik Kayısı Püresi 100 Gr",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncw",
+      "image": "https://cdn4.telesco.pe/file/OXJk9pQr73UU7sPSRMNxdBezQy2C-oa0QsQ5k7-c09O14LmdMEKTNygGq5599Rc6RzKLHLnotEt9Jm2B2g9O9csDmZwRr_FFUztgEb8vnUoBQCSeKMJFNKMFAzRfPAgoc_X_GZNjCzzT-ORCgewQQD_rywbFadM2ZSug0FC2We2dTOTvYochhXVCgdTLH3pUBwBRh4W7Fqg0uczc_Ul3XOhcKeDFpIB26U9wMZHsmHhlCztRPGkZwrQ_BUaIyPACmo53pUw6VWH5e7KEhugCUAPoie56aV4u1yNMhIH_1domhBRSl_40QMJa9AEf5eUwvYSKGdS40sgUPiS1VSf7qw.jpg",
+      "price": 70.0,
+      "low180": 70.0,
+      "avg180": 70.0,
+      "isLowest180": true,
+      "low60": 70.0,
+      "avg60": 70.0,
+      "daysTracked": 1,
+      "history180": [
+        70.0
+      ],
+      "history60": [
+        70.0
+      ]
+    },
+    {
       "id": "n11-",
       "title": "🔥",
       "store": "n11",
@@ -879,6 +1199,386 @@
       ],
       "history60": [
         259.0
+      ]
+    },
+    {
+      "id": "zxro-trendgar-kahve-ve-bej-2li-dik",
+      "title": "Trendgar Kahve Ve Bej 2Li Dik Yakalı Yarım Fermuarlı Oversize Ünisex Sweatshirt",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbt",
+      "image": "https://cdn4.telesco.pe/file/KJ1nQRBrwwQAmtAtNRBdUb3cY3Mo18PZoFtmlvD1cCNMhy9KPYlTB-c2LLJWg2VQnrhVhChLiQuvRUZxex2r7kT0Vg5MSwOooNdmpahHpjWa0Xk1OxAraoC-L9-1djDEDD71HaoUaiBnTW72mSh9nRGhtqMggRnao6X-d8NYQcHQArVarPkzGAmu4UNyYc0GLWz_gpCbQX87OqjAV4OjShFvOwcjMFXkRTicjQC677GgywDvITh0BkNLa_YRjrkH-7lAX2jOU8U-2Uk50YVgdUYRBr37fbQM-r_OIWypeR9MhsKGTldLCEDJ9nWRq0bQsbNi06uTbT0fm9loV2xbfA.jpg",
+      "price": 541.0,
+      "low180": 541.0,
+      "avg180": 541.0,
+      "isLowest180": true,
+      "low60": 541.0,
+      "avg60": 541.0,
+      "daysTracked": 1,
+      "history180": [
+        541.0
+      ],
+      "history60": [
+        541.0
+      ]
+    },
+    {
+      "id": "zxro-philips-lumea-9900-serisi-brı951-03",
+      "title": "Philips Lumea 9900 Serisi Brı951/03 Ipl Tüy Alma Cihazı Pembe Skinaı Özellikli Kablosuz Ku",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbv",
+      "image": "https://cdn4.telesco.pe/file/mC75lFAAxFKw4j65aVvkknO61m-JcLr64Q_ajg2Xw3XxofrnrYyebSmNu9Ht481QQs-AXYFQuCQ3LasG1AdeNo-i9PdxPaqrJTbcZuyse_svx5gm9domMkHA9-yTkuz1J4nY_dTyK_GcBRCjxkW8_2AS2Ex7THBEDxo_ZUAhDarL0nPVONuP5s5G9zwOUXG--_TRMW1tXK6QOLYUD0a8IkHU8E34d3ymhIwCQ5M6ZC12xJtqhAZ8CtD4iTz2zWr3YwNWzKW9d4QNmGmby_IFqAjnDC5yeZA9ciX6Rm8Pu6EFW-BE1OAiaAj_b_6a06b5-3XYSOEyHfQWsd3yWpj8wQ.jpg",
+      "price": 15999.0,
+      "low180": 15999.0,
+      "avg180": 15999.0,
+      "isLowest180": true,
+      "low60": 15999.0,
+      "avg60": 15999.0,
+      "daysTracked": 1,
+      "history180": [
+        15999.0
+      ],
+      "history60": [
+        15999.0
+      ]
+    },
+    {
+      "id": "zxro-stanley-iceflow",
+      "title": "Stanley Iceflow",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbC",
+      "image": "https://cdn4.telesco.pe/file/JY3BzBreqUSuuyFphHHp0QP0mCZyhwzTp8-OfGVE3lAnvrCoBu_ZzJGyV-yyNXoOFxzLZuZhCnJ7WT6TsyHByQhs5LjHATcQvLWvwms4vJkneBXJ6Kx19gMPbycdJG0ttL48m3CnTKhHOkVcPIEoVnegq3Mj_ybMKTjqxUooomSkjLSWnYWOjYLYZjIeiUpjy09KMlYQVkJoEGl_9m2-jewTyXngggADUtWBfevZwY84AWfZOtQh0W4UbS_SMQqVkhdfQBasAPL71Cfb3HoLTizuaFBlywAQkPQXHfh1ygKJBPLzDrCDHJ9qGRZ8y36p-ym201WnGFlqZ5R5COTScQ.jpg",
+      "price": 1399.0,
+      "low180": 1399.0,
+      "avg180": 1399.0,
+      "isLowest180": true,
+      "low60": 1399.0,
+      "avg60": 1399.0,
+      "daysTracked": 1,
+      "history180": [
+        1399.0
+      ],
+      "history60": [
+        1399.0
+      ]
+    },
+    {
+      "id": "zxro-prokitchen-3-lü-döküm-granit-sahan",
+      "title": "Prokitchen 3'Lü Döküm Granit Sahan Seti-Tava-Yanmaz Yapışmaz Omlet Seti",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbO",
+      "image": "https://cdn4.telesco.pe/file/kbsO8UjJFkILAdqAqCbn69nugBlffCGqgThRkBbsveXRYtQPTXJyauFq6Xz9HogR8o2ENKQ2r5b13LIFpCHvvZkR_-WFmoNJ9Rcgl3DUwEZdSHkSliTfbDEC4Wi9Mp_--mhsjP-bIGY7ZdwIn5W1HgKgJHztsguQksSSdCGTRIrOd3OS_42Tg1vRQWWar1VaB6U2C5R_uJzh9q3ZqiB8rlylB_RsrCBeOBqWKepszyDW3lFr-42_Fl51uL0oV8KjPqm1iU1_QBVHtXoEOdaR9UNJnGHdngzsaxYS7h2QWCA7bt3UVggOKEFBv2IXz7vQvog1ZldGo7qbCxys6K8veA.jpg",
+      "price": 436.0,
+      "low180": 436.0,
+      "avg180": 436.0,
+      "isLowest180": true,
+      "low60": 436.0,
+      "avg60": 436.0,
+      "daysTracked": 1,
+      "history180": [
+        436.0
+      ],
+      "history60": [
+        436.0
+      ]
+    },
+    {
+      "id": "zxro-samsung-vc07r302mvp-tr-toz-torbasız-elektrikli",
+      "title": "Samsung Vc07R302Mvp/Tr Toz Torbasız Elektrikli Süpürge, Mor",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbP",
+      "image": "https://cdn4.telesco.pe/file/rHYBj0fdqjfuWf2LO2KuVySk8y6hKcIMfmuQmjbSzikigesNNHdv-StHgvicdBi2PDYtorXuOI-3-gbwydhEGCUON_-NGTOswcVIGkJ8FDxIfKvTPwlIuyN3TWoVwb2gVRP5xpyfR8PWhEuQxN0XgfnkSlz9l34l4QXXDNTdoU2mSrA98yw_cVx7IsvTHxm9FU4soxEsUrGcsExfQMbv8BKpcfKpuqLNGmb2yoM8k4CU7UzVy1Ux1mzl3E8_ujIsCTnhTqvXOoMmg4hoo_5PdR_raCTBU_v2y_kh-T9qKKTWouaCbnwfnRl5vy2Z2lMAwR-MbcGnYcM1Ws8R9MykCQ.jpg",
+      "price": 3799.0,
+      "low180": 3799.0,
+      "avg180": 3799.0,
+      "isLowest180": true,
+      "low60": 3799.0,
+      "avg60": 3799.0,
+      "daysTracked": 1,
+      "history180": [
+        3799.0
+      ],
+      "history60": [
+        3799.0
+      ]
+    },
+    {
+      "id": "zxro-marateks-granit-döküm-izgara-tavası-çift",
+      "title": "Marateks Granit Döküm Izgara Tavası Çift Taraflı Tava 34 Cm Bulaşık Makinesinde Yıkanabili",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbS",
+      "image": "https://cdn4.telesco.pe/file/oxa4S6rxmKna7rZH1KU6EwwbPj3Lb4oOCvwiNW6sCs-QyzOtV3muJCF1FN3msDm7dpMsGisFKAPd-u9DhC_wyEUNFotxHPIHC4_Qs-wKJ2yL6dcSIJbaqvYkAWmp1WVVkDfUwx_th7DoT0YfUYQBfKNncr5bECkhBjMa5ei7zVqCYl5v7gniZX4OZtr0x32zRBu7O4XH4sj7KNz1aUBTUaS60iFXgNQAqdc6YeFlhVyTRF5KFv8rbNRO0DxocPVP7zp1p86d2J65xZUiQWRGVV-B1cu5PCuUNLRIfkznF_hy7dnYkUKh31ejStyCs-FFaQXgM0KAdxVjtEY6kaDSaw.jpg",
+      "price": 377.0,
+      "low180": 377.0,
+      "avg180": 377.0,
+      "isLowest180": true,
+      "low60": 377.0,
+      "avg60": 377.0,
+      "daysTracked": 1,
+      "history180": [
+        377.0
+      ],
+      "history60": [
+        377.0
+      ]
+    },
+    {
+      "id": "zxro-solo-dekoratif-asılabilir-kağıt-havlu",
+      "title": "Solo Dekoratif Asılabilir Kağıt Havlu",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnbZ",
+      "image": "https://cdn4.telesco.pe/file/p9TH8iBHwkIYmpTF9Prqs0_W4TbDc0NFkE7YGGK_HbxhNmEjNfAnQYwn1oB91b3oZJQdofaUl-AbZTd7AW4iZVqSvNKLj9WxCWff7LesVzj-L5Nax5IkD0jTn9iW-s2qKjKUdNKzcvmzT15GlDBQfB-x9LxuKAEu9OS8tbuB8e_GTmcZTkFZsm8ZDXZ-DVxYJbvVnuNQG5Jn8fro2Pfac43Nhlg7Erbzp2EQHeUko45eKvNb4OlnsMD8QvgsjlTBwS9hPsNHxc5XXkgNZYacASTTSs4AVsn4yatgnGdSqdgHmhYWa2mfKUPh9gy91OJRhlpm78uo2h7qYXEYk5kAnA.jpg",
+      "price": 218.0,
+      "low180": 218.0,
+      "avg180": 218.0,
+      "isLowest180": true,
+      "low60": 218.0,
+      "avg60": 218.0,
+      "daysTracked": 1,
+      "history180": [
+        218.0
+      ],
+      "history60": [
+        218.0
+      ]
+    },
+    {
+      "id": "zxro-philips-500-serisi-hava-temizleyici-25",
+      "title": "Philips 500 Serisi Hava Temizleyici, 25 M², Hepa Nanoprotect Filtre, Aromaterapi, Uyku Mod",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnb0",
+      "image": "https://cdn4.telesco.pe/file/fFhj0WZvFQ-PJlZvUe57uhzOsGO_OOEeyCrQftkr-HreeFj5QpPe2fmj5ulM-N4veN4HZXon5HcfJWa_Tc3HNf7ZDlkG9vdq7WZxlzIqrLgHMpiVJ9wY0p5xa1bNkNYKR4qcTkH0h-cqxL1j99wNJTr2y9emutaPLq0yawJqfVRAW9c77knlHTycA5CqsR8MjJIzhLPEsp6w15sa8uQjuipVK_qdy7UilnTI3aeJoHkhyUmVkMOiNpfe8Vizuc3YuFRPGADmPQ7EGkF5V9GI74ad9_hrlnMjdwlFd8DjluZXHQkBBFspHE3PUFdmQZjgqkHztGe5GN_ynqNMS6GalA.jpg",
+      "price": 3599.0,
+      "low180": 3599.0,
+      "avg180": 3599.0,
+      "isLowest180": true,
+      "low60": 3599.0,
+      "avg60": 3599.0,
+      "daysTracked": 1,
+      "history180": [
+        3599.0
+      ],
+      "history60": [
+        3599.0
+      ]
+    },
+    {
+      "id": "zxro-kahve-dünyası-lavi-sütlü-antep-fıstıklı",
+      "title": "Kahve Dünyası Lavi Sütlü Antep Fıstıklı Çikolata 300 G",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnb4",
+      "image": "https://cdn4.telesco.pe/file/Zd9Z6cqdNsdZMM8Nf5bC6dJjXaWxyR9FFYddLS6v6quzjEjvxpxuD1Y5bCENK0kNOPMOlmL5_yNVdjlmH_42TSrEFFNfZDWAEKR_KhdISIynJ1_yuNUFli-wjLL2HOzjbqJHgf4IcudX2s1I5-ghdNXKeQ3EIAmaKT-NDJXZofxgHmtn76lJdwYToE8GVlR-hD3_GkmOtEPP1oB1bUlilcrXjvxj2C5pol8dFOv6KsBxUBz8vI-yIhfFfms_URG22mUc3THKP5q1cpX9TNyliWOkAOUB3-AC4s-QHI3RgY6O-YjsSpKJ3XG8nc0l2B3LjlTWzNm4GRiFsg735vN6EA.jpg",
+      "price": 402.0,
+      "low180": 402.0,
+      "avg180": 402.0,
+      "isLowest180": true,
+      "low60": 402.0,
+      "avg60": 402.0,
+      "daysTracked": 1,
+      "history180": [
+        402.0
+      ],
+      "history60": [
+        402.0
+      ]
+    },
+    {
+      "id": "zxro-loobex-şarjlı-beyaz-gürültü-cihazı-ve",
+      "title": "Loobex Şarjlı Beyaz Gürültü Cihazı Ve Uyku Arkadaşı - Anne Kalp Atışı Kayıtlı, 20 Sesli, G",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnb8",
+      "image": "https://cdn4.telesco.pe/file/aczXm8FIzI_imQgnG94LPIAbrzTeaqFIrV5vbGApsgiqGiZwywehUSKy1kC2batuVNkCqSh77z7x12TIx4FYNQBe8fzH4F5Q9m6tuMiIb8bubrzKbIiAzWtyhOAJcOc7LNrlnqGzXKIkT5LYHnlV-r1BXGJenxn4mBBXzI_wNFubHwkWRAA29dr1EfLb-dtUR1SQDtNbt14vTgylDvYFz-MyNWALn5cvsTuMvTReSlpFYU22KNmrc-amkrKgzFiApqzhsVQ8Ef1C5uIiCHptS3OZN622ytaLaQgga3ZBBSlEd2lRZISvS9lRP0v1OPwc_83jUKDgJ7AKmxkEoToBCg.jpg",
+      "price": 989.0,
+      "low180": 989.0,
+      "avg180": 989.0,
+      "isLowest180": true,
+      "low60": 989.0,
+      "avg60": 989.0,
+      "daysTracked": 1,
+      "history180": [
+        989.0
+      ],
+      "history60": [
+        989.0
+      ]
+    },
+    {
+      "id": "zxro-aptamil-4-prebiyotikli-çocuk-devam-sütü",
+      "title": "Aptamil 4 Prebiyotikli Çocuk Devam Sütü 800 Gr",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnca",
+      "image": "https://cdn4.telesco.pe/file/AIe9W_mz1aU6A1AFe_BxiJ3kTNqIqKOUbKl7q263CZyDyPV6BjRXq001rlMVtt1JXbhrcVldg-QH_xm6I2OMqpVQCjQ_wsbjZkh7GJrZqZOBfdAM-xi53B7i-_M-wKQfB_8PdOICRVcaXgrG1sfTvYJhjV3tcreetL8uGKcZpn5Vbu3Q-vXC0QhpotcPxkUIpIwM08f4WcL-Rze2LtI9fuq6yNRC1Yp6P9k2JrOy78TSpimCLfL16rmrTXMwyaW_M3qHfTcidFRCfQOGy6a1TIaaJduvMg-hSHVyQ5gG0zi6aFTOYhJ9uvJZPCtCo7i63H0AoBi7P_ixSXBlpkWNUQ.jpg",
+      "price": 1349.0,
+      "low180": 1349.0,
+      "avg180": 1349.0,
+      "isLowest180": true,
+      "low60": 1349.0,
+      "avg60": 1349.0,
+      "daysTracked": 1,
+      "history180": [
+        1349.0
+      ],
+      "history60": [
+        1349.0
+      ]
+    },
+    {
+      "id": "zxro-vienev-32-li-peggy-saklama-kabı",
+      "title": "Vienev 32'Li Peggy Saklama Kabı Seti 8X(1,75 1,2 0,55 0,8 Lt) Serigrafi Etiketli",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncf",
+      "image": "https://cdn4.telesco.pe/file/OuxXVRBdSShjS3Vji5NTK_1X-Ia4UOwPblXkaaFCa2qeg_cxW2GI47dqAZIHr8kOD0_Emxai9niZe6yihwSL1vTfSvMObMbAuOLEKBUEAgOjjgWEXwwYErqW3nhTxU2MCzcn8M_chVuH0rZwA1qdN3iJ2rtUrGyEkSwBX14-MrDAqiFJTLg_fWEuxSTnqUhbkWLPEOpTK35kawcSmXsuP8z17nO7mpzidCVWI-c1s58M8rlMqHJijNBMnVdEZbw6zaIWdjpX669CvMZLm44J8nVcF3XEu3BgbRQX22q8BPvsGfBdumNj1P2YFhdMrey8PCY_6jmlenMLeuUx9kUXHQ.jpg",
+      "price": 352.0,
+      "low180": 352.0,
+      "avg180": 352.0,
+      "isLowest180": true,
+      "low60": 352.0,
+      "avg60": 352.0,
+      "daysTracked": 1,
+      "history180": [
+        352.0
+      ],
+      "history60": [
+        352.0
+      ]
+    },
+    {
+      "id": "zxro-belfit-şardonlu-kalın-kışlık-i-çi",
+      "title": "Belfit Şardonlu Kalın Kışlık İçi Polarlı Yüksek Bel Toparlayıcı Tayt",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnci",
+      "image": "https://cdn4.telesco.pe/file/o8Ux16Nolo7UeYlNiHtLIEgxAZqnMoZgcaauZK33AAIAt2xLdl6j_2AbPdoAsQDsa5i9efOoEVZoOPOj32r9GnLx1jA-NROKss5k3zDTorXHFIfMolv_rUUaIjxB3iLl1X5w0LD0X7J2816bp61OuwsJNVovhPtaNAU4fOBdgfJSA6DZlbA7scTnUbMMJg-MocIG0Zqk-uO1FpbXdri_1h8BlACgTOwA6aka8PeIxyTyT7mZyGkQ0iAU1gl3rO5rJsRtpCP3hsflY8au_mWoPmhSH8xyjXn5pYGWWyRwzQ7d6PAjPBkY3cRZC9lkq9ai8JTmePJoU3nCE7ZWIuygqw.jpg",
+      "price": 84.0,
+      "low180": 84.0,
+      "avg180": 84.0,
+      "isLowest180": true,
+      "low60": 84.0,
+      "avg60": 84.0,
+      "daysTracked": 1,
+      "history180": [
+        84.0
+      ],
+      "history60": [
+        84.0
+      ]
+    },
+    {
+      "id": "zxro-k-kozz-style-kırçıllı-bej-selanik",
+      "title": "K Kozz Style Kırçıllı Bej Selanik Triko Zr Model Bluz Pantolon Takım",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncp",
+      "image": "https://cdn4.telesco.pe/file/f3LBbs8ARllv_FtzpzJUYhJdf-89Iuo5Cr0BG47kUmuhK3mdf5IHoUm41jn5_AFa2BxxVdzXmPIK0nTbKGTLf-1YW2SbyjYidh-wYrCtJVhpZMaXF0BM-R52wwm6RxMlSbgR45jCQmmxugdrdMKWYSbmdPAl71Ok2VGE_deR8rL9ieGJihf3gWo0I1NFef-GEWQEDjQsOeBVrfPnDzm3RBLfQhWTsmDv1zXgl3ZJQC0dgYdBdWGyyxcFZRusyB7Y0sGkwYG396rGYsg4jGSlSxGyaBaapAJuwodx0a8VLEY2QCqddkleYi_XTU2gH1OT-I5ezmJfyT3hIfLtvZXmGw.jpg",
+      "price": 545.0,
+      "low180": 545.0,
+      "avg180": 545.0,
+      "isLowest180": true,
+      "low60": 545.0,
+      "avg60": 545.0,
+      "daysTracked": 1,
+      "history180": [
+        545.0
+      ],
+      "history60": [
+        545.0
+      ]
+    },
+    {
+      "id": "zxro-farmanow-omega-3-balık-yağı-çinko",
+      "title": "Farmanow Omega 3 Balık Yağı - Çinko - Demir - C Vitamini Epa Dha 30 Gummies",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncq",
+      "image": "https://cdn4.telesco.pe/file/m6ynml9udZ47Y51sIgx11OAdPwFn9Ltb5Tu6zr8an-XeNggufEhaIyRPYSw4Af0CZ5P1pnUQQ1XVTbgZ5gsf8Vy8mZUbOfvGJK9tWH30indByyYgqUs8sw59GXUJwXkdtcDEeB3X_CvhsMqiEF5ua6JpeKPwL9Ju2pxT0typXpPE40gMQQdpXIsoD0RsFC5PI8k_V9rMkjdy5t6LNlafBVtyv1yq0aQ-rBasXhpVC7ex7mLIyGiMSXoqJuZOXzYnMR6kODUG-j4bdJ0KT_b884rAZWgho_FxThCEH6DOY6_Z81vi71kfIOFCMSWdA9s-FtLF2b0_v8n16w8VA8EhCg.jpg",
+      "price": 197.0,
+      "low180": 197.0,
+      "avg180": 197.0,
+      "isLowest180": true,
+      "low60": 197.0,
+      "avg60": 197.0,
+      "daysTracked": 1,
+      "history180": [
+        197.0
+      ],
+      "history60": [
+        197.0
+      ]
+    },
+    {
+      "id": "zxro-fissler-vitaquick-premium-düdüklü-tencere-buhar",
+      "title": "Fissler Vitaquick Premium Düdüklü Tencere Buhar Aparatı Gümüş 6 Litre",
+      "store": "Zxro",
+      "url": "https://zxro.com/fnct",
+      "image": "https://cdn4.telesco.pe/file/FXL8jJpgPF9o08cuxZluOyq-04vSaz6mmanOs32cq9jhBS3N2wh-qMZ3tO5Lb9wMbXmBcxCC-tR52JdLj-hkP2_jpZhbcZ9uWng0iIzCl2DAQuD_I5NHhLfuWbMAjOqOVQThptIpyDlAxRF-lswQXelCleJ5sB8V7_iR7uTfSIg059KEhuCLG1_wKo3rkipqNXsXzvdVnyUAash1qvBh2KxyWL0iNbsXvfBDDvLa_AnkUzyW3M3pfjxexqKvnEpitPPEp_vXhKdIsRAo1ti4tz9YthRZIkgmOuQREG12few03WqgQ8qihO-1ZTExOFfPamtgCbhgIQncgD-PLKaYGQ.jpg",
+      "price": 11499.0,
+      "low180": 11499.0,
+      "avg180": 11499.0,
+      "isLowest180": true,
+      "low60": 11499.0,
+      "avg60": 11499.0,
+      "daysTracked": 1,
+      "history180": [
+        11499.0
+      ],
+      "history60": [
+        11499.0
+      ]
+    },
+    {
+      "id": "zxro-mom-s-natural-foods-3-lü",
+      "title": "Mom's Natural Foods 3'Lü Granola Kakao 280 G / Y.mer 280 G / Çilek 280",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncu",
+      "image": "https://cdn4.telesco.pe/file/CQRcyUkyTGQb0rpBJhRgkwFK4ZkzeQ7Sa-fE-kEMyZhvoyUfJ5badM3e39zZz8nhBr5kqKFF4GsBvPnLL9zgafsQBCEuqiXsVDm2UJSkM9YLOjabfc8sF9cyi9u5M9ifQE6BA1PUxwD_dMEeLSyYc68FAp9c3e21E5WJy4V6Ero0D1KTWmsrcykDAJUrYT49dBBIqTS3RZXYB6kVgcFOb8qoyDI2OqT9mUZ4TDFCfEcyK-jEqbx-3NxDo1InMi19iTuuOH_d2bxNnZWUfKC7ewFYFvYtltYd-2aPzkWD5K80-m0SrsjeQdrktba3INj64uB8sMsczQeR563ZbySLxQ.jpg",
+      "price": 401.0,
+      "low180": 401.0,
+      "avg180": 401.0,
+      "isLowest180": true,
+      "low60": 401.0,
+      "avg60": 401.0,
+      "daysTracked": 1,
+      "history180": [
+        401.0
+      ],
+      "history60": [
+        401.0
+      ]
+    },
+    {
+      "id": "zxro-shark-powerdetect-speed-clean-and-empty",
+      "title": "Shark Powerdetect Speed Clean And Empty Auto Empty Sistemli Pet Başlıklı Şarjlı Dikey Süpü",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncv",
+      "image": "https://cdn4.telesco.pe/file/ESo19wd9mBJDXc848FnFZSjnWA5hXlqT4jNtCNL4WqPIsqQJa3t9SxH3nneFiHlS_lcR6L1hECjtD1HGDTpcorMmFYgue7MmB7fsHk6Qqf_tpRlNQJB5zcoLVx0AIdZ3wxdhA5Mog9LCXvLS_RhM1gxsWWLkj853ZwpYpl3tHMR_UU9Fs3dJr7OYGVpAbKWV6xsaxol6Bu7Csmb3h75CaKM1eNoCNsfU__Mt6A5SvKZEAMTCxU78BiSeKTduvEouPCFmilA_EFRuBuQphn1-T7lREvMu7tL-pfIMfKJb8BjRuB1Xnabr7YrSwSp0HJTsdvrwIYWQ5KpZ6nV5gqxfeQ.jpg",
+      "price": 29999.0,
+      "low180": 29999.0,
+      "avg180": 29999.0,
+      "isLowest180": true,
+      "low60": 29999.0,
+      "avg60": 29999.0,
+      "daysTracked": 1,
+      "history180": [
+        29999.0
+      ],
+      "history60": [
+        29999.0
+      ]
+    },
+    {
+      "id": "zxro-og-natural-organik-kayısı-püresi-100",
+      "title": "Og Natural Organik Kayısı Püresi 100 Gr",
+      "store": "Zxro",
+      "url": "https://zxro.com/fncw",
+      "image": "https://cdn4.telesco.pe/file/OXJk9pQr73UU7sPSRMNxdBezQy2C-oa0QsQ5k7-c09O14LmdMEKTNygGq5599Rc6RzKLHLnotEt9Jm2B2g9O9csDmZwRr_FFUztgEb8vnUoBQCSeKMJFNKMFAzRfPAgoc_X_GZNjCzzT-ORCgewQQD_rywbFadM2ZSug0FC2We2dTOTvYochhXVCgdTLH3pUBwBRh4W7Fqg0uczc_Ul3XOhcKeDFpIB26U9wMZHsmHhlCztRPGkZwrQ_BUaIyPACmo53pUw6VWH5e7KEhugCUAPoie56aV4u1yNMhIH_1domhBRSl_40QMJa9AEf5eUwvYSKGdS40sgUPiS1VSf7qw.jpg",
+      "price": 70.0,
+      "low180": 70.0,
+      "avg180": 70.0,
+      "isLowest180": true,
+      "low60": 70.0,
+      "avg60": 70.0,
+      "daysTracked": 1,
+      "history180": [
+        70.0
+      ],
+      "history60": [
+        70.0
       ]
     }
   ]
