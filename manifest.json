@@ -1,0 +1,8 @@
+{
+  "name": "Yakaladım",
+  "short_name": "Yakaladım",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f9f6",
+  "theme_color": "#059669"
+}
