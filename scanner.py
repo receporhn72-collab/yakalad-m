@@ -3,9 +3,19 @@ from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
 
-# Takip edilecek herkese açık Telegram fırsat kanallarının kullanıcı adları (başında @ olmadan)
+
 CHANNELS = [
-    # "ornek_firsat_kanali",
+    "onual_firsat",
+    "amazonozel",
+    "enesozen",
+    "guncelaktuelindirim",
+    "indirimleri_amazon",
+    "indirimbakanligi",
+    "cihaztv",
+    "ozelfirsat",
+    "kuponla",
+    "yurticifirsat",
+]
 ]
 
 STORES = {
