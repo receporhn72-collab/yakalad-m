@@ -16,7 +16,6 @@ CHANNELS = [
     "kuponla",
     "yurticifirsat",
 ]
-]
 
 STORES = {
     "trendyol": "Trendyol",
