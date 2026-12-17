@@ -1,10 +1,12 @@
 name: Firsat Tara
 on:
   schedule:
-    - cron: '0 * * * *'
+    - cron: "*/15 * * * *"
   workflow_dispatch:
-permissions:
-  contents: write
+
+concurrency:
+  group: yakaladim-scan
+  cancel-in-progress: false
 jobs:
   scan:
     runs-on: ubuntu-latest
