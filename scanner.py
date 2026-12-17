@@ -3,7 +3,6 @@ from datetime import datetime, timezone
 import requests
 from bs4 import BeautifulSoup
 
-
 CHANNELS = [
     "onual_firsat",
     "amazonozel",
@@ -48,6 +47,25 @@ def parse_price(text):
     val = float(f"{whole}.{dec}")
     return round(val, 2) if val >= 5 else None
 
+def extract_image(msg):
+    selectors = [
+        ".tgme_widget_message_photo_wrap",
+        ".link_preview_image",
+        ".link_preview_right_image",
+    ]
+    for sel in selectors:
+        el = msg.select_one(sel)
+        if not el:
+            continue
+        style = el.get("style", "")
+        m = re.search(r"background-image:\s*url\(['\"]?(https?://[^'\")]+)['\"]?\)", style)
+        if m:
+            return m.group(1)
+    img = msg.select_one(".tgme_widget_message_grouped_wrap img, .link_preview_image img")
+    if img and img.get("src", "").startswith("http"):
+        return img["src"]
+    return ""
+
 def make_id(title, store):
     words = re.findall(r'[a-z0-9çğıöşü]+', title.lower())[:6]
     return f"{store.lower()}-{'-'.join(words)}"
@@ -58,7 +76,10 @@ def fetch_channel(ch):
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "html.parser")
     items = []
-    for box in soup.select(".tgme_widget_message_text"):
+    for msg in soup.select(".tgme_widget_message"):
+        box = msg.select_one(".tgme_widget_message_text")
+        if not box:
+            continue
         text = box.get_text("\n", strip=True)
         price = parse_price(text)
         if not price:
@@ -73,7 +94,15 @@ def fetch_channel(ch):
             continue
         title = text.split("\n")[0][:90].strip()
         store = detect_store(text, link)
-        items.append({"id": make_id(title, store), "title": title, "store": store, "price": price, "url": link})
+        image = extract_image(msg)
+        items.append({
+            "id": make_id(title, store),
+            "title": title,
+            "store": store,
+            "price": price,
+            "url": link,
+            "image": image,
+        })
     return items
 
 def load_json(path, default):
@@ -93,10 +122,13 @@ def main():
                     "title": item["title"],
                     "store": item["store"],
                     "url": item["url"],
+                    "image": "",
                     "points": []
                 })
                 rec["title"] = item["title"]
                 rec["url"] = item["url"]
+                if item["image"]:
+                    rec["image"] = item["image"]
                 pts = [p for p in rec["points"] if p["date"] != today]
                 pts.append({"date": today, "price": item["price"]})
                 rec["points"] = sorted(pts, key=lambda x: x["date"])[-180:]
@@ -119,6 +151,7 @@ def main():
             "title": rec["title"],
             "store": rec["store"],
             "url": rec["url"],
+            "image": rec.get("image", ""),
             "price": curr,
             "low180": low180,
             "avg180": avg180,
