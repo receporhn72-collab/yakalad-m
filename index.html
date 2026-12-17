@@ -3,41 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yakaladım - Gerçek İndirim Takibi</title>
+    <title>Yakaladım - Gerçek İndirim &amp; Fiyat Takip</title>
     <meta name="theme-color" content="#c06c84">
     <link rel="manifest" href="./manifest.json">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23e098ad'/%3E%3Cstop offset='55%25' stop-color='%23c06c84'/%3E%3Cstop offset='100%25' stop-color='%23944a62'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M44 26L30 40l-8-8' stroke='%23ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='44' cy='18' r='4' fill='%23fdf2f5'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23e8a4b8'/%3E%3Cstop offset='52%25' stop-color='%23c06c84'/%3E%3Cstop offset='100%25' stop-color='%23944a62'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M44 26L30 40l-8-8' stroke='%23ffffff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='44' cy='18' r='4' fill='%23fdf2f5'/%3E%3C/svg%3E">
     <style>
         /* ==================== DESIGN TOKENS (TOZ PEMBE / DUSTY PINK) ==================== */
         :root {
             --pink-light: #e8a4b8;
-            --pink: #c97b92;
-            --pink-deep: #b5657d;
-            --pink-dark: #944a62;
-            --pink-ink: #7a384e;
+            --pink: #c06c84;
+            --pink-deep: #944a62;
+            --pink-accent: #7d2e49;
+            --pink-price: #7a2945;
             --pink-soft: #fdf2f5;
-            --pink-tint: #f8e4ea;
-            --pink-border: #ecc8d3;
+            --pink-tint: #f8e6ec;
+            --pink-border: #efdbe2;
             --bg: #fcf8f9;
             --surface: #ffffff;
             --surface-soft: #fdf8fa;
-            --border: #efe1e6;
-            --border-strong: #e3cdd5;
-            --text: #261f22;
-            --text-secondary: #4a3c42;
-            --muted: #6e5f65;
-            --store-bg: #f6eff1;
-            --store-text: #5e4f55;
+            --border: #efdbe2;
+            --border-strong: #e3c8d2;
+            --text: #2a1e23;
+            --text-secondary: #523d46;
+            --muted: #7a616a;
+            --old-price: #8c747c;
+            --strike-color: #b05c76;
+            --gradient-primary: linear-gradient(135deg, #e8a4b8 0%, #c06c84 52%, #944a62 100%);
+            --gradient-disc: linear-gradient(135deg, #c96280 0%, #943d59 100%);
+            --shadow-xs: 0 1px 2px rgba(148, 74, 98, 0.05);
+            --shadow-sm: 0 6px 16px -6px rgba(148, 74, 98, 0.16);
+            --shadow-md: 0 14px 28px -10px rgba(125, 46, 73, 0.2);
+            --shadow-lg: 0 24px 48px -14px rgba(42, 30, 35, 0.24);
             --radius-sm: 8px;
             --radius-md: 12px;
             --radius-lg: 16px;
             --radius-xl: 20px;
             --radius-pill: 9999px;
-            --gradient-primary: linear-gradient(135deg, #e098ad 0%, #c06c84 55%, #944a62 100%);
-            --shadow-xs: 0 1px 2px rgba(148, 74, 98, 0.05);
-            --shadow-sm: 0 4px 14px -4px rgba(148, 74, 98, 0.14);
-            --shadow-md: 0 12px 26px -10px rgba(122, 56, 78, 0.18);
-            --shadow-lg: 0 24px 48px -14px rgba(38, 31, 34, 0.24);
         }
 
         * {
@@ -80,13 +81,91 @@
             display: none !important;
         }
 
+        /* ==================== CRITICAL PRICE HIERARCHY ==================== */
+        .price-block {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2px;
+        }
+
+        .price-old {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #8c747c;
+            text-decoration: line-through !important;
+            text-decoration-line: line-through !important;
+            text-decoration-thickness: 1.6px;
+            text-decoration-color: #b05c76;
+            font-variant-numeric: tabular-nums;
+            display: inline-block;
+            line-height: 1.2;
+        }
+
+        .price-current-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .price-now {
+            font-size: 1.42rem;
+            font-weight: 800;
+            color: #7a2945;
+            letter-spacing: -0.025em;
+            line-height: 1.1;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .discount-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #c96280, #943d59);
+            color: #ffffff;
+            font-size: 0.78rem;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 999px;
+            letter-spacing: 0.01em;
+            box-shadow: 0 2px 6px rgba(148, 61, 89, 0.25);
+            white-space: nowrap;
+            line-height: 1.15;
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Modal Price Scaling */
+        .modal-price-hero .price-old {
+            font-size: 1rem;
+        }
+        .modal-price-hero .price-now {
+            font-size: 1.95rem;
+        }
+        .modal-price-hero .discount-pill {
+            font-size: 0.92rem;
+            padding: 5px 12px;
+        }
+
+        /* Compact Dropdown & Watchlist Price Scaling */
+        .price-compact .price-old {
+            font-size: 0.76rem;
+        }
+        .price-compact .price-now {
+            font-size: 1.05rem;
+        }
+        .price-compact .discount-pill {
+            font-size: 0.72rem;
+            padding: 2px 7px;
+        }
+
         /* ==================== HEADER ==================== */
         .site-header {
             position: sticky;
             top: 0;
             z-index: 40;
             background: rgba(255, 255, 255, 0.96);
-            backdrop-filter: blur(10px);
+            backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border);
         }
 
@@ -134,7 +213,7 @@
         }
 
         .logo-wordmark span {
-            color: var(--pink-dark);
+            color: var(--pink-deep);
         }
 
         .logo-sub {
@@ -148,25 +227,25 @@
         .search-wrap {
             position: relative;
             flex: 1;
-            max-width: 520px;
-            min-width: 100px;
+            max-width: 540px;
+            min-width: 90px;
         }
 
         .search-icon {
             position: absolute;
-            left: 11px;
+            left: 12px;
             top: 50%;
             transform: translateY(-50%);
             width: 15px;
             height: 15px;
-            color: var(--pink-deep);
+            color: var(--pink);
             pointer-events: none;
         }
 
         .search-input {
             width: 100%;
-            height: 39px;
-            padding: 0 34px 0 34px;
+            height: 40px;
+            padding: 0 34px 0 36px;
             border-radius: var(--radius-md);
             border: 1px solid var(--border);
             background: var(--surface-soft);
@@ -183,12 +262,12 @@
         .search-input:focus {
             background: var(--surface);
             border-color: var(--pink);
-            box-shadow: 0 0 0 3px rgba(201, 123, 146, 0.22);
+            box-shadow: 0 0 0 3px rgba(192, 108, 132, 0.22);
         }
 
         .search-clear {
             position: absolute;
-            right: 6px;
+            right: 7px;
             top: 50%;
             transform: translateY(-50%);
             width: 24px;
@@ -202,7 +281,7 @@
 
         .search-clear:hover {
             background: var(--pink-tint);
-            color: var(--pink-ink);
+            color: var(--pink-accent);
         }
 
         .search-dropdown {
@@ -211,7 +290,7 @@
             left: 0;
             right: 0;
             background: var(--surface);
-            border: 1px solid var(--pink-border);
+            border: 1px solid var(--border-strong);
             border-radius: var(--radius-lg);
             box-shadow: var(--shadow-lg);
             max-height: 440px;
@@ -223,20 +302,21 @@
             position: sticky;
             top: 0;
             background: var(--pink-soft);
-            border-bottom: 1px solid var(--pink-border);
+            border-bottom: 1px solid var(--border);
             padding: 7px 12px;
             display: flex;
             align-items: center;
             justify-content: space-between;
             font-size: 11px;
             font-weight: 800;
-            color: var(--pink-ink);
+            color: var(--pink-accent);
             z-index: 2;
         }
 
         .dd-item {
             display: flex;
             align-items: center;
+            justify-content: space-between;
             gap: 10px;
             padding: 9px 12px;
             border-bottom: 1px solid var(--border);
@@ -248,23 +328,28 @@
             background: var(--pink-soft);
         }
 
+        .dd-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+            flex: 1;
+        }
+
         .dd-thumb {
             position: relative;
-            width: 52px;
+            width: 48px;
             height: 42px;
             border-radius: var(--radius-sm);
             background: var(--surface-soft);
             border: 1px solid var(--border);
             overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
             flex-shrink: 0;
         }
 
         .dd-info {
-            flex: 1;
             min-width: 0;
+            flex: 1;
         }
 
         .dd-title {
@@ -278,31 +363,34 @@
 
         .dd-meta {
             display: flex;
-            flex-wrap: wrap;
             align-items: center;
             gap: 6px;
-            margin-top: 3px;
+            margin-top: 2px;
             font-size: 11px;
+            color: var(--muted);
+        }
+
+        .dd-price-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 2px;
+            flex-shrink: 0;
         }
 
         .dd-foot {
             padding: 8px 12px;
             background: var(--surface-soft);
-            border-top: 1px solid var(--border);
         }
 
         .dd-all-btn {
             width: 100%;
             height: 34px;
             border-radius: var(--radius-sm);
-            background: var(--pink-deep);
+            background: var(--gradient-primary);
             color: #ffffff;
             font-size: 12px;
-            font-weight: 700;
-        }
-
-        .dd-all-btn:hover {
-            background: var(--pink-dark);
+            font-weight: 800;
         }
 
         .header-actions {
@@ -314,7 +402,7 @@
 
         .h-btn {
             position: relative;
-            height: 39px;
+            height: 40px;
             padding: 0 11px;
             border-radius: var(--radius-md);
             border: 1px solid var(--border);
@@ -331,22 +419,14 @@
         }
 
         .h-btn:hover {
-            border-color: var(--pink-border);
+            border-color: var(--pink-light);
             background: var(--pink-soft);
-            color: var(--pink-ink);
+            color: var(--pink-accent);
         }
 
         .h-btn:focus-visible {
             outline: none;
-            box-shadow: 0 0 0 3px rgba(201, 123, 146, 0.28);
-        }
-
-        .h-btn.loading svg {
-            animation: spin 0.85s linear infinite;
-        }
-
-        @keyframes spin {
-            to { transform: rotate(360deg); }
+            box-shadow: 0 0 0 3px rgba(192, 108, 132, 0.28);
         }
 
         .h-label {
@@ -355,13 +435,13 @@
 
         .count-badge {
             position: absolute;
-            top: -6px;
-            right: -6px;
+            top: -5px;
+            right: -5px;
             min-width: 19px;
             height: 19px;
             padding: 0 5px;
             border-radius: var(--radius-pill);
-            background: var(--pink-deep);
+            background: var(--gradient-disc);
             color: #ffffff;
             font-size: 10px;
             font-weight: 800;
@@ -371,18 +451,35 @@
             border: 2px solid #ffffff;
         }
 
-        /* ==================== HERO / STATUS STRIP ==================== */
+        /* ==================== MAIN CONTAINER ==================== */
         .main-container {
             max-width: 1320px;
             margin: 0 auto;
             padding: 14px 14px 52px;
         }
 
+        /* Demo Banner */
+        .demo-banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: var(--pink-tint);
+            border: 1px dashed var(--pink);
+            color: var(--pink-accent);
+            border-radius: var(--radius-md);
+            padding: 9px 14px;
+            margin-bottom: 12px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* Hero / Status Bar */
         .hero-banner {
             background: var(--surface);
             border: 1px solid var(--border);
             border-radius: var(--radius-lg);
-            padding: 12px 14px;
+            padding: 12px 16px;
             margin-bottom: 12px;
             box-shadow: var(--shadow-xs);
             display: flex;
@@ -395,16 +492,13 @@
         .hero-left {
             display: flex;
             flex-direction: column;
-            gap: 4px;
+            gap: 3px;
         }
 
         .mode-heading {
-            font-size: 15.5px;
+            font-size: 16px;
             font-weight: 800;
             color: var(--text);
-            display: flex;
-            align-items: center;
-            gap: 8px;
         }
 
         .mode-meta {
@@ -424,18 +518,9 @@
             border-radius: var(--radius-pill);
             font-size: 11px;
             font-weight: 800;
-            border: 1px solid var(--pink-border);
-        }
-
-        .status-pill.live {
             background: var(--pink-tint);
-            color: var(--pink-ink);
-        }
-
-        .status-pill.demo {
-            background: var(--pink-soft);
-            color: var(--pink-dark);
-            border-style: dashed;
+            color: var(--pink-accent);
+            border: 1px solid var(--border-strong);
         }
 
         .dot {
@@ -443,34 +528,9 @@
             height: 7px;
             border-radius: 50%;
             background: currentColor;
-            flex-shrink: 0;
         }
 
-        .baseline-toggle {
-            display: inline-flex;
-            background: var(--pink-soft);
-            border: 1px solid var(--pink-border);
-            padding: 3px;
-            border-radius: var(--radius-pill);
-            gap: 3px;
-        }
-
-        .bt-btn {
-            padding: 5px 12px;
-            border-radius: var(--radius-pill);
-            font-size: 11.5px;
-            font-weight: 700;
-            color: var(--pink-ink);
-            transition: all 0.14s ease;
-        }
-
-        .bt-btn.active {
-            background: var(--gradient-primary);
-            color: #ffffff;
-            box-shadow: 0 2px 6px rgba(148, 74, 98, 0.25);
-        }
-
-        /* ==================== FILTER TOOLBAR ==================== */
+        /* Filter Toolbar */
         .toolbar {
             background: var(--surface);
             border: 1px solid var(--border);
@@ -486,7 +546,7 @@
         .pill-row {
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 7px;
             overflow-x: auto;
             padding-bottom: 2px;
             scrollbar-width: none;
@@ -498,7 +558,7 @@
             display: inline-flex;
             align-items: center;
             gap: 5px;
-            padding: 6px 12px;
+            padding: 6px 13px;
             border-radius: var(--radius-pill);
             border: 1px solid var(--border);
             background: var(--surface-soft);
@@ -510,41 +570,16 @@
         }
 
         .chip-btn:hover {
-            border-color: var(--pink-border);
+            border-color: var(--pink-light);
             background: var(--pink-soft);
-            color: var(--pink-ink);
+            color: var(--pink-accent);
         }
 
         .chip-btn.active {
             background: var(--gradient-primary);
-            border-color: var(--pink-deep);
-            color: #ffffff;
-            box-shadow: 0 2px 6px rgba(148, 74, 98, 0.22);
-        }
-
-        .store-chip-btn {
-            display: inline-flex;
-            align-items: center;
-            padding: 5px 10px;
-            border-radius: var(--radius-pill);
-            border: 1px solid var(--border);
-            background: var(--store-bg);
-            color: var(--store-text);
-            font-size: 11.5px;
-            font-weight: 700;
-            white-space: nowrap;
-            transition: all 0.14s ease;
-        }
-
-        .store-chip-btn:hover {
-            border-color: var(--pink-border);
-            color: var(--pink-ink);
-        }
-
-        .store-chip-btn.active {
-            background: var(--pink-tint);
             border-color: var(--pink);
-            color: var(--pink-ink);
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(148, 74, 98, 0.22);
         }
 
         .toolbar-bottom {
@@ -553,13 +588,20 @@
             align-items: center;
             justify-content: space-between;
             gap: 8px;
-            padding-top: 2px;
+            padding-top: 8px;
             border-top: 1px solid var(--border);
         }
 
+        .toolbar-controls {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+
         .select-ctrl {
-            height: 34px;
-            padding: 0 10px;
+            height: 36px;
+            padding: 0 11px;
             border-radius: var(--radius-sm);
             border: 1px solid var(--border);
             background: var(--surface-soft);
@@ -571,10 +613,31 @@
 
         .select-ctrl:focus {
             border-color: var(--pink);
-            box-shadow: 0 0 0 3px rgba(201, 123, 146, 0.18);
+            box-shadow: 0 0 0 3px rgba(192, 108, 132, 0.2);
         }
 
-        /* ==================== PRODUCT MEDIA (IMAGE + SVG FALLBACK) ==================== */
+        .toggle-pill {
+            height: 36px;
+            padding: 0 12px;
+            border-radius: var(--radius-pill);
+            border: 1px solid var(--border);
+            background: var(--surface-soft);
+            color: var(--text-secondary);
+            font-size: 12px;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.14s ease;
+        }
+
+        .toggle-pill.active {
+            background: var(--pink-tint);
+            border-color: var(--pink);
+            color: var(--pink-accent);
+        }
+
+        /* ==================== PRODUCT MEDIA ==================== */
         .media-box {
             position: relative;
             width: 100%;
@@ -593,13 +656,13 @@
             align-items: center;
             justify-content: center;
             padding: 12px;
-            background: linear-gradient(135deg, #fdf2f5 0%, #ffffff 70%, #f8e4ea 100%);
+            background: linear-gradient(135deg, #fdf2f5 0%, #ffffff 68%, #f8e6ec 100%);
         }
 
         .media-fallback svg {
             width: 100%;
             height: 100%;
-            max-width: 170px;
+            max-width: 165px;
         }
 
         .media-img {
@@ -617,7 +680,7 @@
             display: none !important;
         }
 
-        /* ==================== RESPONSIVE PRODUCT GRID ==================== */
+        /* ==================== PRODUCT GRID ==================== */
         .deals-grid {
             display: grid;
             grid-template-columns: 1fr;
@@ -638,12 +701,7 @@
         .deal-card:hover {
             transform: translateY(-3px);
             box-shadow: var(--shadow-md);
-            border-color: var(--pink-border);
-        }
-
-        .deal-card.matched-rule {
-            border-color: var(--pink);
-            box-shadow: 0 0 0 1px var(--pink), var(--shadow-xs);
+            border-color: var(--pink-light);
         }
 
         .card-media {
@@ -655,7 +713,7 @@
             cursor: pointer;
         }
 
-        .badge-tl {
+        .card-top-left {
             position: absolute;
             top: 8px;
             left: 8px;
@@ -667,45 +725,55 @@
             pointer-events: none;
         }
 
-        .badge-tr {
-            position: absolute;
-            top: 8px;
-            right: 8px;
-            z-index: 4;
-            pointer-events: none;
+        .store-chip {
+            font-size: 10.5px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 6px;
+            background: rgba(255, 255, 255, 0.94);
+            color: var(--text-secondary);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-xs);
         }
 
-        .badge {
+        .low-chip {
             font-size: 10px;
             font-weight: 800;
             padding: 3px 8px;
             border-radius: var(--radius-pill);
-            letter-spacing: 0.1px;
-            line-height: 1.25;
-            white-space: nowrap;
-        }
-
-        .badge-low {
             background: var(--pink-tint);
-            color: var(--pink-ink);
-            border: 1px solid var(--pink-border);
+            color: var(--pink-accent);
+            border: 1px solid var(--pink-light);
         }
 
-        .badge-low-solid {
-            background: var(--gradient-primary);
-            color: #ffffff;
+        .fav-btn {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            z-index: 5;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.94);
+            border: 1px solid var(--border);
+            color: var(--muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-xs);
+            transition: all 0.14s ease;
         }
 
-        .badge-disc {
-            background: var(--pink-deep);
-            color: #ffffff;
-            box-shadow: 0 2px 6px rgba(148, 74, 98, 0.28);
+        .fav-btn:hover {
+            border-color: var(--pink);
+            color: var(--pink-accent);
+            transform: scale(1.06);
         }
 
-        .badge-watch {
-            background: var(--surface);
-            color: var(--pink-dark);
-            border: 1px solid var(--pink);
+        .fav-btn.active {
+            background: var(--pink-tint);
+            border-color: var(--pink);
+            color: var(--pink-accent);
         }
 
         .card-body {
@@ -717,32 +785,10 @@
             gap: 10px;
         }
 
-        .meta-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 6px;
-        }
-
-        .store-tag {
-            display: inline-flex;
-            align-items: center;
+        .cat-label {
             font-size: 10.5px;
-            font-weight: 800;
-            padding: 2px 8px;
-            border-radius: 6px;
-            background: var(--store-bg);
-            color: var(--store-text);
-            white-space: nowrap;
-        }
-
-        .cat-text {
-            font-size: 10.5px;
-            font-weight: 600;
+            font-weight: 700;
             color: var(--muted);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
         }
 
         .card-title {
@@ -750,7 +796,7 @@
             font-weight: 700;
             color: var(--text);
             line-height: 1.35;
-            margin-top: 6px;
+            margin-top: 3px;
             display: -webkit-box;
             -webkit-line-clamp: 2;
             -webkit-box-orient: vertical;
@@ -760,44 +806,25 @@
         }
 
         .card-title:hover {
-            color: var(--pink-dark);
+            color: var(--pink-accent);
         }
 
-        .price-block {
-            display: flex;
-            flex-direction: column;
-            gap: 2px;
-        }
-
-        .price-now {
-            font-size: 19px;
-            font-weight: 900;
-            color: var(--text);
-            letter-spacing: -0.35px;
-        }
-
-        .price-meta {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 6px;
+        .track-note {
             font-size: 11px;
+            font-weight: 600;
             color: var(--muted);
-        }
-
-        .price-avg {
-            text-decoration: line-through;
         }
 
         .card-actions {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 7px;
+            margin-top: 2px;
         }
 
         .btn-primary {
             height: 36px;
-            padding: 0 12px;
+            padding: 0 11px;
             border-radius: var(--radius-sm);
             background: var(--gradient-primary);
             color: #ffffff;
@@ -806,10 +833,10 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 5px;
+            gap: 4px;
             box-shadow: 0 3px 8px rgba(148, 74, 98, 0.24);
             white-space: nowrap;
-            transition: filter 0.14s ease, transform 0.12s ease;
+            transition: filter 0.14s ease;
         }
 
         .btn-primary:hover {
@@ -836,13 +863,13 @@
         .btn-outline:hover {
             border-color: var(--pink);
             background: var(--pink-soft);
-            color: var(--pink-ink);
+            color: var(--pink-accent);
         }
 
         .btn-outline.active {
             background: var(--pink-tint);
             border-color: var(--pink);
-            color: var(--pink-ink);
+            color: var(--pink-accent);
         }
 
         .empty-box {
@@ -858,7 +885,7 @@
             position: fixed;
             inset: 0;
             z-index: 70;
-            background: rgba(38, 31, 34, 0.52);
+            background: rgba(42, 30, 35, 0.52);
             backdrop-filter: blur(3px);
             display: flex;
             align-items: center;
@@ -914,52 +941,58 @@
             overflow: hidden;
         }
 
-        .metrics-4 {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
+        .modal-price-hero {
+            background: var(--pink-soft);
+            border: 1px solid var(--border-strong);
+            border-radius: var(--radius-md);
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
             gap: 8px;
         }
 
-        .metric-box {
+        .savings-note {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--pink-accent);
+        }
+
+        .stats-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .stat-box {
             border-radius: var(--radius-md);
             border: 1px solid var(--border);
             background: var(--surface-soft);
-            padding: 10px 8px;
+            padding: 9px 8px;
             text-align: center;
         }
 
-        .metric-box.accent {
-            background: var(--pink-soft);
-            border-color: var(--pink-border);
-        }
-
-        .metric-lbl {
+        .stat-lbl {
             font-size: 10.5px;
             font-weight: 700;
-            display: block;
             color: var(--muted);
+            display: block;
         }
 
-        .metric-box.accent .metric-lbl {
-            color: var(--pink-dark);
-        }
-
-        .metric-val {
-            font-size: 15px;
-            font-weight: 900;
+        .stat-val {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--text);
             margin-top: 2px;
             display: block;
-            color: var(--text);
-        }
-
-        .metric-box.accent .metric-val {
-            color: var(--pink-ink);
         }
 
         .range-group {
             display: inline-flex;
             background: var(--pink-soft);
-            border: 1px solid var(--pink-border);
+            border: 1px solid var(--border);
             padding: 3px;
             border-radius: var(--radius-pill);
             gap: 2px;
@@ -970,11 +1003,11 @@
             border-radius: var(--radius-pill);
             font-size: 11.5px;
             font-weight: 700;
-            color: var(--pink-ink);
+            color: var(--pink-accent);
         }
 
         .range-btn.active {
-            background: var(--pink-deep);
+            background: var(--gradient-primary);
             color: #ffffff;
         }
 
@@ -998,7 +1031,7 @@
             position: absolute;
             top: 8px;
             right: 10px;
-            background: var(--pink-ink);
+            background: var(--pink-accent);
             color: #ffffff;
             padding: 5px 10px;
             border-radius: var(--radius-sm);
@@ -1006,16 +1039,6 @@
             font-weight: 700;
             pointer-events: none;
             box-shadow: var(--shadow-sm);
-        }
-
-        .note-box {
-            background: var(--pink-soft);
-            border: 1px solid var(--pink-border);
-            border-left: 4px solid var(--pink-deep);
-            border-radius: var(--radius-sm);
-            padding: 9px 12px;
-            font-size: 12px;
-            color: var(--pink-ink);
         }
 
         .modal-foot {
@@ -1042,40 +1065,15 @@
 
         .close-btn:hover {
             background: var(--pink-tint);
-            color: var(--pink-ink);
+            color: var(--pink-accent);
         }
 
-        /* Takip Listem */
-        .rule-form {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 8px;
-        }
-
-        .form-input {
-            width: 100%;
-            height: 38px;
-            padding: 0 11px;
-            border-radius: var(--radius-sm);
-            border: 1px solid var(--border-strong);
-            background: var(--surface-soft);
-            color: var(--text);
-            font-size: 13px;
-            outline: none;
-        }
-
-        .form-input:focus {
-            border-color: var(--pink);
-            background: var(--surface);
-            box-shadow: 0 0 0 3px rgba(201, 123, 146, 0.2);
-        }
-
-        .rule-item {
+        /* Takip Listem Rows */
+        .watch-item {
             display: flex;
-            flex-wrap: wrap;
             align-items: center;
             justify-content: space-between;
-            gap: 8px;
+            gap: 10px;
             padding: 10px 12px;
             border-radius: var(--radius-md);
             border: 1px solid var(--border);
@@ -1083,40 +1081,21 @@
             margin-bottom: 8px;
         }
 
-        .rule-actions {
+        .watch-left {
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 10px;
+            min-width: 0;
+            flex: 1;
+            cursor: pointer;
         }
 
-        .btn-mini {
-            padding: 5px 10px;
-            border-radius: var(--radius-sm);
-            border: 1px solid var(--pink-border);
-            background: var(--pink-soft);
-            color: var(--pink-ink);
-            font-size: 11.5px;
-            font-weight: 700;
-        }
-
-        .btn-mini:hover {
-            background: var(--pink-tint);
-        }
-
-        .btn-del {
-            padding: 5px 10px;
-            border-radius: var(--radius-sm);
-            border: 1px solid var(--border-strong);
-            background: var(--surface);
-            color: var(--muted);
-            font-size: 11.5px;
-            font-weight: 700;
-        }
-
-        .btn-del:hover {
-            background: var(--pink-tint);
-            border-color: var(--pink-dark);
-            color: var(--pink-ink);
+        .watch-right {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 4px;
+            flex-shrink: 0;
         }
 
         /* ==================== RIGHT DRAWER ==================== */
@@ -1124,7 +1103,7 @@
             position: fixed;
             inset: 0;
             z-index: 60;
-            background: rgba(38, 31, 34, 0.44);
+            background: rgba(42, 30, 35, 0.44);
             backdrop-filter: blur(2px);
         }
 
@@ -1164,35 +1143,6 @@
             gap: 14px;
         }
 
-        .summary-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 8px;
-        }
-
-        .summary-card {
-            background: var(--pink-soft);
-            border: 1px solid var(--pink-border);
-            border-radius: var(--radius-md);
-            padding: 10px 8px;
-            text-align: center;
-        }
-
-        .summary-lbl {
-            font-size: 10px;
-            font-weight: 700;
-            color: var(--muted);
-            display: block;
-        }
-
-        .summary-val {
-            font-size: 18px;
-            font-weight: 900;
-            color: var(--pink-dark);
-            margin-top: 2px;
-            display: block;
-        }
-
         .drawer-box {
             background: var(--surface-soft);
             border: 1px solid var(--border);
@@ -1209,66 +1159,29 @@
             margin-bottom: 8px;
         }
 
-        .cat-list {
+        .drawer-cat-grid {
             display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-
-        .cat-row-btn {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 8px 11px;
-            border-radius: var(--radius-sm);
-            border: 1px solid var(--border);
-            background: var(--surface);
-            font-size: 12.5px;
-            font-weight: 700;
-            color: var(--text-secondary);
-        }
-
-        .cat-row-btn:hover {
-            border-color: var(--pink-border);
-            background: var(--pink-soft);
-        }
-
-        .cat-row-btn.active {
-            background: var(--pink-tint);
-            border-color: var(--pink);
-            color: var(--pink-ink);
-        }
-
-        .cat-cnt {
-            font-size: 11px;
-            font-weight: 800;
-            padding: 1px 7px;
-            border-radius: var(--radius-pill);
-            background: var(--surface-soft);
-            color: var(--muted);
-        }
-
-        .cat-row-btn.active .cat-cnt {
-            background: var(--pink-deep);
-            color: #ffffff;
+            flex-wrap: wrap;
+            gap: 6px;
         }
 
         .btn-cache {
             width: 100%;
-            height: 40px;
+            height: 42px;
             border-radius: var(--radius-md);
-            background: var(--pink-ink);
+            background: var(--pink-accent);
             color: #ffffff;
-            font-size: 12.5px;
+            font-size: 13px;
             font-weight: 800;
             display: inline-flex;
             align-items: center;
             justify-content: center;
             gap: 7px;
+            box-shadow: 0 4px 12px rgba(125, 46, 73, 0.24);
         }
 
         .btn-cache:hover {
-            background: var(--pink-dark);
+            background: var(--pink-deep);
         }
 
         /* TOAST & FOOTER */
@@ -1277,7 +1190,7 @@
             bottom: 18px;
             right: 16px;
             z-index: 95;
-            background: var(--pink-ink);
+            background: var(--pink-accent);
             color: #ffffff;
             padding: 10px 15px;
             border-radius: var(--radius-pill);
@@ -1301,7 +1214,7 @@
         }
 
         /* ==================== RESPONSIVE BREAKPOINTS ==================== */
-        @media (min-width: 480px) {
+        @media (min-width: 420px) {
             .deals-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
@@ -1311,16 +1224,15 @@
             .logo-sub { display: block; }
             .h-label { display: inline; }
             .modal-hero { grid-template-columns: 220px 1fr; }
-            .rule-form { grid-template-columns: 1.5fr 1fr auto; }
         }
 
-        @media (min-width: 820px) {
+        @media (min-width: 860px) {
             .deals-grid {
                 grid-template-columns: repeat(3, minmax(0, 1fr));
             }
         }
 
-        @media (min-width: 1120px) {
+        @media (min-width: 1140px) {
             .deals-grid {
                 grid-template-columns: repeat(4, minmax(0, 1fr));
             }
@@ -1334,14 +1246,14 @@
         <div class="header-inner">
             <button type="button" id="btn-logo" class="logo-btn" aria-label="Yakaladım Anasayfa">
                 <span class="logo-mark">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
                         <path d="M7.5 10.5l2.2 2.2 4.3-4.4"></path>
                     </svg>
                 </span>
                 <span class="logo-text-wrap">
                     <span class="logo-wordmark">Yaka<span>ladım</span></span>
-                    <span class="logo-sub">Gerçek İndirim Takibi</span>
+                    <span class="logo-sub">Gerçek İndirim &amp; Fiyat Takip</span>
                 </span>
             </button>
 
@@ -1359,13 +1271,9 @@
 
             <div class="header-actions">
                 <button type="button" id="btn-tracking" class="h-btn" title="Takip Listem" aria-label="Takip Listem">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
                     <span class="h-label">Takip Listem</span>
                     <span id="tracking-badge" class="count-badge hidden">0</span>
-                </button>
-                <button type="button" id="btn-refresh" class="h-btn" title="Yenile" aria-label="Yenile">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>
-                    <span class="h-label">Yenile</span>
                 </button>
                 <button type="button" id="btn-drawer" class="h-btn" title="Hesabım &amp; Kategoriler" aria-label="Hesabım &amp; Kategoriler">
                     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
@@ -1376,41 +1284,45 @@
 
     <!-- ==================== MAIN CONTENT ==================== -->
     <main class="main-container">
-        <!-- Minimal Status Strip -->
+        <div id="demo-banner" class="demo-banner hidden">
+            <span>Örnek veri gösteriliyor &mdash; deals.json bulunamadı</span>
+            <button type="button" id="btn-dismiss-demo" class="close-btn" aria-label="Uyarıyı kapat">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+
         <section class="hero-banner">
             <div class="hero-left">
-                <div class="mode-heading" id="mode-heading">180 Günün En Düşüğü</div>
+                <div class="mode-heading" id="mode-heading">Gerçek İndirim Fırsatları</div>
                 <div class="mode-meta tabular">
-                    <span id="status-pill" class="status-pill demo"><span class="dot"></span> Yükleniyor...</span>
+                    <span id="status-pill" class="status-pill"><span class="dot"></span> Yükleniyor...</span>
                     <span id="hero-count">0 ürün</span>
                     <span id="hero-updated"></span>
                 </div>
             </div>
-            <div class="baseline-toggle">
-                <button type="button" id="bt-low180" class="bt-btn active">Sadece 180g En Düşük</button>
-                <button type="button" id="bt-all" class="bt-btn">Tüm Fırsatlar</button>
-            </div>
         </section>
 
-        <!-- Filters -->
         <section class="toolbar">
             <div id="cat-chips" class="pill-row" aria-label="Kategoriler"></div>
-            <div id="store-chips" class="pill-row" aria-label="Mağazalar"></div>
             <div class="toolbar-bottom">
                 <span id="deals-count" class="tabular" style="font-size:12px;font-weight:700;color:var(--muted);">0 fırsat listeleniyor</span>
-                <select id="sort-select" class="select-ctrl" aria-label="Sıralama">
-                    <option value="discount">En Büyük İndirim</option>
-                    <option value="price-asc">En Düşük Fiyat</option>
-                    <option value="price-desc">En Yüksek Fiyat</option>
-                    <option value="days-desc">En Uzun Takip</option>
-                </select>
+                <div class="toolbar-controls">
+                    <button type="button" id="btn-only-disc" class="toggle-pill">Sadece İndirimliler</button>
+                    <select id="store-select" class="select-ctrl" aria-label="Mağaza Filtresi">
+                        <option value="Tümü">Tüm Mağazalar</option>
+                    </select>
+                    <select id="sort-select" class="select-ctrl" aria-label="Sıralama">
+                        <option value="discount-pct">En Yüksek İndirim %</option>
+                        <option value="lowest-180">Son 180 Günün En Düşüğü</option>
+                        <option value="price-asc">En Düşük Fiyat</option>
+                        <option value="days-desc">En Çok Takip Edilen</option>
+                    </select>
+                </div>
             </div>
         </section>
 
-        <!-- Product Grid -->
         <section id="deals-grid" class="deals-grid"></section>
 
-        <!-- Empty State -->
         <div id="deals-empty" class="empty-box hidden">
             <h3 style="font-size:15.5px;font-weight:800;margin-bottom:6px;color:var(--text);">Eşleşen fırsat bulunamadı</h3>
             <p style="font-size:12.5px;color:var(--muted);margin-bottom:14px;">Filtreleri veya arama kelimesini sıfırlayıp tekrar deneyebilirsiniz.</p>
@@ -1419,7 +1331,7 @@
     </main>
 
     <footer class="site-footer">
-        <strong>Yakaladım</strong> &mdash; Tüm ürün bağlantıları aracı sitelerden arındırılır ve doğrudan satıcı mağazasına yönlendirilir.
+        <strong>Yakaladım</strong> &mdash; Tüm bağlantılar aracı sitelerden arındırılır ve doğrudan satıcı mağazasına yönlendirilir.
     </footer>
 
     <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
@@ -1427,10 +1339,10 @@
         <div class="modal-card">
             <div class="modal-head">
                 <div style="min-width:0;">
-                    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:5px;">
-                        <span id="m-store" class="store-tag"></span>
-                        <span id="m-cat" class="badge badge-low"></span>
-                        <span id="m-badge" class="badge badge-low-solid"></span>
+                    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:6px;">
+                        <span id="m-store" class="store-chip"></span>
+                        <span id="m-cat" class="low-chip"></span>
+                        <span id="m-low-badge" class="low-chip hidden">180g En Düşük</span>
                     </div>
                     <h2 id="m-title" style="font-size:15.5px;font-weight:800;line-height:1.3;color:var(--text);"></h2>
                 </div>
@@ -1442,22 +1354,21 @@
             <div class="modal-body">
                 <div class="modal-hero">
                     <div id="m-media" class="modal-media"></div>
-                    <div class="metrics-4 tabular">
-                        <div class="metric-box accent">
-                            <span class="metric-lbl">Güncel Fiyat</span>
-                            <span id="m-curr" class="metric-val"></span>
-                        </div>
-                        <div class="metric-box">
-                            <span class="metric-lbl">180g En Düşük</span>
-                            <span id="m-low180" class="metric-val"></span>
-                        </div>
-                        <div class="metric-box">
-                            <span class="metric-lbl">180g Ortalama</span>
-                            <span id="m-avg180" class="metric-val"></span>
-                        </div>
-                        <div class="metric-box">
-                            <span class="metric-lbl">60g Ortalama</span>
-                            <span id="m-avg60" class="metric-val"></span>
+                    <div style="display:flex;flex-direction:column;gap:10px;">
+                        <div class="modal-price-hero" id="m-price-hero"></div>
+                        <div class="stats-3 tabular">
+                            <div class="stat-box">
+                                <span class="stat-lbl">En Düşük</span>
+                                <span id="m-low-val" class="stat-val"></span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-lbl">Ortalama</span>
+                                <span id="m-avg-val" class="stat-val"></span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-lbl">Takip Günü</span>
+                                <span id="m-days-val" class="stat-val"></span>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1471,17 +1382,15 @@
                     </div>
                 </div>
 
-                <div class="chart-stage" id="chart-stage">
+                <div class="chart-stage">
                     <div id="chart-tooltip" class="chart-tooltip tabular hidden"></div>
                     <div id="chart-wrap" style="width:100%;height:100%;"></div>
                 </div>
-
-                <div id="m-note" class="note-box"></div>
             </div>
 
             <div class="modal-foot">
                 <button type="button" id="m-track-btn" class="btn-outline" style="height:38px;padding:0 14px;">Takip Listesine Ekle</button>
-                <a id="m-go-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="height:38px;padding:0 20px;font-size:12.5px;">Satıcıya Git &nearr;</a>
+                <a id="m-go-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" style="height:38px;padding:0 20px;font-size:12.5px;">Mağazaya Git &nearr;</a>
             </div>
         </div>
     </div>
@@ -1492,28 +1401,17 @@
             <div class="modal-head">
                 <div>
                     <h2 style="font-size:16px;font-weight:900;color:var(--text);">Takip Listem</h2>
-                    <div style="font-size:12px;color:var(--muted);">Anahtar kelime ve isteğe bağlı maksimum fiyat belirleyerek fırsatları yakala.</div>
+                    <div style="font-size:12px;color:var(--muted);">Kaydettiğiniz ürünlerin güncel ve eski fiyatları</div>
                 </div>
                 <button type="button" id="btn-close-tracking" class="close-btn" aria-label="Kapat">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
                 </button>
             </div>
-            <div class="modal-body">
-                <form id="rule-form" class="rule-form">
-                    <input type="text" id="rule-kw" class="form-input" required placeholder="Anahtar kelime (örn: robot süpürge, iphone)">
-                    <input type="number" id="rule-price" class="form-input tabular" min="1" step="any" placeholder="Maks. fiyat ₺ (opsiyonel)">
-                    <button type="submit" class="btn-primary" style="height:38px;padding:0 18px;">Kural Ekle</button>
-                </form>
-
-                <div>
-                    <div class="drawer-kicker" style="margin-bottom:6px;">Kayıtlı Kurallar</div>
-                    <div id="rules-list"></div>
-                </div>
-            </div>
+            <div class="modal-body" id="watchlist-body"></div>
         </div>
     </div>
 
-    <!-- ==================== RIGHT DRAWER (HESABIM & KATEGORİLER) ==================== -->
+    <!-- ==================== RIGHT DRAWER ==================== -->
     <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
     <aside id="right-drawer" class="drawer-panel" aria-label="Hesabım ve Kategoriler">
         <div class="drawer-head">
@@ -1527,30 +1425,23 @@
         </div>
 
         <div class="drawer-body">
-            <div class="summary-grid tabular">
-                <div class="summary-card">
-                    <span class="summary-lbl">Toplam Fırsat</span>
-                    <span id="sum-total" class="summary-val">0</span>
-                </div>
-                <div class="summary-card">
-                    <span class="summary-lbl">180g En Düşük</span>
-                    <span id="sum-low180" class="summary-val">0</span>
-                </div>
-                <div class="summary-card">
-                    <span class="summary-lbl">Takip Kuralı</span>
-                    <span id="sum-rules" class="summary-val">0</span>
-                </div>
-            </div>
-
             <div class="drawer-box">
                 <div class="drawer-kicker">Kategoriler</div>
-                <div id="drawer-cats" class="cat-list"></div>
+                <div id="drawer-cats" class="drawer-cat-grid"></div>
             </div>
 
             <div class="drawer-box">
-                <div class="drawer-kicker">Veri &amp; Önbellek</div>
-                <p id="drawer-updated" style="font-size:11.5px;color:var(--text-secondary);margin-bottom:10px;">
-                    Son güncelleme bilgisi yükleniyor...
+                <div class="drawer-kicker">Hızlı Erişim</div>
+                <button type="button" id="btn-drawer-watchlist" class="btn-outline" style="width:100%;height:38px;justify-content:space-between;padding:0 12px;">
+                    <span>Takip Listem</span>
+                    <span id="drawer-watch-count" class="low-chip tabular">0 ürün</span>
+                </button>
+            </div>
+
+            <div class="drawer-box">
+                <div class="drawer-kicker">Önbellek &amp; Veri Durumu</div>
+                <p id="drawer-updated" style="font-size:12px;color:var(--text-secondary);margin-bottom:10px;">
+                    Önbellek kontrol ediliyor...
                 </p>
                 <button type="button" id="btn-clear-cache" class="btn-cache">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14H6L5 6"></path><path d="M10 11v6M14 11v6"></path></svg>
@@ -1562,7 +1453,7 @@
 
     <!-- TOAST -->
     <div id="toast" class="toast hidden" role="status" aria-live="polite">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f8e4ea" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#f8e6ec" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
         <span id="toast-text"></span>
     </div>
 
@@ -1580,26 +1471,25 @@
             // ==================== CONSTANTS ====================
             var CATEGORIES = [
                 'Tümü',
-                'Ev & Yaşam',
                 'Teknoloji',
-                'Moda & Giyim',
+                'Giyim & Moda',
+                'Ev & Yaşam',
+                'Kozmetik & Bakım',
                 'Süpermarket',
-                'Kozmetik',
-                'Anne & Bebek',
                 'Spor & Outdoor',
-                'Diğer'
+                'Anne & Bebek',
+                'Kitap & Hobi'
             ];
 
             var BLOCKED_DOMAINS = [
-                'onu.al', 'onual.com', 'onual.co', 'zxro.com', 'bit.ly', 'tinyurl.com',
+                'onu.al', 'zxro.com', 'onual.com', 'onual.co', 'bit.ly', 'tinyurl.com',
                 't.co', 'cutt.ly', 'is.gd', 'rb.gy', 'shorturl.at', 't.ly', 'ow.ly',
                 'buff.ly', 'dlvr.it', 'lnk.bio', 'lnkd.in', 'goo.gl', 'tr.ee',
                 'reklamaction.com', 'click.linksynergy.com', 'go.skimresources.com',
-                'kuponla.com', 'ozelfirsat.com', 'yurticifirsat.com', 'indirim.me',
-                'l.instagram.com', 'l.facebook.com', 't.me', 'telegram.me'
+                'indirim.me', 'l.instagram.com', 'l.facebook.com', 't.me', 'telegram.me'
             ];
 
-            // ==================== SANITIZATION & HELPERS ====================
+            // ==================== HELPERS ====================
             function escapeHtml(str) {
                 return String(str == null ? '' : str)
                     .replace(/&/g, '&amp;')
@@ -1614,10 +1504,7 @@
                 if (!raw) return '';
                 try {
                     var parsed = new URL(raw);
-                    if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
-                        return parsed.href;
-                    }
-                    return '';
+                    return (parsed.protocol === 'http:' || parsed.protocol === 'https:') ? parsed.href : '';
                 } catch (e) {
                     return '';
                 }
@@ -1628,22 +1515,21 @@
                 if (!safe) return true;
                 try {
                     var host = new URL(safe).hostname.toLowerCase().replace(/^www\./, '');
-                    for (var i = 0; i < BLOCKED_DOMAINS.length; i++) {
-                        var dom = BLOCKED_DOMAINS[i];
-                        if (host === dom || host.endsWith('.' + dom)) return true;
-                    }
+                    return BLOCKED_DOMAINS.some(function (dom) {
+                        return host === dom || host.endsWith('.' + dom);
+                    });
                 } catch (e) {
                     return true;
                 }
-                return false;
             }
 
             function formatTL(val) {
                 var n = Number(val);
                 if (!isFinite(n)) n = 0;
+                var isWhole = Math.abs(n - Math.round(n)) < 0.005;
                 return n.toLocaleString('tr-TR', {
-                    minimumFractionDigits: 2,
-                    maximumFractionDigits: 2
+                    minimumFractionDigits: isWhole ? 0 : 2,
+                    maximumFractionDigits: isWhole ? 0 : 2
                 }) + ' ₺';
             }
 
@@ -1674,9 +1560,7 @@
             }
 
             function lsSet(k, v) {
-                try {
-                    window.localStorage.setItem(k, JSON.stringify(v));
-                } catch (e) {}
+                try { window.localStorage.setItem(k, JSON.stringify(v)); } catch (e) {}
             }
 
             function hasAny(text, keywords) {
@@ -1686,106 +1570,121 @@
                 return false;
             }
 
-            // ==================== AUTOMATIC TURKISH CATEGORY DETECTION ====================
-            // Appliance/product keywords are checked BEFORE brand names.
+            // ==================== PRICE META HELPER (CRITICAL) ====================
+            function getPriceMeta(item, mode) {
+                var curr = Number(item.price) || 0;
+                var refPrice = 0;
+                var refLabel = '';
+
+                var directFields = [item.oldPrice, item.old_price, item.prevPrice, item.originalPrice];
+                for (var i = 0; i < directFields.length; i++) {
+                    var dv = Number(directFields[i]);
+                    if (isFinite(dv) && dv > curr) {
+                        refPrice = dv;
+                        refLabel = 'Önceki Fiyat';
+                        break;
+                    }
+                }
+
+                if (!refPrice) {
+                    var rawHist = mode === 'search'
+                        ? (item.history60 || item.history180 || item.history)
+                        : (item.history180 || item.history60 || item.history);
+                    var hist = Array.isArray(rawHist)
+                        ? rawHist.map(Number).filter(function (n) { return isFinite(n) && n > 0; })
+                        : [];
+
+                    if (hist.length >= 2 && hist[hist.length - 2] > curr) {
+                        refPrice = hist[hist.length - 2];
+                        refLabel = 'Önceki Fiyat';
+                    } else if (hist.length >= 1) {
+                        var maxH = Math.max.apply(null, hist);
+                        if (maxH > curr) {
+                            refPrice = maxH;
+                            refLabel = mode === 'search' ? '60g En Yüksek' : '180g En Yüksek';
+                        }
+                    }
+                }
+
+                if (!refPrice) {
+                    var avgVal = Number(mode === 'search' ? (item.avg60 || item.avg180) : (item.avg180 || item.avg60));
+                    if (isFinite(avgVal) && avgVal > curr) {
+                        refPrice = avgVal;
+                        refLabel = mode === 'search' ? '60g Ort.' : '180g Ort.';
+                    }
+                }
+
+                var discountPct = (refPrice > curr && curr > 0)
+                    ? Math.round(((refPrice - curr) / refPrice) * 100)
+                    : 0;
+                var hasDiscount = refPrice > curr && discountPct >= 1;
+
+                return {
+                    curr: curr,
+                    refPrice: refPrice,
+                    discountPct: discountPct,
+                    hasDiscount: hasDiscount,
+                    refLabel: refLabel
+                };
+            }
+
+            // ==================== CATEGORY DETECTION & SVG ILLUSTRATIONS ====================
             function detectCategory(title, store) {
                 var t = String(title || '').toLowerCase();
                 var s = String(store || '').toLowerCase();
 
-                if (hasAny(t, [
-                    'robot', 'süpürge', 'vacuum', 'kahve makinesi', 'espresso', 'airfryer',
-                    'fritöz', 'ütü', 'tencere', 'tava', 'nevresim', 'çaydanlık', 'koltuk',
-                    'blender', 'mikser', 'tost', 'masa', 'lamba', 'buharlı'
-                ])) return 'Ev & Yaşam';
-
-                if (hasAny(t, [
-                    'bebek bezi', 'emzik', 'biberon', 'mama', 'puset', 'bebek arabası',
-                    'ıslak mendil', 'anne', 'bebek', 'oyuncak'
-                ])) return 'Anne & Bebek';
-
-                if (hasAny(t, [
-                    'sweatshirt', 'tişört', 'mont', 'pantolon', 'ayakkabı', 'elbise',
-                    'hoodie', 'ceket', 'kazak', 'gömlek', 'jean', 'sneaker', 'bot', 'çanta'
-                ])) return 'Moda & Giyim';
-
-                if (hasAny(t, [
-                    'telefon', 'laptop', 'tablet', 'kulaklık', 'monitör', 'ssd', 'şarj',
-                    'mouse', 'klavye', 'iphone', 'samsung', 'redmi', 'xiaomi', 'macbook',
-                    'airpods', 'powerbank', 'televizyon', 'tv', 'playstation', 'ps5'
-                ])) return 'Teknoloji';
-
-                if (hasAny(t, [
-                    'şampuan', 'parfüm', 'krem', 'ruj', 'serum', 'deodorant', 'makyaj',
-                    'losyon', 'güneş kremi', 'cilt bakım', 'saç bakım'
-                ])) return 'Kozmetik';
-
-                if (hasAny(t, [
-                    'deterjan', 'zeytinyağı', 'çay', 'makarna', 'süt', 'peynir',
-                    'kağıt havlu', 'tuvalet kağıdı', 'yumuşatıcı', 'bulaşık', 'pirinç', 'kahve'
-                ])) return 'Süpermarket';
-
-                if (hasAny(t, [
-                    'dumbell', 'kamp', 'çadır', 'bisiklet', 'mat', 'koşu', 'termos',
-                    'fitness', 'yoga', 'outdoor', 'sırt çantası'
-                ])) return 'Spor & Outdoor';
-
-                if (hasAny(s, ['bim', 'bİm', 'a101', 'şok', 'migros'])) return 'Süpermarket';
-
-                return 'Diğer';
+                if (hasAny(t, ['robot', 'süpürge', 'vacuum', 'kahve makinesi', 'espresso', 'airfryer', 'fritöz', 'ütü', 'tencere', 'tava', 'nevresim', 'blender', 'koltuk', 'masa', 'lamba'])) return 'Ev & Yaşam';
+                if (hasAny(t, ['bebek bezi', 'emzik', 'biberon', 'mama', 'puset', 'bebek', 'anne'])) return 'Anne & Bebek';
+                if (hasAny(t, ['sweatshirt', 'tişört', 'mont', 'pantolon', 'ayakkabı', 'elbise', 'hoodie', 'ceket', 'kazak', 'gömlek', 'jean', 'sneaker', 'bot'])) return 'Giyim & Moda';
+                if (hasAny(t, ['telefon', 'laptop', 'tablet', 'kulaklık', 'monitör', 'ssd', 'şarj', 'mouse', 'klavye', 'iphone', 'samsung', 'redmi', 'xiaomi', 'macbook', 'airpods', 'tv'])) return 'Teknoloji';
+                if (hasAny(t, ['şampuan', 'parfüm', 'krem', 'ruj', 'serum', 'deodorant', 'makyaj', 'güneş kremi', 'losyon'])) return 'Kozmetik & Bakım';
+                if (hasAny(t, ['deterjan', 'zeytinyağı', 'çay', 'makarna', 'süt', 'peynir', 'kağıt havlu', 'tuvalet kağıdı', 'yumuşatıcı', 'kahve'])) return 'Süpermarket';
+                if (hasAny(t, ['dumbell', 'kamp', 'çadır', 'bisiklet', 'koşu', 'termos', 'fitness', 'yoga', 'outdoor'])) return 'Spor & Outdoor';
+                if (hasAny(t, ['kitap', 'roman', 'lego', 'puzzle', 'oyuncak', 'kırtasiye'])) return 'Kitap & Hobi';
+                if (hasAny(s, ['bim', 'a101', 'şok', 'migros'])) return 'Süpermarket';
+                if (hasAny(s, ['gratis', 'watsons', 'sephora', 'rossmann'])) return 'Kozmetik & Bakım';
+                return 'Ev & Yaşam';
             }
 
-            // ==================== DUSTY PINK INLINE SVG ILLUSTRATIONS ====================
             function getCategorySvg(title, category) {
                 var t = String(title || '').toLowerCase();
                 var shape = '';
 
                 if (hasAny(t, ['robot', 'süpürge', 'vacuum'])) {
-                    shape = '<circle cx="100" cy="62" r="35" fill="#7a384e" stroke="#e8a4b8" stroke-width="3"/>' +
-                            '<circle cx="100" cy="62" r="23" fill="#944a62"/>' +
-                            '<circle cx="100" cy="48" r="7" fill="#fdf2f5"/>' +
-                            '<rect x="86" y="74" width="28" height="4" rx="2" fill="#e8a4b8"/>';
-                } else if (hasAny(t, ['airfryer', 'fritöz', 'kahve', 'espresso', 'blender'])) {
-                    shape = '<rect x="68" y="20" width="64" height="84" rx="16" fill="#b5657d"/>' +
+                    shape = '<circle cx="100" cy="62" r="34" fill="#7d2e49" stroke="#e8a4b8" stroke-width="3"/>' +
+                            '<circle cx="100" cy="62" r="22" fill="#944a62"/>' +
+                            '<circle cx="100" cy="48" r="7" fill="#fdf2f5"/>';
+                } else if (hasAny(t, ['airfryer', 'fritöz', 'kahve', 'espresso'])) {
+                    shape = '<rect x="68" y="20" width="64" height="84" rx="16" fill="#c06c84"/>' +
                             '<circle cx="100" cy="36" r="6" fill="#fdf2f5"/>' +
-                            '<rect x="78" y="54" width="44" height="38" rx="8" fill="#7a384e"/>' +
-                            '<rect x="91" y="64" width="18" height="5" rx="2.5" fill="#e8a4b8"/>';
+                            '<rect x="78" y="54" width="44" height="38" rx="8" fill="#7d2e49"/>';
                 } else if (category === 'Teknoloji') {
-                    shape = '<rect x="70" y="14" width="60" height="94" rx="11" fill="#7a384e" stroke="#e8a4b8" stroke-width="2.5"/>' +
-                            '<rect x="77" y="22" width="46" height="70" rx="5" fill="#b5657d"/>' +
+                    shape = '<rect x="70" y="14" width="60" height="94" rx="11" fill="#7d2e49" stroke="#e8a4b8" stroke-width="2.5"/>' +
+                            '<rect x="77" y="22" width="46" height="70" rx="5" fill="#c06c84"/>' +
                             '<circle cx="100" cy="100" r="3" fill="#fdf2f5"/>';
-                } else if (category === 'Moda & Giyim') {
-                    shape = '<path d="M64 34 L82 22 L100 32 L118 22 L136 34 L148 62 L132 68 L126 52 L126 100 L74 100 L74 52 L68 68 L52 62 Z" fill="#c97b92"/>' +
+                } else if (category === 'Giyim & Moda') {
+                    shape = '<path d="M64 34 L82 22 L100 32 L118 22 L136 34 L148 62 L132 68 L126 52 L126 100 L74 100 L74 52 L68 68 L52 62 Z" fill="#c06c84"/>' +
                             '<path d="M88 26 Q100 40 112 26" fill="none" stroke="#fdf2f5" stroke-width="4"/>';
+                } else if (category === 'Kozmetik & Bakım') {
+                    shape = '<rect x="78" y="34" width="44" height="68" rx="10" fill="#e8a4b8"/>' +
+                            '<rect x="88" y="18" width="24" height="16" rx="3" fill="#7d2e49"/>' +
+                            '<rect x="86" y="56" width="28" height="24" rx="4" fill="#fdf2f5"/>';
                 } else if (category === 'Süpermarket') {
                     shape = '<path d="M64 40 H136 L128 102 H72 Z" fill="#c06c84"/>' +
                             '<path d="M82 40 C82 18, 118 18, 118 40" fill="none" stroke="#944a62" stroke-width="6"/>' +
                             '<rect x="82" y="62" width="36" height="18" rx="4" fill="#fdf2f5"/>';
-                } else if (category === 'Kozmetik') {
-                    shape = '<rect x="78" y="34" width="44" height="68" rx="10" fill="#c97b92"/>' +
-                            '<rect x="88" y="18" width="24" height="16" rx="3" fill="#7a384e"/>' +
-                            '<rect x="86" y="56" width="28" height="24" rx="4" fill="#fdf2f5"/>';
-                } else if (category === 'Anne & Bebek') {
-                    shape = '<circle cx="100" cy="56" r="24" fill="#e8a4b8"/>' +
-                            '<path d="M68 102 C68 80, 132 80, 132 102 Z" fill="#b5657d"/>' +
-                            '<circle cx="92" cy="52" r="3" fill="#7a384e"/>' +
-                            '<circle cx="108" cy="52" r="3" fill="#7a384e"/>';
-                } else if (category === 'Spor & Outdoor') {
-                    shape = '<rect x="48" y="42" width="16" height="44" rx="5" fill="#7a384e"/>' +
-                            '<rect x="136" y="42" width="16" height="44" rx="5" fill="#7a384e"/>' +
-                            '<rect x="64" y="58" width="72" height="12" rx="4" fill="#c97b92"/>';
                 } else {
-                    shape = '<path d="M58 30 H110 L142 62 L106 96 L72 62 Z" fill="#b5657d"/>' +
+                    shape = '<path d="M58 30 H110 L142 62 L106 96 L72 62 Z" fill="#c06c84"/>' +
                             '<circle cx="82" cy="50" r="6.5" fill="#fdf2f5"/>' +
                             '<path d="M92 68 l10 10 19-19" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>';
                 }
 
                 return '<svg viewBox="0 0 200 124" xmlns="http://www.w3.org/2000/svg">' +
-                    '<ellipse cx="100" cy="112" rx="46" ry="4.5" fill="#c97b92" opacity="0.2"/>' +
+                    '<ellipse cx="100" cy="112" rx="46" ry="4.5" fill="#c06c84" opacity="0.22"/>' +
                     shape +
                     '</svg>';
             }
 
-            // Valid http/https image with NO crossorigin attribute so CDNs like cdn4.telesco.pe never block
             function buildMediaHtml(item) {
                 var imgUrl = safeHttpUrl(item.image);
                 var fallback = '<div class="media-fallback">' + getCategorySvg(item.title, item.category) + '</div>';
@@ -1802,135 +1701,92 @@
                 }
             }, true);
 
-            // ==================== REALISTIC TURKISH DEMO DATA ====================
+            // ==================== FALLBACK DEMO DATA (ONLY IF ./deals.json FAILS) ====================
             var DEMO_DEALS = [
                 {
-                    id: 'demo-xiaomi-h50',
-                    title: 'Xiaomi Robot Vacuum H50 Robot Süpürge',
-                    store: 'Trendyol',
-                    url: 'https://www.trendyol.com/',
+                    id: 'demo-airfryer',
+                    title: 'Philips Airfryer XXL Smart 7.3L Sıcak Hava Fritözü',
+                    store: 'Amazon',
+                    url: 'https://www.amazon.com.tr/',
                     image: '',
-                    price: 18499.0,
-                    low180: 18499.0,
-                    avg180: 18499.0,
+                    category: 'Ev & Yaşam',
+                    price: 5199,
+                    low180: 5199,
+                    avg180: 7190,
                     isLowest180: true,
-                    low60: 18499.0,
-                    avg60: 18499.0,
-                    daysTracked: 1,
-                    history180: [18499.0],
-                    history60: [18499.0]
+                    low60: 5199,
+                    avg60: 6690,
+                    daysTracked: 45,
+                    history180: [7899, 7599, 7299, 6999, 6599, 6299, 5199],
+                    history60: [6999, 6599, 6299, 5199]
                 },
                 {
-                    id: 'demo-trendgar',
-                    title: 'Trendgar Kahve ve Bej 2li Dik Yakalı Oversize Sweatshirt',
-                    store: 'Trendyol',
-                    url: 'https://www.trendyol.com/',
-                    image: '',
-                    price: 541.0,
-                    low180: 541.0,
-                    avg180: 789.0,
-                    isLowest180: true,
-                    low60: 541.0,
-                    avg60: 695.0,
-                    daysTracked: 24,
-                    history180: [829, 799, 780, 750, 729, 699, 675, 649, 610, 589, 541],
-                    history60: [729, 699, 675, 649, 610, 589, 541]
-                },
-                {
-                    id: 'demo-iphone15',
+                    id: 'demo-iphone',
                     title: 'Apple iPhone 15 128 GB Akıllı Telefon',
                     store: 'Hepsiburada',
                     url: 'https://www.hepsiburada.com/',
                     image: '',
-                    price: 46499.0,
-                    low180: 46499.0,
-                    avg180: 52999.0,
+                    category: 'Teknoloji',
+                    price: 46499,
+                    low180: 46499,
+                    avg180: 52999,
                     isLowest180: true,
-                    low60: 46499.0,
-                    avg60: 50499.0,
+                    low60: 46499,
+                    avg60: 50499,
                     daysTracked: 62,
-                    history180: [55999, 54499, 53299, 52499, 51499, 49999, 48999, 47999, 46499],
-                    history60: [51499, 49999, 48999, 47999, 46499]
+                    history180: [55999, 54499, 53299, 51499, 49999, 48999, 46499],
+                    history60: [51499, 49999, 48999, 46499]
                 },
                 {
-                    id: 'demo-philips-air',
-                    title: 'Philips Airfryer XXL Smart 7.3L Fritöz',
-                    store: 'Amazon',
-                    url: 'https://www.amazon.com.tr/',
+                    id: 'demo-sweat',
+                    title: 'Trendgar 2li Dik Yakalı Oversize Sweatshirt',
+                    store: 'Trendyol',
+                    url: 'https://www.trendyol.com/',
                     image: '',
-                    price: 5199.0,
-                    low180: 5199.0,
-                    avg180: 7499.0,
+                    category: 'Giyim & Moda',
+                    price: 541,
+                    low180: 541,
+                    avg180: 789,
                     isLowest180: true,
-                    low60: 5199.0,
-                    avg60: 6599.0,
-                    daysTracked: 45,
-                    history180: [7999, 7599, 7199, 6899, 6299, 5899, 5499, 5199],
-                    history60: [6899, 6299, 5899, 5499, 5199]
+                    low60: 541,
+                    avg60: 695,
+                    daysTracked: 24,
+                    history180: [829, 799, 749, 699, 649, 541],
+                    history60: [749, 699, 649, 541]
+                },
+                {
+                    id: 'demo-krem',
+                    title: 'La Roche-Posay Anthelios SPF50+ Güneş Kremi 50 ml',
+                    store: 'Gratis',
+                    url: 'https://www.gratis.com/',
+                    image: '',
+                    category: 'Kozmetik & Bakım',
+                    price: 689,
+                    low180: 689,
+                    avg180: 910,
+                    isLowest180: true,
+                    low60: 689,
+                    avg60: 845,
+                    daysTracked: 54,
+                    history180: [949, 920, 880, 845, 790, 689],
+                    history60: [880, 845, 790, 689]
                 },
                 {
                     id: 'demo-kahve',
-                    title: 'Delonghi Magnifica Evo Tam Otomatik Kahve Makinesi',
+                    title: 'Delonghi Magnifica Evo Otomatik Kahve Makinesi',
                     store: 'Teknosa',
                     url: 'https://www.teknosa.com/',
                     image: '',
-                    price: 16999.0,
-                    low180: 16999.0,
-                    avg180: 21499.0,
+                    category: 'Ev & Yaşam',
+                    price: 16999,
+                    low180: 16999,
+                    avg180: 21499,
                     isLowest180: true,
-                    low60: 16999.0,
-                    avg60: 19899.0,
+                    low60: 16999,
+                    avg60: 19899,
                     daysTracked: 38,
-                    history180: [22999, 21999, 21200, 20499, 19800, 18999, 17999, 16999],
-                    history60: [20499, 19800, 18999, 17999, 16999]
-                },
-                {
-                    id: 'demo-zeytinyagi',
-                    title: 'Komili Riviera Zeytinyağı 5 L Teneke',
-                    store: 'Migros',
-                    url: 'https://www.migros.com.tr/',
-                    image: '',
-                    price: 1149.0,
-                    low180: 1149.0,
-                    avg180: 1490.0,
-                    isLowest180: true,
-                    low60: 1149.0,
-                    avg60: 1380.0,
-                    daysTracked: 29,
-                    history180: [1590, 1520, 1490, 1420, 1360, 1290, 1210, 1149],
-                    history60: [1420, 1360, 1290, 1210, 1149]
-                },
-                {
-                    id: 'demo-parfum',
-                    title: 'La Roche-Posay Anthelios SPF50+ Güneş Kremi 50 ml',
-                    store: 'Amazon',
-                    url: 'https://www.amazon.com.tr/',
-                    image: '',
-                    price: 689.0,
-                    low180: 689.0,
-                    avg180: 899.0,
-                    isLowest180: true,
-                    low60: 689.0,
-                    avg60: 825.0,
-                    daysTracked: 54,
-                    history180: [949, 920, 890, 860, 825, 790, 745, 689],
-                    history60: [825, 790, 745, 689]
-                },
-                {
-                    id: 'demo-prima',
-                    title: 'Prima Premium Care 4 Beden Bebek Bezi 136 Adet',
-                    store: 'Hepsiburada',
-                    url: 'https://www.hepsiburada.com/',
-                    image: '',
-                    price: 899.0,
-                    low180: 899.0,
-                    avg180: 1190.0,
-                    isLowest180: true,
-                    low60: 899.0,
-                    avg60: 1090.0,
-                    daysTracked: 41,
-                    history180: [1250, 1210, 1180, 1120, 1080, 1010, 950, 899],
-                    history60: [1120, 1080, 1010, 950, 899]
+                    history180: [22999, 21999, 20499, 19800, 18999, 16999],
+                    history60: [20499, 19800, 18999, 16999]
                 },
                 {
                     id: 'demo-termos',
@@ -1938,15 +1794,16 @@
                     store: 'n11',
                     url: 'https://www.n11.com/',
                     image: '',
-                    price: 1799.0,
-                    low180: 1699.0,
-                    avg180: 2199.0,
+                    category: 'Spor & Outdoor',
+                    price: 1799,
+                    low180: 1699,
+                    avg180: 2199,
                     isLowest180: false,
-                    low60: 1799.0,
-                    avg60: 2049.0,
+                    low60: 1799,
+                    avg60: 2049,
                     daysTracked: 70,
-                    history180: [2399, 2299, 2149, 1999, 1699, 1899, 2049, 1899, 1799],
-                    history60: [2049, 1949, 1899, 1799]
+                    history180: [2399, 2299, 2149, 1999, 2049, 1799],
+                    history60: [2049, 1949, 1799]
                 }
             ];
 
@@ -1955,21 +1812,39 @@
                 allDeals: [],
                 isLive: false,
                 updatedAt: '',
-                onlyLowest180: true,
                 selectedCategory: 'Tümü',
                 selectedStore: 'Tümü',
-                sortBy: 'discount',
+                onlyDiscounted: false,
+                sortBy: 'discount-pct',
                 searchQuery: '',
                 modalDealId: null,
                 modalRange: 180,
-                rules: lsGet('yk_rules', [
-                    { id: 1, keyword: 'robot süpürge', targetPrice: null },
-                    { id: 2, keyword: 'iphone', targetPrice: 48000 }
-                ])
+                watchlist: lsGet('yk_watchlist', [])
             };
 
-            function saveRules() {
-                lsSet('yk_rules', state.rules);
+            function saveWatchlist() {
+                lsSet('yk_watchlist', state.watchlist);
+            }
+
+            function isWatched(id) {
+                return state.watchlist.indexOf(id) !== -1;
+            }
+
+            function toggleWatch(id) {
+                var idx = state.watchlist.indexOf(id);
+                if (idx === -1) {
+                    state.watchlist.unshift(id);
+                    showToast('Takip Listesine eklendi');
+                } else {
+                    state.watchlist.splice(idx, 1);
+                    showToast('Takip Listesinden çıkarıldı');
+                }
+                saveWatchlist();
+                renderAll();
+                if (state.modalDealId === id) {
+                    var d = getDealById(id);
+                    if (d) updateModalTrackBtn(d);
+                }
             }
 
             function normalizeDeal(raw) {
@@ -1987,28 +1862,25 @@
                 var title = String(raw.title || 'İndirimli Ürün');
                 var store = String(raw.store || 'Diğer');
                 var rawImg = raw.image || raw.img || raw.imageUrl || raw.photo || '';
-                var imgUrl = safeHttpUrl(rawImg);
-                var validUrl = safeHttpUrl(raw.url);
-                var low180 = Number(raw.low180) || Math.min.apply(null, h180);
-                var avg180 = Number(raw.avg180) || price;
-                var low60 = Number(raw.low60) || Math.min.apply(null, h60);
-                var avg60 = Number(raw.avg60) || price;
-                var days = Number(raw.daysTracked) || h180.length;
 
                 return {
                     id: String(raw.id || title),
                     title: title,
                     store: store,
-                    url: validUrl,
-                    image: imgUrl,
+                    url: safeHttpUrl(raw.url),
+                    image: safeHttpUrl(rawImg),
                     category: raw.category || detectCategory(title, store),
                     price: price,
-                    low180: low180,
-                    avg180: avg180,
-                    isLowest180: Boolean(raw.isLowest180 !== undefined ? raw.isLowest180 : price <= low180),
-                    low60: low60,
-                    avg60: avg60,
-                    daysTracked: days,
+                    oldPrice: raw.oldPrice,
+                    old_price: raw.old_price,
+                    prevPrice: raw.prevPrice,
+                    originalPrice: raw.originalPrice,
+                    low180: Number(raw.low180) || Math.min.apply(null, h180),
+                    avg180: Number(raw.avg180) || price,
+                    isLowest180: Boolean(raw.isLowest180 !== undefined ? raw.isLowest180 : price <= Math.min.apply(null, h180)),
+                    low60: Number(raw.low60) || Math.min.apply(null, h60),
+                    avg60: Number(raw.avg60) || price,
+                    daysTracked: Number(raw.daysTracked) || h180.length,
                     history180: h180,
                     history60: h60
                 };
@@ -2021,25 +1893,6 @@
                 return null;
             }
 
-            function getDiscountPct(d, use60) {
-                var avg = use60 ? d.avg60 : d.avg180;
-                if (!avg || avg <= d.price) return 0;
-                return Math.round(((avg - d.price) / avg) * 100);
-            }
-
-            function matchesAnyRule(d) {
-                for (var i = 0; i < state.rules.length; i++) {
-                    var r = state.rules[i];
-                    var kw = String(r.keyword || '').toLowerCase();
-                    if (!kw) continue;
-                    var hay = (d.title + ' ' + d.store + ' ' + d.category).toLowerCase();
-                    if (hay.indexOf(kw) === -1) continue;
-                    if (r.targetPrice && d.price > Number(r.targetPrice)) continue;
-                    return true;
-                }
-                return false;
-            }
-
             // ==================== TOAST ====================
             var toastTimer = null;
             function showToast(msg) {
@@ -2047,65 +1900,57 @@
                 document.getElementById('toast-text').textContent = msg;
                 el.classList.remove('hidden');
                 if (toastTimer) clearTimeout(toastTimer);
-                toastTimer = setTimeout(function () { el.classList.add('hidden'); }, 2600);
+                toastTimer = setTimeout(function () { el.classList.add('hidden'); }, 2400);
             }
 
-            // ==================== FETCH LIVE ./deals.json ====================
+            // ==================== DATA LOAD (ANTI-CACHE) ====================
             function updateStatusUI() {
                 var pill = document.getElementById('status-pill');
                 var updatedEl = document.getElementById('hero-updated');
                 var countEl = document.getElementById('hero-count');
                 var dSource = document.getElementById('drawer-source');
                 var dUpdated = document.getElementById('drawer-updated');
+                var demoBanner = document.getElementById('demo-banner');
 
                 var ts = formatTRDate(state.updatedAt);
                 countEl.textContent = state.allDeals.length + ' ürün';
 
                 if (state.isLive) {
-                    pill.className = 'status-pill live';
+                    demoBanner.classList.add('hidden');
                     pill.innerHTML = '<span class="dot"></span> Canlı Veri';
                     updatedEl.textContent = ts ? '• Son güncelleme: ' + ts : '';
-                    dSource.textContent = 'Kaynak: Canlı Veri (deals.json)';
+                    dSource.textContent = 'Kaynak: Canlı deals.json';
                     dUpdated.textContent = ts ? 'Son güncelleme: ' + ts : 'Canlı veri bağlantısı aktif.';
                 } else {
-                    pill.className = 'status-pill demo';
-                    pill.innerHTML = '<span class="dot"></span> Demo Önizleme';
-                    updatedEl.textContent = '• Örnek veriler gösteriliyor';
-                    dSource.textContent = 'Kaynak: Demo Önizleme';
-                    dUpdated.textContent = 'deals.json dosyasına ulaşılamadığı için örnek veriler gösteriliyor.';
+                    demoBanner.classList.remove('hidden');
+                    pill.innerHTML = '<span class="dot"></span> Örnek Veri';
+                    updatedEl.textContent = '';
+                    dSource.textContent = 'Kaynak: Örnek Veri';
+                    dUpdated.textContent = 'deals.json bulunamadı; önizleme verileri gösteriliyor.';
                 }
             }
 
-            function loadDeals(isManual) {
-                var btn = document.getElementById('btn-refresh');
-                btn.classList.add('loading');
-
+            function loadDeals() {
                 fetch('./deals.json?t=' + Date.now(), { cache: 'no-store' })
                     .then(function (res) {
                         if (!res.ok) throw new Error('HTTP ' + res.status);
                         return res.json();
                     })
                     .then(function (data) {
-                        if (data && Array.isArray(data.deals) && data.deals.length > 0) {
-                            var clean = data.deals.filter(function (item) {
-                                return item && item.url && !isBridgeDomain(item.url);
-                            });
-                            state.allDeals = clean.map(normalizeDeal);
-                            state.isLive = true;
-                            state.updatedAt = data.updatedAt || '';
-                            if (isManual) showToast('Canlı veriler yenilendi');
-                        } else {
-                            throw new Error('empty');
-                        }
+                        var list = Array.isArray(data) ? data : (data && Array.isArray(data.deals) ? data.deals : []);
+                        var clean = list.filter(function (item) {
+                            return item && item.url && !isBridgeDomain(item.url);
+                        });
+                        state.allDeals = clean.map(normalizeDeal);
+                        state.isLive = true;
+                        state.updatedAt = (data && data.updatedAt) ? data.updatedAt : '';
                     })
                     .catch(function () {
                         state.allDeals = DEMO_DEALS.map(normalizeDeal);
                         state.isLive = false;
                         state.updatedAt = '';
-                        if (isManual) showToast('Demo Önizleme yüklendi');
                     })
                     .finally(function () {
-                        btn.classList.remove('loading');
                         updateStatusUI();
                         renderAll();
                     });
@@ -2133,28 +1978,47 @@
                 Promise.all(tasks)
                     .catch(function () {})
                     .finally(function () {
-                        var url = window.location.pathname + '?r=' + Date.now();
-                        window.location.replace(url);
+                        window.location.replace(window.location.pathname + '?r=' + Date.now());
                     });
             }
 
-            // ==================== RENDER FUNCTIONS ====================
+            // ==================== RENDER PRICE BLOCK ====================
+            function renderPriceBlockHtml(item, mode, extraClass) {
+                var pm = getPriceMeta(item, mode);
+                var oldHtml = pm.hasDiscount
+                    ? '<del class="price-old">' + escapeHtml(formatTL(pm.refPrice)) + '</del>'
+                    : '';
+                var discHtml = pm.hasDiscount
+                    ? '<span class="discount-pill">-%' + pm.discountPct + '</span>'
+                    : '';
+
+                return '<div class="price-block' + (extraClass ? ' ' + extraClass : '') + '">' +
+                    oldHtml +
+                    '<div class="price-current-row">' +
+                        '<span class="price-now">' + escapeHtml(formatTL(pm.curr)) + '</span>' +
+                        discHtml +
+                    '</div>' +
+                '</div>';
+            }
+
+            // ==================== RENDER UI ====================
             function renderCategoryChips() {
-                document.getElementById('cat-chips').innerHTML = CATEGORIES.map(function (cat) {
+                var html = CATEGORIES.map(function (cat) {
                     var act = state.selectedCategory === cat;
                     return '<button type="button" class="chip-btn' + (act ? ' active' : '') + '" data-cat="' + escapeHtml(cat) + '">' + escapeHtml(cat) + '</button>';
                 }).join('');
+                document.getElementById('cat-chips').innerHTML = html;
+                document.getElementById('drawer-cats').innerHTML = html;
             }
 
-            function renderStoreChips() {
+            function renderStoreSelect() {
                 var map = {};
                 state.allDeals.forEach(function (d) { map[d.store] = true; });
                 var stores = ['Tümü'].concat(Object.keys(map).sort());
                 if (stores.indexOf(state.selectedStore) === -1) state.selectedStore = 'Tümü';
-                document.getElementById('store-chips').innerHTML = stores.map(function (st) {
-                    var act = state.selectedStore === st;
-                    return '<button type="button" class="store-chip-btn' + (act ? ' active' : '') + '" data-store="' + escapeHtml(st) + '">' +
-                        (st === 'Tümü' ? 'Tüm Mağazalar' : escapeHtml(st)) + '</button>';
+                document.getElementById('store-select').innerHTML = stores.map(function (st) {
+                    var sel = state.selectedStore === st ? ' selected' : '';
+                    return '<option value="' + escapeHtml(st) + '"' + sel + '>' + (st === 'Tümü' ? 'Tüm Mağazalar' : escapeHtml(st)) + '</option>';
                 }).join('');
             }
 
@@ -2162,15 +2026,16 @@
                 var grid = document.getElementById('deals-grid');
                 var empty = document.getElementById('deals-empty');
                 var q = state.searchQuery.trim().toLowerCase();
+                var mode = q ? 'search' : 'home';
 
                 document.getElementById('mode-heading').textContent = q
-                    ? '60 Günlük Arama Analizi: "' + state.searchQuery.trim() + '"'
-                    : (state.onlyLowest180 ? '180 Günün En Düşüğü' : 'Tüm Fırsatlar');
+                    ? '60 Günlük Arama: "' + state.searchQuery.trim() + '"'
+                    : 'Gerçek İndirim Fırsatları';
 
                 var list = state.allDeals.filter(function (d) {
-                    if (state.onlyLowest180 && !q && !d.isLowest180 && d.price > d.low180) return false;
                     if (state.selectedCategory !== 'Tümü' && d.category !== state.selectedCategory) return false;
                     if (state.selectedStore !== 'Tümü' && d.store !== state.selectedStore) return false;
+                    if (state.onlyDiscounted && !getPriceMeta(d, mode).hasDiscount) return false;
                     if (q) {
                         var hay = (d.title + ' ' + d.store + ' ' + d.category).toLowerCase();
                         if (hay.indexOf(q) === -1) return false;
@@ -2179,10 +2044,15 @@
                 });
 
                 list.sort(function (a, b) {
+                    if (state.sortBy === 'lowest-180') {
+                        var al = (a.isLowest180 && a.daysTracked >= 2) ? 0 : 1;
+                        var bl = (b.isLowest180 && b.daysTracked >= 2) ? 0 : 1;
+                        if (al !== bl) return al - bl;
+                        return getPriceMeta(b, mode).discountPct - getPriceMeta(a, mode).discountPct;
+                    }
                     if (state.sortBy === 'price-asc') return a.price - b.price;
-                    if (state.sortBy === 'price-desc') return b.price - a.price;
                     if (state.sortBy === 'days-desc') return b.daysTracked - a.daysTracked;
-                    return getDiscountPct(b, Boolean(q)) - getDiscountPct(a, Boolean(q));
+                    return getPriceMeta(b, mode).discountPct - getPriceMeta(a, mode).discountPct;
                 });
 
                 document.getElementById('deals-count').textContent = list.length + ' fırsat listeleniyor';
@@ -2195,43 +2065,35 @@
                 empty.classList.add('hidden');
 
                 grid.innerHTML = list.map(function (d) {
-                    var disc = getDiscountPct(d, Boolean(q));
-                    var avgRef = q ? d.avg60 : d.avg180;
-                    var isMatched = matchesAnyRule(d);
-                    var lowLabel = q
-                        ? (d.price <= d.low60 ? '60g En Düşük' : '60g Analiz')
-                        : (d.isLowest180 ? '180g En Düşük' : d.daysTracked + 'g Takip');
+                    var watched = isWatched(d.id);
+                    var pm = getPriceMeta(d, mode);
+                    var note = pm.refLabel === 'Önceki Fiyat'
+                        ? 'İndirim öncesi fiyata göre'
+                        : d.daysTracked + ' gün takip';
+                    var showLowChip = d.isLowest180 && d.daysTracked >= 2;
 
-                    return '<article class="deal-card' + (isMatched ? ' matched-rule' : '') + '">' +
+                    return '<article class="deal-card">' +
                         '<div class="card-media" data-action="open" data-id="' + escapeHtml(d.id) + '">' +
                             buildMediaHtml(d) +
-                            '<div class="badge-tl">' +
-                                '<span class="badge badge-low">' + escapeHtml(lowLabel) + '</span>' +
-                                (isMatched ? '<span class="badge badge-watch">Takip Eşleşmesi</span>' : '') +
+                            '<div class="card-top-left">' +
+                                '<span class="store-chip">' + escapeHtml(d.store) + '</span>' +
+                                (showLowChip ? '<span class="low-chip">180g En Düşük</span>' : '') +
                             '</div>' +
-                            (disc > 0 ? '<div class="badge-tr"><span class="badge badge-disc tabular">-%' + disc + '</span></div>' : '') +
+                            '<button type="button" class="fav-btn' + (watched ? ' active' : '') + '" data-action="watch" data-id="' + escapeHtml(d.id) + '" aria-label="Takip Listesine Ekle">' +
+                                '<svg width="16" height="16" viewBox="0 0 24 24" fill="' + (watched ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>' +
+                            '</button>' +
                         '</div>' +
                         '<div class="card-body">' +
                             '<div>' +
-                                '<div class="meta-row">' +
-                                    '<span class="store-tag">' + escapeHtml(d.store) + '</span>' +
-                                    '<span class="cat-text">' + escapeHtml(d.category) + '</span>' +
-                                '</div>' +
+                                '<div class="cat-label">' + escapeHtml(d.category) + '</div>' +
                                 '<h3 class="card-title" data-action="open" data-id="' + escapeHtml(d.id) + '">' + escapeHtml(d.title) + '</h3>' +
                             '</div>' +
-                            '<div style="display:flex;flex-direction:column;gap:9px;">' +
-                                '<div class="price-block tabular">' +
-                                    '<span class="price-now">' + formatTL(d.price) + '</span>' +
-                                    '<div class="price-meta">' +
-                                        (avgRef > d.price
-                                            ? '<span class="price-avg">' + (q ? '60g' : '180g') + ' ort: ' + formatTL(avgRef) + '</span>'
-                                            : '<span>' + (q ? '60g' : '180g') + ' başlangıç fiyatı</span>') +
-                                        '<span>' + d.daysTracked + ' gün</span>' +
-                                    '</div>' +
-                                '</div>' +
+                            '<div style="display:flex;flex-direction:column;gap:8px;">' +
+                                renderPriceBlockHtml(d, mode, '') +
+                                '<div class="track-note tabular">' + escapeHtml(note) + '</div>' +
                                 '<div class="card-actions">' +
                                     '<button type="button" class="btn-outline" data-action="open" data-id="' + escapeHtml(d.id) + '">Fiyat Geçmişi</button>' +
-                                    '<a href="' + escapeHtml(d.url || '#') + '" target="_blank" rel="noopener noreferrer" class="btn-primary">Satıcıya Git &nearr;</a>' +
+                                    '<a href="' + escapeHtml(d.url || '#') + '" target="_blank" rel="noopener noreferrer" class="btn-primary">Mağazaya Git &nearr;</a>' +
                                 '</div>' +
                             '</div>' +
                         '</div>' +
@@ -2239,7 +2101,7 @@
                 }).join('');
             }
 
-            // ==================== LIVE SEARCH DROPDOWN (60G BASELINE) ====================
+            // ==================== LIVE SEARCH DROPDOWN ====================
             function renderSearchDropdown(query) {
                 var dd = document.getElementById('search-dropdown');
                 var clr = document.getElementById('search-clear');
@@ -2265,17 +2127,20 @@
 
                 var html = '<div class="dd-head"><span>60 Günlük Arama Analizi</span><span>' + matches.length + ' ürün</span></div>';
                 html += matches.slice(0, 6).map(function (m) {
-                    var b60 = m.price <= m.low60
-                        ? '<span class="badge badge-low">60g En Düşük</span>'
-                        : '<span class="badge badge-low">' + m.daysTracked + 'g</span>';
+                    var pm = getPriceMeta(m, 'search');
                     return '<div class="dd-item" data-action="open" data-id="' + escapeHtml(m.id) + '">' +
-                        '<div class="dd-thumb">' + buildMediaHtml(m) + '</div>' +
-                        '<div class="dd-info">' +
-                            '<div class="dd-title">' + escapeHtml(m.title) + '</div>' +
-                            '<div class="dd-meta tabular">' +
-                                '<span class="store-tag">' + escapeHtml(m.store) + '</span>' +
-                                '<strong>' + formatTL(m.price) + '</strong>' +
-                                b60 +
+                        '<div class="dd-left">' +
+                            '<div class="dd-thumb">' + buildMediaHtml(m) + '</div>' +
+                            '<div class="dd-info">' +
+                                '<div class="dd-title">' + escapeHtml(m.title) + '</div>' +
+                                '<div class="dd-meta"><span>' + escapeHtml(m.store) + '</span> &bull; <span>' + m.daysTracked + 'g</span></div>' +
+                            '</div>' +
+                        '</div>' +
+                        '<div class="dd-price-right price-compact">' +
+                            (pm.hasDiscount ? '<del class="price-old">' + escapeHtml(formatTL(pm.refPrice)) + '</del>' : '') +
+                            '<div class="price-current-row" style="justify-content:flex-end;">' +
+                                '<span class="price-now">' + escapeHtml(formatTL(pm.curr)) + '</span>' +
+                                (pm.hasDiscount ? '<span class="discount-pill">-%' + pm.discountPct + '</span>' : '') +
                             '</div>' +
                         '</div>' +
                     '</div>';
@@ -2285,7 +2150,14 @@
                 dd.classList.remove('hidden');
             }
 
-            // ==================== DETAIL MODAL & 1-POINT SAFE SVG CHART ====================
+            // ==================== DETAIL MODAL & SVG CHART ====================
+            function updateModalTrackBtn(d) {
+                var w = isWatched(d.id);
+                var btn = document.getElementById('m-track-btn');
+                btn.textContent = w ? 'Takip Listesinde ✓' : 'Takip Listesine Ekle';
+                btn.className = w ? 'btn-outline active' : 'btn-outline';
+            }
+
             function openDetailModal(id) {
                 var d = getDealById(id);
                 if (!d) return;
@@ -2294,28 +2166,26 @@
 
                 document.getElementById('m-store').textContent = d.store;
                 document.getElementById('m-cat').textContent = d.category;
-                document.getElementById('m-badge').textContent = d.isLowest180 ? '180g En Düşük' : d.daysTracked + ' Günlük Takip';
+                document.getElementById('m-low-badge').classList.toggle('hidden', !(d.isLowest180 && d.daysTracked >= 2));
                 document.getElementById('m-title').textContent = d.title;
                 document.getElementById('m-media').innerHTML = buildMediaHtml(d);
-                document.getElementById('m-curr').textContent = formatTL(d.price);
-                document.getElementById('m-low180').textContent = formatTL(d.low180);
-                document.getElementById('m-avg180').textContent = formatTL(d.avg180);
-                document.getElementById('m-avg60').textContent = formatTL(d.avg60);
                 document.getElementById('m-go-btn').href = d.url || '#';
 
-                updateTrackButtonState(d);
+                var pm = getPriceMeta(d, 'home');
+                var savings = pm.hasDiscount ? (pm.refPrice - pm.curr) : 0;
+                document.getElementById('m-price-hero').innerHTML =
+                    renderPriceBlockHtml(d, 'home', '') +
+                    (pm.hasDiscount
+                        ? '<div class="savings-note tabular">' + escapeHtml(pm.refLabel || 'Önceki Fiyat') + ' &bull; ' + escapeHtml(formatTL(savings)) + ' tasarruf</div>'
+                        : '<div class="track-note">Takip başlangıcı fiyatı</div>');
+
+                document.getElementById('m-low-val').textContent = formatTL(d.low180);
+                document.getElementById('m-avg-val').textContent = formatTL(d.avg180);
+                document.getElementById('m-days-val').textContent = d.daysTracked + ' gün';
+
+                updateModalTrackBtn(d);
                 document.getElementById('detail-modal').classList.remove('hidden');
                 renderModalChart();
-            }
-
-            function updateTrackButtonState(d) {
-                var kw = d.title.toLowerCase().slice(0, 24).trim();
-                var exists = state.rules.some(function (r) {
-                    return r.keyword.toLowerCase() === kw;
-                });
-                var btn = document.getElementById('m-track-btn');
-                btn.textContent = exists ? 'Takip Listesinde ✓' : 'Takip Listesine Ekle';
-                btn.className = exists ? 'btn-outline active' : 'btn-outline';
             }
 
             function closeDetailModal() {
@@ -2334,25 +2204,22 @@
                 var pts = d.history180.slice(-state.modalRange);
                 if (pts.length === 0) pts = [d.price];
 
-                var note = document.getElementById('m-note');
                 var wrap = document.getElementById('chart-wrap');
 
                 if (pts.length === 1) {
-                    note.innerHTML = '<strong>Takip başlangıcı • 1 günlük veri.</strong> Yeni fiyat kayıtları eklendikçe çizgi grafik otomatik güncellenecektir.';
                     wrap.innerHTML =
                         '<svg viewBox="0 0 600 190" xmlns="http://www.w3.org/2000/svg">' +
-                            '<line x1="56" y1="95" x2="544" y2="95" stroke="#c97b92" stroke-width="2" stroke-dasharray="6 6" opacity="0.75"/>' +
+                            '<line x1="56" y1="95" x2="544" y2="95" stroke="#c06c84" stroke-width="2" stroke-dasharray="6 6" opacity="0.75"/>' +
                             '<circle cx="300" cy="95" r="15" fill="#e8a4b8" opacity="0.38"/>' +
-                            '<circle cx="300" cy="95" r="7" fill="#b5657d" stroke="#ffffff" stroke-width="3"/>' +
-                            '<text x="300" y="64" text-anchor="middle" font-size="15.5" font-weight="800" fill="#7a384e">' + escapeHtml(formatTL(pts[0])) + '</text>' +
-                            '<text x="300" y="132" text-anchor="middle" font-size="11.5" font-weight="600" fill="#6e5f65">Takip başlangıcı • 1 günlük veri</text>' +
+                            '<circle cx="300" cy="95" r="7" fill="#944a62" stroke="#ffffff" stroke-width="3"/>' +
+                            '<text x="300" y="64" text-anchor="middle" font-size="16" font-weight="800" fill="#7a2945">' + escapeHtml(formatTL(pts[0])) + '</text>' +
+                            '<text x="300" y="132" text-anchor="middle" font-size="11.5" font-weight="600" fill="#7a616a">Takip başlangıcı • 1 günlük veri</text>' +
                         '</svg>';
                     return;
                 }
 
                 var minV = Math.min.apply(null, pts);
                 var maxV = Math.max.apply(null, pts);
-                var avgV = pts.reduce(function (a, b) { return a + b; }, 0) / pts.length;
                 var span = (maxV - minV) || 1;
                 var w = 600, h = 190, padL = 82, padR = 22, padT = 22, padB = 30;
                 var poly = [];
@@ -2362,33 +2229,27 @@
                     var x = padL + (i / (pts.length - 1)) * (w - padL - padR);
                     var y = padT + (1 - (pts[i] - minV) / span) * (h - padT - padB);
                     poly.push(x.toFixed(1) + ',' + y.toFixed(1));
-                    dots.push('<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="3.6" fill="#ffffff" stroke="#b5657d" stroke-width="2.2"/>');
+                    dots.push('<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="3.8" fill="#ffffff" stroke="#944a62" stroke-width="2.2"/>');
                 }
 
-                var avgY = padT + (1 - (avgV - minV) / span) * (h - padT - padB);
                 var area = padL + ',' + (h - padB) + ' ' + poly.join(' ') + ' ' + (w - padR) + ',' + (h - padB);
-
-                note.innerHTML = d.price <= minV
-                    ? 'Güncel fiyat seçili <strong>' + state.modalRange + ' günlük</strong> dönemin en düşük seviyesindedir.'
-                    : 'Seçili <strong>' + state.modalRange + ' gün</strong> içinde en düşük: <strong>' + escapeHtml(formatTL(minV)) + '</strong> • Ortalama: <strong>' + escapeHtml(formatTL(avgV)) + '</strong>.';
 
                 wrap.innerHTML =
                     '<svg id="modal-svg" viewBox="0 0 ' + w + ' ' + h + '" xmlns="http://www.w3.org/2000/svg">' +
                         '<defs><linearGradient id="pinkArea" x1="0" y1="0" x2="0" y2="1">' +
-                            '<stop offset="0%" stop-color="#e8a4b8" stop-opacity="0.45"/>' +
+                            '<stop offset="0%" stop-color="#e8a4b8" stop-opacity="0.48"/>' +
                             '<stop offset="100%" stop-color="#e8a4b8" stop-opacity="0.02"/>' +
                         '</linearGradient></defs>' +
-                        '<line x1="' + padL + '" y1="' + padT + '" x2="' + (w - padR) + '" y2="' + padT + '" stroke="#efe1e6" stroke-dasharray="4 4"/>' +
-                        '<line x1="' + padL + '" y1="' + avgY.toFixed(1) + '" x2="' + (w - padR) + '" y2="' + avgY.toFixed(1) + '" stroke="#c97b92" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.6"/>' +
-                        '<line x1="' + padL + '" y1="' + (h - padB) + '" x2="' + (w - padR) + '" y2="' + (h - padB) + '" stroke="#ecc8d3"/>' +
+                        '<line x1="' + padL + '" y1="' + padT + '" x2="' + (w - padR) + '" y2="' + padT + '" stroke="#efdbe2" stroke-dasharray="4 4"/>' +
+                        '<line x1="' + padL + '" y1="' + (h - padB) + '" x2="' + (w - padR) + '" y2="' + (h - padB) + '" stroke="#e3c8d2"/>' +
                         '<polygon points="' + area + '" fill="url(#pinkArea)"/>' +
-                        '<polyline points="' + poly.join(' ') + '" fill="none" stroke="#b5657d" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>' +
-                        '<line id="crosshair" x1="0" y1="' + padT + '" x2="0" y2="' + (h - padB) + '" stroke="#944a62" stroke-width="1" stroke-dasharray="3 3" opacity="0"/>' +
+                        '<polyline points="' + poly.join(' ') + '" fill="none" stroke="#944a62" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>' +
+                        '<line id="crosshair" x1="0" y1="' + padT + '" x2="0" y2="' + (h - padB) + '" stroke="#7d2e49" stroke-width="1" stroke-dasharray="3 3" opacity="0"/>' +
                         dots.join('') +
-                        '<text x="' + (padL - 8) + '" y="' + (padT + 4) + '" text-anchor="end" font-size="10.5" fill="#6e5f65">' + escapeHtml(formatTL(maxV)) + '</text>' +
-                        '<text x="' + (padL - 8) + '" y="' + (h - padB + 4) + '" text-anchor="end" font-size="10.5" fill="#6e5f65">' + escapeHtml(formatTL(minV)) + '</text>' +
-                        '<text x="' + padL + '" y="' + (h - 8) + '" text-anchor="start" font-size="10" fill="#6e5f65">Gün 1</text>' +
-                        '<text x="' + (w - padR) + '" y="' + (h - 8) + '" text-anchor="end" font-size="10" fill="#6e5f65">Bugün</text>' +
+                        '<text x="' + (padL - 8) + '" y="' + (padT + 4) + '" text-anchor="end" font-size="10.5" fill="#7a616a">' + escapeHtml(formatTL(maxV)) + '</text>' +
+                        '<text x="' + (padL - 8) + '" y="' + (h - padB + 4) + '" text-anchor="end" font-size="10.5" fill="#7a616a">' + escapeHtml(formatTL(minV)) + '</text>' +
+                        '<text x="' + padL + '" y="' + (h - 8) + '" text-anchor="start" font-size="10" fill="#7a616a">Gün 1</text>' +
+                        '<text x="' + (w - padR) + '" y="' + (h - 8) + '" text-anchor="end" font-size="10" fill="#7a616a">Bugün</text>' +
                     '</svg>';
 
                 var svgEl = document.getElementById('modal-svg');
@@ -2421,108 +2282,89 @@
             }
 
             // ==================== TAKİP LİSTEM ====================
-            function getMatchesForRule(rule) {
-                var kw = String(rule.keyword || '').toLowerCase();
-                return state.allDeals.filter(function (d) {
-                    if (kw && (d.title + ' ' + d.store + ' ' + d.category).toLowerCase().indexOf(kw) === -1) return false;
-                    if (rule.targetPrice && d.price > Number(rule.targetPrice)) return false;
-                    return true;
-                });
-            }
-
-            function renderTracking() {
-                var listEl = document.getElementById('rules-list');
+            function renderWatchlist() {
+                var items = state.allDeals.filter(function (d) { return isWatched(d.id); });
                 var badge = document.getElementById('tracking-badge');
-                badge.textContent = String(state.rules.length);
-                badge.classList.toggle('hidden', state.rules.length === 0);
+                badge.textContent = String(items.length);
+                badge.classList.toggle('hidden', items.length === 0);
+                document.getElementById('drawer-watch-count').textContent = items.length + ' ürün';
 
-                if (state.rules.length === 0) {
-                    listEl.innerHTML = '<div style="padding:14px;text-align:center;font-size:12px;color:var(--muted);">Henüz kayıtlı takip kuralı yok.</div>';
+                var body = document.getElementById('watchlist-body');
+                if (items.length === 0) {
+                    body.innerHTML = '<div style="padding:28px 12px;text-align:center;font-size:13px;color:var(--muted);">Henüz takip listenizde ürün yok. Ürün kartlarındaki kalp ikonuna tıklayarak ekleyebilirsiniz.</div>';
                     return;
                 }
 
-                listEl.innerHTML = state.rules.map(function (r) {
-                    var m = getMatchesForRule(r);
-                    return '<div class="rule-item">' +
-                        '<div>' +
-                            '<strong style="font-size:13px;color:var(--text);">' + escapeHtml(r.keyword) + '</strong> ' +
-                            '<span class="badge badge-low tabular">' + m.length + ' eşleşme</span>' +
-                            '<div style="font-size:11px;color:var(--muted);margin-top:2px;">' +
-                                (r.targetPrice ? 'Maks. fiyat: ' + escapeHtml(formatTL(r.targetPrice)) : 'Tüm fiyatlar') +
+                body.innerHTML = items.map(function (d) {
+                    return '<div class="watch-item">' +
+                        '<div class="watch-left" data-action="open" data-id="' + escapeHtml(d.id) + '">' +
+                            '<div class="dd-thumb">' + buildMediaHtml(d) + '</div>' +
+                            '<div class="dd-info">' +
+                                '<div class="dd-title">' + escapeHtml(d.title) + '</div>' +
+                                '<div class="dd-meta"><span>' + escapeHtml(d.store) + '</span> &bull; <span>' + escapeHtml(d.category) + '</span></div>' +
                             '</div>' +
                         '</div>' +
-                        '<div class="rule-actions">' +
-                            '<button type="button" class="btn-mini" data-action="show-rule" data-kw="' + escapeHtml(r.keyword) + '">Eşleşenleri Göster</button>' +
-                            '<button type="button" class="btn-del" data-action="del-rule" data-id="' + escapeHtml(r.id) + '">Sil</button>' +
+                        '<div class="watch-right price-compact">' +
+                            renderPriceBlockHtml(d, 'home', '') +
+                            '<button type="button" class="chip-btn" style="padding:3px 9px;font-size:11px;" data-action="watch" data-id="' + escapeHtml(d.id) + '">Kaldır</button>' +
                         '</div>' +
                     '</div>';
                 }).join('');
             }
 
-            // ==================== RIGHT DRAWER ====================
-            function renderDrawer() {
-                var low180Count = state.allDeals.filter(function (d) { return d.isLowest180; }).length;
-                document.getElementById('sum-total').textContent = String(state.allDeals.length);
-                document.getElementById('sum-low180').textContent = String(low180Count);
-                document.getElementById('sum-rules').textContent = String(state.rules.length);
-
-                var catCounts = {};
-                state.allDeals.forEach(function (d) { catCounts[d.category] = (catCounts[d.category] || 0) + 1; });
-
-                document.getElementById('drawer-cats').innerHTML = CATEGORIES.map(function (cat) {
-                    var cnt = cat === 'Tümü' ? state.allDeals.length : (catCounts[cat] || 0);
-                    var act = state.selectedCategory === cat;
-                    return '<button type="button" class="cat-row-btn' + (act ? ' active' : '') + '" data-dcat="' + escapeHtml(cat) + '">' +
-                        '<span>' + escapeHtml(cat) + '</span>' +
-                        '<span class="cat-cnt tabular">' + cnt + '</span>' +
-                    '</button>';
-                }).join('');
+            function renderAll() {
+                renderCategoryChips();
+                renderStoreSelect();
+                renderDeals();
+                renderWatchlist();
             }
 
+            // ==================== DRAWER ====================
             function openDrawer() {
                 document.getElementById('drawer-backdrop').classList.remove('hidden');
                 document.getElementById('right-drawer').classList.add('open');
-                renderDrawer();
             }
 
             function closeDrawer() {
+                document.getElementById('right-drawer').classList.remove('hidden');
                 document.getElementById('right-drawer').classList.remove('open');
                 document.getElementById('drawer-backdrop').classList.add('hidden');
             }
 
-            function renderAll() {
-                renderCategoryChips();
-                renderStoreChips();
-                renderDeals();
-                renderTracking();
-                renderDrawer();
-            }
-
-            // ==================== EVENT BINDING ====================
+            // ==================== EVENTS ====================
             function bindEvents() {
                 document.getElementById('btn-logo').addEventListener('click', function () {
                     state.selectedCategory = 'Tümü';
                     state.selectedStore = 'Tümü';
+                    state.onlyDiscounted = false;
                     state.searchQuery = '';
-                    state.onlyLowest180 = true;
                     document.getElementById('search-input').value = '';
                     document.getElementById('search-clear').classList.add('hidden');
                     document.getElementById('search-dropdown').classList.add('hidden');
-                    document.getElementById('bt-low180').classList.add('active');
-                    document.getElementById('bt-all').classList.remove('active');
+                    document.getElementById('btn-only-disc').classList.remove('active');
                     renderAll();
                 });
 
-                document.getElementById('btn-refresh').addEventListener('click', function () { loadDeals(true); });
+                document.getElementById('btn-dismiss-demo').addEventListener('click', function () {
+                    document.getElementById('demo-banner').classList.add('hidden');
+                });
+
                 document.getElementById('btn-drawer').addEventListener('click', openDrawer);
                 document.getElementById('btn-close-drawer').addEventListener('click', closeDrawer);
                 document.getElementById('drawer-backdrop').addEventListener('click', closeDrawer);
                 document.getElementById('btn-clear-cache').addEventListener('click', clearCacheAndReload);
 
-                document.getElementById('btn-tracking').addEventListener('click', function () {
-                    renderTracking();
+                document.getElementById('btn-drawer-watchlist').addEventListener('click', function () {
+                    closeDrawer();
+                    renderWatchlist();
                     document.getElementById('tracking-modal').classList.remove('hidden');
                 });
+
+                document.getElementById('btn-tracking').addEventListener('click', function () {
+                    renderWatchlist();
+                    document.getElementById('tracking-modal').classList.remove('hidden');
+                });
+
                 document.getElementById('btn-close-tracking').addEventListener('click', function () {
                     document.getElementById('tracking-modal').classList.add('hidden');
                 });
@@ -2535,41 +2377,19 @@
                     if (e.target.id === 'detail-modal') closeDetailModal();
                 });
 
-                document.getElementById('bt-low180').addEventListener('click', function () {
-                    state.onlyLowest180 = true;
-                    document.getElementById('bt-low180').classList.add('active');
-                    document.getElementById('bt-all').classList.remove('active');
-                    renderDeals();
+                document.getElementById('m-track-btn').addEventListener('click', function () {
+                    if (state.modalDealId) toggleWatch(state.modalDealId);
                 });
-                document.getElementById('bt-all').addEventListener('click', function () {
-                    state.onlyLowest180 = false;
-                    document.getElementById('bt-all').classList.add('active');
-                    document.getElementById('bt-low180').classList.remove('active');
+
+                document.getElementById('btn-only-disc').addEventListener('click', function () {
+                    state.onlyDiscounted = !state.onlyDiscounted;
+                    document.getElementById('btn-only-disc').classList.toggle('active', state.onlyDiscounted);
                     renderDeals();
                 });
 
-                document.getElementById('cat-chips').addEventListener('click', function (e) {
-                    var btn = e.target.closest('[data-cat]');
-                    if (!btn) return;
-                    state.selectedCategory = btn.getAttribute('data-cat');
-                    renderCategoryChips();
+                document.getElementById('store-select').addEventListener('change', function (e) {
+                    state.selectedStore = e.target.value;
                     renderDeals();
-                });
-
-                document.getElementById('store-chips').addEventListener('click', function (e) {
-                    var btn = e.target.closest('[data-store]');
-                    if (!btn) return;
-                    state.selectedStore = btn.getAttribute('data-store');
-                    renderStoreChips();
-                    renderDeals();
-                });
-
-                document.getElementById('drawer-cats').addEventListener('click', function (e) {
-                    var btn = e.target.closest('[data-dcat]');
-                    if (!btn) return;
-                    state.selectedCategory = btn.getAttribute('data-dcat');
-                    renderAll();
-                    closeDrawer();
                 });
 
                 document.getElementById('sort-select').addEventListener('change', function (e) {
@@ -2580,19 +2400,16 @@
                 document.getElementById('btn-reset-filters').addEventListener('click', function () {
                     state.selectedCategory = 'Tümü';
                     state.selectedStore = 'Tümü';
+                    state.onlyDiscounted = false;
                     state.searchQuery = '';
-                    state.onlyLowest180 = false;
                     document.getElementById('search-input').value = '';
                     document.getElementById('search-clear').classList.add('hidden');
-                    document.getElementById('bt-all').classList.add('active');
-                    document.getElementById('bt-low180').classList.remove('active');
+                    document.getElementById('btn-only-disc').classList.remove('active');
                     renderAll();
                 });
 
                 var sInput = document.getElementById('search-input');
-                sInput.addEventListener('input', function () {
-                    renderSearchDropdown(sInput.value);
-                });
+                sInput.addEventListener('input', function () { renderSearchDropdown(sInput.value); });
                 sInput.addEventListener('keydown', function (e) {
                     if (e.key === 'Enter') {
                         e.preventDefault();
@@ -2616,34 +2433,6 @@
                     });
                 });
 
-                document.getElementById('m-track-btn').addEventListener('click', function () {
-                    var d = getDealById(state.modalDealId);
-                    if (!d) return;
-                    var kw = d.title.slice(0, 24).trim();
-                    var exists = state.rules.some(function (r) { return r.keyword.toLowerCase() === kw.toLowerCase(); });
-                    if (exists) {
-                        showToast('Bu ürün zaten takip listenizde');
-                        return;
-                    }
-                    state.rules.unshift({ id: Date.now(), keyword: kw, targetPrice: Math.round(d.price) });
-                    saveRules();
-                    updateTrackButtonState(d);
-                    renderAll();
-                    showToast('Kural eklendi');
-                });
-
-                document.getElementById('rule-form').addEventListener('submit', function (e) {
-                    e.preventDefault();
-                    var kw = document.getElementById('rule-kw').value.trim();
-                    var priceVal = document.getElementById('rule-price').value;
-                    if (!kw) return;
-                    state.rules.unshift({ id: Date.now(), keyword: kw, targetPrice: priceVal ? Number(priceVal) : null });
-                    saveRules();
-                    e.target.reset();
-                    renderAll();
-                    showToast('Kural eklendi');
-                });
-
                 document.addEventListener('click', function (e) {
                     var wrap = document.getElementById('search-wrap');
                     if (wrap && !wrap.contains(e.target)) {
@@ -2657,30 +2446,27 @@
                         return;
                     }
 
+                    var catBtn = e.target.closest('[data-cat]');
+                    if (catBtn) {
+                        state.selectedCategory = catBtn.getAttribute('data-cat');
+                        renderCategoryChips();
+                        renderDeals();
+                        if (catBtn.closest('#drawer-cats')) closeDrawer();
+                        return;
+                    }
+
                     var act = e.target.closest('[data-action]');
                     if (!act) return;
                     var type = act.getAttribute('data-action');
                     var id = act.getAttribute('data-id');
 
-                    if (type === 'open') {
+                    if (type === 'watch') {
+                        e.stopPropagation();
+                        toggleWatch(id);
+                    } else if (type === 'open') {
                         document.getElementById('search-dropdown').classList.add('hidden');
                         document.getElementById('tracking-modal').classList.add('hidden');
                         openDetailModal(id);
-                    } else if (type === 'show-rule') {
-                        var kw = act.getAttribute('data-kw') || '';
-                        state.searchQuery = kw;
-                        state.onlyLowest180 = false;
-                        sInput.value = kw;
-                        document.getElementById('search-clear').classList.toggle('hidden', !kw);
-                        document.getElementById('bt-all').classList.add('active');
-                        document.getElementById('bt-low180').classList.remove('active');
-                        document.getElementById('tracking-modal').classList.add('hidden');
-                        renderDeals();
-                    } else if (type === 'del-rule') {
-                        state.rules = state.rules.filter(function (r) { return String(r.id) !== String(id); });
-                        saveRules();
-                        renderAll();
-                        showToast('Kural silindi');
                     }
                 });
 
@@ -2695,7 +2481,7 @@
             }
 
             bindEvents();
-            loadDeals(false);
+            loadDeals();
         })();
     </script>
 </body>
