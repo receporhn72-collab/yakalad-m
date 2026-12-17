@@ -67,7 +67,7 @@ BRIDGE_DOMAINS = (
     "dlvr.it", "lnk.bio", "lnkd.in", "goo.gl", "tr.ee", "reklamaction.com",
     "click.linksynergy.com", "go.skimresources.com", "kuponla.com",
     "ozelfirsat.com", "yurticifirsat.com", "indirim.me", "l.instagram.com",
-    "l.facebook.com", "t.me", "telegram.me",
+    "l.facebook.com", "t.me", "telegram.me""zxro.com",
 )
 
 SHORTENER_DOMAINS = BRIDGE_DOMAINS + (
