@@ -67,7 +67,8 @@ BRIDGE_DOMAINS = (
     "dlvr.it", "lnk.bio", "lnkd.in", "goo.gl", "tr.ee", "reklamaction.com",
     "click.linksynergy.com", "go.skimresources.com", "kuponla.com",
     "ozelfirsat.com", "yurticifirsat.com", "indirim.me", "l.instagram.com",
-    "l.facebook.com", "t.me", "telegram.me""zxro.com",
+    "l.facebook.com", "t.me", "telegram.me","zxro.com", "onu.al", "onual.com", 
+    "onual.co", "bit.ly", "tinyurl.com", "t.co",
 )
 
 SHORTENER_DOMAINS = BRIDGE_DOMAINS + (
@@ -380,12 +381,12 @@ def main():
     deals = []
     skipped = 0
     for item_id, rec in history.items():
-        if is_shortener_url(rec.get("url", "")) or is_bridge_url(rec.get("url", "")):
+     if not is_store_url(rec.get("url", "")):
             resolved = resolve_url(rec.get("url", ""))
-            if resolved and not is_bridge_url(resolved):
+            if resolved and is_store_url(resolved):
                 rec["url"] = resolved
                 rec["store"] = detect_store(rec.get("title", ""), resolved)
-        if is_bridge_url(rec.get("url", "")):
+        if not is_store_url(rec.get("url", "")):
             skipped += 1
             continue
 
