@@ -1,8 +1,12 @@
-import json, re, os, html
-from datetime import datetime, timezone
+import json, re, os, html, time
+from datetime import datetime, timezone, timedelta
 from urllib.parse import urljoin, urlparse, urlunparse, parse_qsl, urlencode, unquote
 import requests
 from bs4 import BeautifulSoup
+
+PAGES_PER_CHANNEL = 1
+BACKFILL_PAGES = 10
+CHANNEL_TIME_BUDGET = 22
 
 CHANNELS = [
     "onual_firsat",
@@ -22,43 +26,62 @@ STORE_DOMAINS = {
     "hepsiburada.com": "Hepsiburada",
     "amazon.com.tr": "Amazon",
     "amazon.com": "Amazon",
-    "teknosa.com": "Teknosa",
-    "bim.com.tr": "BİM",
-    "a101.com.tr": "A101",
-    "sokmarket.com.tr": "ŞOK",
-    "migros.com.tr": "Migros",
     "n11.com": "n11",
     "pazarama.com": "Pazarama",
     "idefix.com": "idefix",
-    "mediamarkt.com.tr": "MediaMarkt",
-    "vatanbilgisayar.com": "Vatan",
     "ciceksepeti.com": "Çiçeksepeti",
     "pttavm.com": "PttAVM",
-    "decathlon.com.tr": "Decathlon",
-    "boyner.com.tr": "Boyner",
-    "gratis.com": "Gratis",
-    "watsons.com.tr": "Watsons",
-    "rossmann.com.tr": "Rossmann",
-    "carrefoursa.com": "CarrefourSA",
-    "koctas.com.tr": "Koçtaş",
-    "lcw.com": "LCW",
-    "lcwaikiki.com": "LCW",
-    "defacto.com.tr": "DeFacto",
-    "zara.com": "Zara",
-    "adidas.com.tr": "Adidas",
-    "nike.com": "Nike",
-    "dr.com.tr": "D&R",
-    "kitapyurdu.com": "Kitapyurdu",
-    "sephora.com.tr": "Sephora",
-    "ikea.com.tr": "IKEA",
+    "teknosa.com": "Teknosa",
+    "mediamarkt.com.tr": "MediaMarkt",
+    "vatanbilgisayar.com": "Vatan",
     "itopya.com": "İtopya",
     "gaming.gen.tr": "Gaming.Gen.TR",
     "sinerji.gen.tr": "Sinerji",
     "incehesap.com": "İncehesap",
+    "monsternotebook.com.tr": "Monster",
     "apple.com": "Apple",
     "samsung.com": "Samsung",
     "mi.com": "Xiaomi",
+    "bim.com.tr": "BİM",
+    "a101.com.tr": "A101",
+    "sokmarket.com.tr": "ŞOK",
+    "migros.com.tr": "Migros",
+    "carrefoursa.com": "CarrefourSA",
     "getir.com": "Getir",
+    "decathlon.com.tr": "Decathlon",
+    "boyner.com.tr": "Boyner",
+    "beymen.com": "Beymen",
+    "lcw.com": "LCW",
+    "lcwaikiki.com": "LCW",
+    "defacto.com.tr": "DeFacto",
+    "koton.com": "Koton",
+    "mavi.com": "Mavi",
+    "flo.com.tr": "FLO",
+    "colins.com.tr": "Colin's",
+    "penti.com": "Penti",
+    "zara.com": "Zara",
+    "hm.com": "H&M",
+    "mango.com": "Mango",
+    "adidas.com.tr": "Adidas",
+    "nike.com": "Nike",
+    "puma.com": "Puma",
+    "gratis.com": "Gratis",
+    "watsons.com.tr": "Watsons",
+    "rossmann.com.tr": "Rossmann",
+    "sephora.com.tr": "Sephora",
+    "yvesrocher.com.tr": "Yves Rocher",
+    "koctas.com.tr": "Koçtaş",
+    "bauhaus.com.tr": "Bauhaus",
+    "ikea.com.tr": "IKEA",
+    "karaca.com": "Karaca",
+    "englishhome.com": "English Home",
+    "madamecoco.com": "Madame Coco",
+    "evidea.com": "Evidea",
+    "ebebek.com": "ebebek",
+    "toyzzshop.com": "Toyzz Shop",
+    "dr.com.tr": "D&R",
+    "kitapyurdu.com": "Kitapyurdu",
+    "bkmkitap.com": "BKM Kitap",
 }
 
 BRIDGE_DOMAINS = (
@@ -68,12 +91,6 @@ BRIDGE_DOMAINS = (
     "click.linksynergy.com", "go.skimresources.com", "kuponla.com",
     "ozelfirsat.com", "yurticifirsat.com", "indirim.me", "l.instagram.com",
     "l.facebook.com", "t.me", "telegram.me",
-)
-
-SHORTENER_DOMAINS = BRIDGE_DOMAINS + (
-    "amzn.to", "ty.gl", "hb.biz", "app.hb.biz",
-    "trendyol.onelink.me", "hepsiburada.onelink.me",
-    "s.click.aliexpress.com", "enesozen.com",
 )
 
 IGNORE_DOMAINS = (
@@ -99,6 +116,25 @@ HEADERS = {
     "Accept-Language": "tr-TR,tr;q=0.9,en;q=0.8",
 }
 
+SKIP_TITLE_PAT = re.compile(
+    r'^(?:f[ıi]rsat(?:\s+[üu]r[üu]n[üu])?|indirim(?:li)?|kampanya|stok(?:ta)?|link\s*:?|sat[ıi]n\s*al|hemen\s*al|fiyat\s*:?|amazon|trendyol|hepsiburada|n11|kuponla|reklam|i[şs]birli[ğg]i|#[a-z0-9çğıöşü_]+|https?://)',
+    re.I
+)
+
+PRICE_INNER = r'(?:(?:₺|TL|tl)\s*(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?|(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?\s*(?:₺|TL|tl))'
+PRICE_PAT = re.compile(PRICE_INNER)
+OLD_LABEL_BEFORE = re.compile(
+    r'(?:eski|normal|piyasa|liste|önceki|ilk|mağaza)\s*fiyat[ıi]?\s*[:\-]?\s*' + PRICE_INNER,
+    re.I
+)
+OLD_LABEL_AFTER = re.compile(
+    PRICE_INNER + r'\s*(?:yerine|\'?\s*d[ae]n\b|->|→|yer\.)',
+    re.I
+)
+SKIP_AFTER_PAT = re.compile(
+    r'^\s*(?:kupon|indirim\b|puan|hediye|taksit|nakit|bonus|chip|kargo\s*ücret)'
+)
+
 RESOLVE_CACHE = {}
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
@@ -121,10 +157,6 @@ def is_bridge_url(url):
     host = get_host(url)
     return (not host) or any(domain_matches(host, d) for d in BRIDGE_DOMAINS)
 
-def is_shortener_url(url):
-    host = get_host(url)
-    return (not host) or any(domain_matches(host, d) for d in SHORTENER_DOMAINS)
-
 def is_ignored_url(url):
     host = get_host(url)
     return any(domain_matches(host, d) for d in IGNORE_DOMAINS)
@@ -143,6 +175,45 @@ def clean_url(url):
         return urlunparse((p.scheme, p.netloc, p.path, p.params, urlencode(kept, doseq=True), ""))
     except Exception:
         return url
+
+def product_key(url):
+    try:
+        p = urlparse(url)
+        host = get_host(url)
+        path = p.path.rstrip("/")
+        if "amazon." in host:
+            m = re.search(r'/(?:dp|gp/product)/([A-Za-z0-9]{10})', path)
+            if m:
+                return f"amazon:{m.group(1).lower()}"
+        if "trendyol.com" in host:
+            m = re.search(r'-p-(\d+)', path)
+            if m:
+                return f"trendyol:{m.group(1)}"
+        if "hepsiburada.com" in host:
+            m = re.search(r'-pm?-([A-Za-z0-9]+)', path)
+            if m:
+                return f"hepsiburada:{m.group(1).lower()}"
+        if "n11.com" in host:
+            m = re.search(r'-(\d{6,})$', path)
+            if m:
+                return f"n11:{m.group(1)}"
+        if "teknosa.com" in host:
+            m = re.search(r'-p-(\d+)', path)
+            if m:
+                return f"teknosa:{m.group(1)}"
+        if "mediamarkt.com.tr" in host:
+            m = re.search(r'-(\d{6,})\.html$', path)
+            if m:
+                return f"mediamarkt:{m.group(1)}"
+        if "pazarama.com" in host:
+            m = re.search(r'-p-(\d+)', path)
+            if m:
+                return f"pazarama:{m.group(1)}"
+        if len(path) >= 8:
+            return f"{host}:{path.lower()}"
+    except Exception:
+        pass
+    return ""
 
 def extract_embedded_url(url):
     try:
@@ -188,7 +259,7 @@ def extract_html_redirect(body, base_url):
             return href
     return ""
 
-def resolve_url(url):
+def resolve_url(url, deadline=None):
     url = url.strip()
     if not url.startswith(("http://", "https://")):
         return ""
@@ -201,6 +272,8 @@ def resolve_url(url):
 
     curr = url
     for _ in range(8):
+        if deadline and time.time() > deadline:
+            break
         emb = extract_embedded_url(curr)
         if emb:
             curr = emb
@@ -211,7 +284,7 @@ def resolve_url(url):
             break
 
         try:
-            r = SESSION.get(curr, allow_redirects=False, timeout=6, stream=True)
+            r = SESSION.get(curr, allow_redirects=False, timeout=5, stream=True)
         except Exception as e:
             print(f"Link acilamadi ({curr}): {e}")
             break
@@ -256,40 +329,78 @@ def detect_store(text, url):
     for dom, name in STORE_DOMAINS.items():
         if domain_matches(host, dom):
             return name
-    if host and not is_bridge_url(url) and not is_shortener_url(url):
-        brand = host.split(".")[0].capitalize()
-        if brand:
-            return brand
     hay = text.lower()
-    text_map = {
-        "trendyol": "Trendyol",
-        "hepsiburada": "Hepsiburada",
-        "amazon": "Amazon",
-        "teknosa": "Teknosa",
-        "bim.com.tr": "BİM",
-        "a101": "A101",
-        "sokmarket": "ŞOK",
-        "migros": "Migros",
-        "n11": "n11",
-    }
-    for key, name in text_map.items():
-        if key in hay:
+    for dom, name in STORE_DOMAINS.items():
+        if dom.split(".")[0] in hay and len(dom.split(".")[0]) >= 4:
             return name
     return "Diğer"
 
-def parse_price(text):
-    p1 = r'(?:₺|TL|tl)\s*(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?'
-    p2 = r'(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d{1,2}))?\s*(?:₺|TL|tl)'
-    m = re.search(p1, text) or re.search(p2, text)
-    if not m:
-        return None
-    whole = m.group(1).replace('.', '')
-    dec = (m.group(2) or '00').ljust(2, '0')
+def extract_title(text):
+    lines = [re.sub(r'^[^\wçğıöşüÇĞİÖŞÜ]+', '', ln).strip() for ln in text.split("\n")]
+    lines = [ln for ln in lines if len(ln) >= 6 and not ln.lower().startswith("http")]
+    for ln in lines:
+        if re.fullmatch(r'[\d.,\s₺tlTL]+', ln):
+            continue
+        if SKIP_TITLE_PAT.match(ln) and len(ln) < 35:
+            continue
+        return ln[:90].strip()
+    return lines[0][:90].strip() if lines else ""
+
+def extract_match_val(m):
+    whole = (m.group(1) or m.group(3)).replace('.', '')
+    dec = (m.group(2) or m.group(4) or '00').ljust(2, '0')
     val = float(f"{whole}.{dec}")
     return round(val, 2) if val >= 5 else None
 
+def parse_prices(text, box):
+    candidates = []
+    for m in PRICE_PAT.finditer(text):
+        val = extract_match_val(m)
+        if not val:
+            continue
+        after = text[m.end():m.end() + 20].lower()
+        if SKIP_AFTER_PAT.match(after):
+            continue
+        candidates.append(val)
+    if not candidates:
+        return None, None
+    curr = min(candidates)
+
+    old_candidates = []
+    for tag in box.select("s, del, strike"):
+        for m in PRICE_PAT.finditer(tag.get_text(" ", strip=True)):
+            val = extract_match_val(m)
+            if val:
+                old_candidates.append(val)
+    for pat in (OLD_LABEL_BEFORE, OLD_LABEL_AFTER):
+        for m in pat.finditer(text):
+            val = extract_match_val(m)
+            if val:
+                old_candidates.append(val)
+
+    old_candidates = [v for v in old_candidates if curr < v <= curr * 4]
+    old_price = min(old_candidates) if old_candidates else None
+    return curr, old_price
+
+def extract_post_date(msg, fallback):
+    t = msg.select_one("time[datetime]")
+    if t and t.get("datetime"):
+        raw = t["datetime"].strip().replace("Z", "+00:00")
+        try:
+            return datetime.fromisoformat(raw).astimezone(timezone.utc).strftime("%Y-%m-%d")
+        except Exception:
+            m = re.match(r'(\d{4}-\d{2}-\d{2})', raw)
+            if m:
+                return m.group(1)
+    return fallback
+
 def extract_image(msg):
-    for sel in (".tgme_widget_message_photo_wrap", ".link_preview_image", ".link_preview_right_image"):
+    for sel in (
+        ".tgme_widget_message_photo_wrap",
+        ".link_preview_image",
+        ".link_preview_right_image",
+        ".tgme_widget_message_video_thumb",
+    ):
         el = msg.select_one(sel)
         if not el:
             continue
@@ -306,43 +417,101 @@ def make_id(title, store):
     words = re.findall(r'[a-z0-9çğıöşü]+', title.lower())[:6]
     return f"{store.lower()}-{'-'.join(words)}"
 
-def fetch_channel(ch):
-    url = f"https://t.me/s/{ch}"
-    r = SESSION.get(url, timeout=15)
-    r.raise_for_status()
-    soup = BeautifulSoup(r.text, "html.parser")
+def fetch_channel(ch, pages, fallback_date):
     items = []
-    for msg in soup.select(".tgme_widget_message"):
-        box = msg.select_one(".tgme_widget_message_text")
-        if not box:
-            continue
-        text = box.get_text("\n", strip=True)
-        price = parse_price(text)
-        if not price:
-            continue
-        links = [
-            a["href"].strip()
-            for a in box.select("a[href]")
-            if a["href"].startswith("http") and "t.me/" not in a["href"]
-        ]
-        if not links:
-            continue
-        direct = [u for u in links if not is_bridge_url(u)]
-        link = resolve_url(direct[0] if direct else links[0])
-        if not link:
-            continue
-        title = text.split("\n")[0][:90].strip()
-        store = detect_store(text, link)
-        image = extract_image(msg)
-        items.append({
-            "id": make_id(title, store),
-            "title": title,
-            "store": store,
-            "price": price,
-            "url": link,
-            "image": image,
-        })
+    before = None
+    seen_ids = set()
+    ch_deadline = time.time() + CHANNEL_TIME_BUDGET
+
+    for _ in range(pages):
+        if time.time() > ch_deadline:
+            break
+        url = f"https://t.me/s/{ch}" + (f"?before={before}" if before else "")
+        r = SESSION.get(url, timeout=12)
+        r.raise_for_status()
+        soup = BeautifulSoup(r.text, "html.parser")
+        msgs = soup.select(".tgme_widget_message")
+        if not msgs:
+            break
+        page_nums = []
+        for msg in msgs:
+            dp = msg.get("data-post", "")
+            if "/" in dp:
+                tail = dp.split("/")[-1]
+                if tail.isdigit():
+                    num = int(tail)
+                    page_nums.append(num)
+                    if num in seen_ids:
+                        continue
+                    seen_ids.add(num)
+            box = msg.select_one(".tgme_widget_message_text")
+            if not box:
+                continue
+            text = box.get_text("\n", strip=True)
+            price, old_price = parse_prices(text, box)
+            if not price:
+                continue
+            if time.time() > ch_deadline:
+                break
+            link_els = msg.select(
+                ".tgme_widget_message_text a[href], "
+                "a.tgme_widget_message_link_preview[href], "
+                "a.tgme_widget_message_inline_button[href]"
+            )
+            links = []
+            for a in link_els:
+                href = a.get("href", "").strip()
+                if href.startswith("http") and "t.me/" not in href and not is_ignored_url(href):
+                    if href not in links:
+                        links.append(href)
+            if not links:
+                continue
+            direct = [u for u in links if is_store_url(u)]
+            non_bridge = [u for u in links if not is_bridge_url(u) and u not in direct]
+            rest = [u for u in links if u not in direct and u not in non_bridge]
+            link = ""
+            for cand in (direct + non_bridge + rest)[:3]:
+                resolved = resolve_url(cand, deadline=ch_deadline)
+                if resolved and is_store_url(resolved):
+                    link = resolved
+                    break
+            if not link:
+                continue
+            title = extract_title(text)
+            if not title:
+                continue
+            store = detect_store(text, link)
+            image = extract_image(msg)
+            post_date = extract_post_date(msg, fallback_date)
+            items.append({
+                "id": make_id(title, store),
+                "title": title,
+                "store": store,
+                "price": price,
+                "old_price": old_price,
+                "date": post_date,
+                "url": link,
+                "image": image,
+            })
+        if not page_nums:
+            break
+        nxt_before = min(page_nums)
+        if before is not None and nxt_before >= before:
+            break
+        before = nxt_before
     return items
+
+def mix_by_store(items):
+    buckets = {}
+    for d in items:
+        buckets.setdefault(d["store"], []).append(d)
+    out = []
+    while buckets:
+        for st in list(buckets.keys()):
+            out.append(buckets[st].pop(0))
+            if not buckets[st]:
+                del buckets[st]
+    return out
 
 def load_json(path, default):
     if os.path.exists(path):
@@ -354,34 +523,66 @@ def main():
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     history = load_json("history.json", {})
 
+    all_dates_before = {p["date"] for rec in history.values() for p in rec.get("points", [])}
+    pages = BACKFILL_PAGES if len(all_dates_before) < 10 else PAGES_PER_CHANNEL
+
+    key_map = {}
+    for eid, rec in history.items():
+        pk = product_key(rec.get("url", ""))
+        if pk:
+            key_map[pk] = eid
+
     for ch in CHANNELS:
         try:
-            for item in fetch_channel(ch):
-                rec = history.setdefault(item["id"], {
+            for item in fetch_channel(ch, pages, today):
+                pk = product_key(item["url"])
+                item_id = key_map.get(pk) if pk else None
+                if not item_id:
+                    item_id = item["id"]
+                    if pk:
+                        key_map[pk] = item_id
+
+                rec = history.setdefault(item_id, {
                     "title": item["title"],
                     "store": item["store"],
                     "url": item["url"],
                     "image": "",
+                    "lastSeen": item["date"],
                     "points": []
                 })
-                rec["title"] = item["title"]
-                if not is_bridge_url(item["url"]) or is_bridge_url(rec.get("url", "")):
-                    rec["url"] = item["url"]
-                if item["store"] != "Diğer" and not is_bridge_url(item["url"]):
-                    rec["store"] = item["store"]
-                if item["image"]:
+
+                if item["date"] >= rec.get("lastSeen", ""):
+                    rec["title"] = item["title"]
+                    rec["lastSeen"] = item["date"]
+                    if is_store_url(item["url"]):
+                        rec["url"] = item["url"]
+                        rec["store"] = item["store"]
+                    if item["image"]:
+                        rec["image"] = item["image"]
+                elif not rec.get("image") and item["image"]:
                     rec["image"] = item["image"]
-                pts = [p for p in rec["points"] if p["date"] != today]
-                pts.append({"date": today, "price": item["price"]})
-                rec["points"] = sorted(pts, key=lambda x: x["date"])[-180:]
+
+                pts_by_date = {p["date"]: p for p in rec.get("points", [])}
+                existing = pts_by_date.get(item["date"])
+                if existing is None or existing.get("source") == "stated" or item["price"] < existing["price"]:
+                    pts_by_date[item["date"]] = {"date": item["date"], "price": item["price"]}
+
+                if item["old_price"]:
+                    prev_dt = (datetime.strptime(item["date"], "%Y-%m-%d") - timedelta(days=1)).strftime("%Y-%m-%d")
+                    if prev_dt not in pts_by_date:
+                        pts_by_date[prev_dt] = {"date": prev_dt, "price": item["old_price"], "source": "stated"}
+
+                rec["points"] = sorted(pts_by_date.values(), key=lambda x: x["date"])[-180:]
         except Exception as e:
             print(f"{ch} hatasi: {e}")
 
+    retry_deadline = time.time() + 30
     deals = []
     skipped = 0
     for item_id, rec in history.items():
-        if not is_store_url(rec.get("url", "")):
-            resolved = resolve_url(rec.get("url", ""))
+        if not is_store_url(rec.get("url", "")) and rec.get("resolveTried") != today and time.time() < retry_deadline:
+            rec["resolveTried"] = today
+            resolved = resolve_url(rec.get("url", ""), deadline=retry_deadline)
             if resolved and is_store_url(resolved):
                 rec["url"] = resolved
                 rec["store"] = detect_store(rec.get("title", ""), resolved)
@@ -415,13 +616,24 @@ def main():
             "history60": p60,
         })
 
-    deals.sort(key=lambda x: (not x["isLowest180"], x["price"] - x["avg180"]))
+    deals.sort(key=lambda x: (
+        not x["isLowest180"],
+        x["daysTracked"] < 2,
+        (x["price"] - x["avg180"]) / max(x["avg180"], 1.0),
+    ))
+    lowest_hist = [d for d in deals if d["isLowest180"] and d["daysTracked"] >= 2]
+    lowest_flat = [d for d in deals if d["isLowest180"] and d["daysTracked"] < 2]
+    others = [d for d in deals if not d["isLowest180"]]
+    deals = mix_by_store(lowest_hist) + mix_by_store(lowest_flat) + mix_by_store(others)
+
+    all_dates_after = {p["date"] for rec in history.values() for p in rec.get("points", [])}
+    with_hist = sum(1 for d in deals if d["daysTracked"] >= 2)
 
     with open("history.json", "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=2)
     with open("deals.json", "w", encoding="utf-8") as f:
         json.dump({"updatedAt": datetime.now(timezone.utc).isoformat(), "deals": deals}, f, ensure_ascii=False, indent=2)
-    print(f"Kaydedilen urun: {len(deals)} | Cozulemeyip atlanan araci link: {skipped}")
+    print(f"Kaydedilen urun: {len(deals)} | Gecmisli urun: {with_hist} | Farkli tarih sayisi: {len(all_dates_after)} | Atlanan araci link: {skipped}")
 
 if __name__ == "__main__":
     main()
