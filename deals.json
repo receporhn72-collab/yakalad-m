@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:43:32.150004+00:00",
+  "updatedAt": "2026-12-18T16:19:17.037020+00:00",
   "deals": [
     {
       "id": "amazon-sirma-doğal-maden-suyu-24x200-ml",
@@ -231,7 +231,7 @@
       "id": "amazon-old-spice-bearglove-erkek-duş-jeli",
       "title": "Old Spice Bearglove Erkek Duş Jeli ve Şampuan 1000 Ml XL Büyük Boy",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DW96BZTC?btn_type=ss&btn_ref=srctok-7769c278fcde3927&th=1",
+      "url": "https://www.amazon.com.tr/dp/B0DW96BZTC?btn_type=ss&btn_ref=srctok-4a6c5df0cc7df0ac&th=1",
       "image": "https://cdn4.telesco.pe/file/cZ_bhJOxPyFlkRfvLEzjPEebSvyUEEsBYj_gmvr3NjQwv0JsitGmXee0prP9XQJPEJVUvCM5caBejzPi_Zdauoo0mEv289MdXTOfTOztaOi9A9rdyr8p-U8LMnhpqbvUyHeqldJE412Th3nHoV3UJ--ZM2Id19wHDTtU-bfJ5Vr-xYpMsA3OQh-FVQqIodrJAa_UV2cqH_tts7aPYyBccxE7kQ8f2Sm7iBoMAQQyT_Jutuu34etAxlOGYT7ztV0k-r6GOo3fatBSlIa4dphRKKdRSmlc2BcFTyZyLc-kcj4ULdQOKs49gTeHZtA-NNzpwP3bYMneJOk-wysKRDfDug.jpg",
       "price": 305.0,
       "low180": 305.0,
@@ -1433,7 +1433,7 @@
       "id": "amazon-stanley-iceflow-flip-straw-pipetli-termos",
       "title": "STANLEY IceFlow Flip Straw Pipetli Termos 0,89 Litre – Beyaz (Frost)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FB8TK8JK?smid=A1UNQM1SR2CHM&th=1&btn_type=ss&btn_ref=srctok-23d7da0ea81e8506",
+      "url": "https://www.amazon.com.tr/dp/B0FB8TK8JK?smid=A1UNQM1SR2CHM&th=1&btn_type=ss&btn_ref=srctok-244bce9a70be4bb5",
       "image": "https://cdn4.telesco.pe/file/hZ4ms303YlRS6h6Lk4mFVNq_XX_837jLZPwq9LqU2RryLJvAm-8FSggWPmH4RzkzlkU7qk5YN4moYh1gmdLFOKV7n_DopSTYxFb5FDWkwcbT62r_ONBHRpkP_JNIcOaHynSjhbzBP1rRgOQVmr90uY2OGpzOiNqXdknflLhTzGyuu_c7-k9srXP965wxbqxQIxY8uh-JiEOgeOBE4rECmyf2kfWVmIDZVa1ZfdgGh7RT2UrdBqXczQKt5zJKdg2quua6CugkaZUp34TCUWTj3Bna5ZaB8CddIiilVUC4yGYuQN9agS_zaQ7d1qWyfwWeS5HCoIMb0t0gURzAu9wCbQ.jpg",
       "price": 1341.0,
       "low180": 1341.0,
@@ -4506,6 +4506,26 @@
       ]
     },
     {
+      "id": "n11-bissell-spotclean-mini-kablolu-taşınabilir-leke",
+      "title": "Bissell SpotClean Mini Kablolu Taşınabilir Leke ve Halı Temizleme Makinesi",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEayxsk",
+      "image": "https://cdn4.telesco.pe/file/atbs12vaW-AQAG9RfxMEEBQAnNnwZF-99cADKkqpegTTgj2vyeAEVpMjxJCUzU7-ODLgV5sfSOktSxPQ73oaZdzmiC4DeoenOdzm6ROjRuPhfsNNQyDw7nLcNMGc5tgPzvX9wq6rg6gbS6NMDESpXcfgFkivKZn7rE87qNiWMfvY0Vz2ZcIV1je9pTM4MrAdT5v15DOlVkq1_bA54yk5TKezlThX9QlWD9BXLfkiguk22_gSXP8ZIIpHqQ7FiZndMU3pPw1Nv1FfHlYaJPiREelEH70o3XBll2kH9APktVTTVuJGxJni0tLy5bESB-Um0E5rYv0LBjzndXtN3RaEJw.jpg",
+      "price": 3499.0,
+      "low180": 3499.0,
+      "avg180": 3499.0,
+      "isLowest180": true,
+      "low60": 3499.0,
+      "avg60": 3499.0,
+      "daysTracked": 1,
+      "history180": [
+        3499.0
+      ],
+      "history60": [
+        3499.0
+      ]
+    },
+    {
       "id": "amazon-fellas-granola-antep-fıstığı-ve-kakao",
       "title": "Fellas Granola Antep Fıstığı ve Kakao 200 gr",
       "store": "Amazon",
@@ -4526,6 +4546,26 @@
       ]
     },
     {
+      "id": "n11-schafer-practi-3-lü-çelik-saklama",
+      "title": "Schafer Practi 3’lü Çelik Saklama Kabı 16-18-20 cm",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEazc9e",
+      "image": "https://cdn4.telesco.pe/file/Sm_ETO7m5DF5J62PWi1vE9rn-HObylPhNvAewcTzIt4vW3EWagMI9ddyaaJ0A4StY-C5ML0CHaw8VL383zEXvk65gubhxkQQQraB2MiQEvubyxo2I6wgrz73fzFaZU7n7n7WuG_SS1RfIgnwMAvoYgYWLH3MgZxC6_15TJLuMPx6Bi9df8rBCNVbD09zVaDe6PXwrP2tSr8Iw7MHOijahC4UsbrG2DQ5cGvzitlhGZDW5IzTDal9h6Zz73OLGHK3In1cKN-amrgzynk-SoiDTA2xvlGvgn4lzhUXyLDEPjT9m5ChMUJUnjAiUdcCofTV7KPhjfogQu9nOhj6zXmZFw.jpg",
+      "price": 300.0,
+      "low180": 300.0,
+      "avg180": 300.0,
+      "isLowest180": true,
+      "low60": 300.0,
+      "avg60": 300.0,
+      "daysTracked": 1,
+      "history180": [
+        300.0
+      ],
+      "history60": [
+        300.0
+      ]
+    },
+    {
       "id": "amazon-amazon-günlük-i-htiyaç-ürünlerinde-geçerli",
       "title": "Amazon Günlük İhtiyaç Ürünlerinde Geçerli 300 TL'ye 100 TL İndirim Kodu",
       "store": "Amazon",
@@ -4543,6 +4583,26 @@
       ],
       "history60": [
         100.0
+      ]
+    },
+    {
+      "id": "n11-u-s-polo-assn-erkek-antrasit",
+      "title": "U.s. Polo Assn. Erkek Antrasit Melanj Eşofman Altı",
+      "store": "n11",
+      "url": "https://sl.n11.com/n/vEaF6oa",
+      "image": "https://cdn4.telesco.pe/file/PoLJUdQldW0GJ02mWb7nrlpWpcRvCaKm-NQe0UK35RyD1q5MeAhI50VI-AimG2AUiDzODZrmM31NNELRlXsYbfo3gJ3s18WtfBUSd2vAmniMacHjqK_4wmZ1Ozit7nD6mzN8bchsC8WUOsht4pzX3A1qFWFRZGVGddpSOl_-ODmm9RSjAOdcq-copS0cdRyniRjCNmxOtzZAPmiTBEAkCrfJORFK_NlbHF1MxU9pDbfGWlEuw_BCTUBxuYr_diZJzkAK6-6bQgaoIOTVeQsGzm4ex2i1XkkuNNXbC9PpZO3cfOF9RNre9fzNHzr0sLcvz7MSrIWyN-ZDdhEJNaRBtA.jpg",
+      "price": 250.0,
+      "low180": 250.0,
+      "avg180": 250.0,
+      "isLowest180": true,
+      "low60": 250.0,
+      "avg60": 250.0,
+      "daysTracked": 1,
+      "history180": [
+        250.0
+      ],
+      "history60": [
+        250.0
       ]
     },
     {
@@ -5969,7 +6029,7 @@
       "id": "amazon-logitech-g-kablosuz-oyuncu-faresi-siyah",
       "title": "Logitech G Kablosuz Oyuncu Faresi – Siyah",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/Logitech-LIGHTSPEED-Kablosuz-Programlanabilir-Bildirim/dp/B07CGPZ3ZQ?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-7f77d60e3a7c44ec",
+      "url": "https://www.amazon.com.tr/Logitech-LIGHTSPEED-Kablosuz-Programlanabilir-Bildirim/dp/B07CGPZ3ZQ?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-11a4d369839f06bd",
       "image": "https://cdn4.telesco.pe/file/fyyQiGRu_4IUmR_318hLTSgNIRzQi7BP_sFRqBGFHQDxi23f61ZZCqNgcHKvf9sl3xMVCTRVGGvbXNfb6p4aqUySaY8xjIksze-bgRfNY1hMxNglvB4cFal0c0erdL9uXoL5LPN2h4fsHrwJ8NmLM58A6wyhyBxNVmuPU-RmXGV8vDo9kPg6GHyrgcLn2d-9CvF431krqLGKhsnLDnhLtyqF1i6SryFpw-sj-HP93hWLv7rewgbGotnDm6VQZhmxwJO3t0e5qvH2h3ts3jDWu81C7Ns1vQ3Rif3ol1A2XCpG7C-fTmomk9EsKLLP-xu9Jy-5ImKFOlbi9o1T6XPFFg.jpg",
       "price": 1549.0,
       "low180": 1549.0,
@@ -7129,7 +7189,7 @@
       "id": "amazon-1-569-tl",
       "title": "1.569 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FK2HSDCK/ref=cm_sw_r_as_gl_apa_gl_i_dl_F7RMTG5HRCJCEFPPAC2R?btn_type=ss&btn_ref=srctok-66059fe4c6590959",
+      "url": "https://www.amazon.com.tr/dp/B0FK2HSDCK/ref=cm_sw_r_as_gl_apa_gl_i_dl_F7RMTG5HRCJCEFPPAC2R?btn_type=ss&btn_ref=srctok-49b0a44304cadf8f",
       "image": "https://cdn4.telesco.pe/file/T1tXdO1QCmb44RIxv302dF5t0VYPydhYHlO35QtrsNtkjtowhvg_vl6BHorUE3C7LohlEyKc7wfmQZ_gx7Is7ezU5jR2Rmh6z5ILX8etTgyOL3U2QipSqORCA64jLR6iZWFEf8nh5JPnyMlsDgjzwp3gK7OmCrdW1blLG5t7eWkx4zRYDIyPP4KuvJgpSznEd1ATzpZ0Yc3GxLJ-oQtZrki6YPbDg_ylA3iV8dNKxpvpXdUYHsHxl0ZUdjB8KnG3fhmrqhHm9Itmog3LHip_pXacH0tRuRtebxQB_3VXOqr4m2b2rnkmuGOz6HdyBRwgNCpQWycCBXmUxj4bQIulBw.jpg",
       "price": 1569.0,
       "low180": 1569.0,
@@ -7149,7 +7209,7 @@
       "id": "amazon-68999",
       "title": "68999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-6d1b29301e4b0566",
+      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-611ba909d489e3f3",
       "image": "",
       "price": 68498.0,
       "low180": 68498.0,
@@ -9369,8 +9429,8 @@
       "id": "amazon-karcher-wv-1-plus-şarjlı-cam",
       "title": "Karcher WV 1 Plus Şarjlı Cam Temizleme Makinesi",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H/ref=cm_sw_r_as_gl_api_gl_i_SM4E5MN2E7SAHHFHA90V?btn_type=ss&btn_ref=srctok-72e969fc357a3e8f",
-      "image": "https://cdn4.telesco.pe/file/Z3jmo7xlM4Gdz8-XqemlZ3MYIzlM7wX1xG1zXBEmeZNuL2mgc3ncrBrDkvYab-EjAjmxUEVviNtxJ8K97JN3FJF0J0fNOGOECKAToKyKer0FtC6yaV_G9fL4SXopYhtDwEyFS5-jGGPD2yqVOMDLSUItwqEu7C13Wk4O4eNy5tNg1PSfR5k-RNilU7E02xDQI-0tjvt73rwML5wZ4Fr85snp5__LSWcvFVjhNlv0_VM7ELfQ7QwvBiyxgB63wn772VAGP2QVK1gt-eu5UJhBIQU470cu4O8z5WXPmjx6x8yWY_CjZWWXH6-qADawc5CjmFzOFIBtz286mx6BPDFNAA.jpg",
+      "url": "https://www.amazon.com.tr/dp/B0CQTG8F4H?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/s2I5m5WtxYOAcbOoOilcZ3Z9qXVv9zuJaWNgBXsfo8XGwC-_cJqsXYVk5-9A-9AbS5_jhtfJsIEoVVNzRSpJGTPXfsvoG_r20KZp9sz7CFwqZSB6-sfeoae1daqL8tV3XUwl7xAdwSIHFwvS8LH1Op-oeuJYZxMfoPAposCdKF71y9wVzHfma5p_i4Gl1-nQoXTg5sRIO_tC073YQPHRkHAlDBT7uB3nC91f8XXfI0EIKIRkAmztA9phyP6GsejPah3WpdATzSa5TUqddKUDUBUsrEqJ1l6erRU3OvXy_dLSzePcU79274pEUfFsvvsSY5uL5lBqxeI5hgcivhN3BA.jpg",
       "price": 1934.0,
       "low180": 1934.0,
       "avg180": 1934.0,
@@ -9389,7 +9449,7 @@
       "id": "amazon-kioxia-transmemory-u301-32gb-usb-bellek",
       "title": "KIOXIA TransMemory U301 32GB USB Bellek",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B088PCYBBJ/ref=cm_sw_r_as_gl_api_gl_i_dl_VN8YQF0TW8AMTMSWMGME?btn_type=ss&btn_ref=srctok-17cf3a1d9b46ac57",
+      "url": "https://www.amazon.com.tr/dp/B088PCYBBJ/ref=cm_sw_r_as_gl_api_gl_i_dl_VN8YQF0TW8AMTMSWMGME?btn_type=ss&btn_ref=srctok-01a9502a819daf66",
       "image": "https://cdn4.telesco.pe/file/oDpQZz4rEqcIWabmlhbnvisGkGrkfUSCFHFeqB-VNzuipvxxl_KPjpOc8j07RGYIIpBvgRfwkgGOPr_3LmsSgTZ07jQ-HDCe-jbTi-7Fgf-Y9f1ghsXSZLEnmqAXVmCDSaEbP4Y5dWh2fB97VNf0Nx6upTaktJe-Gntfgf0I8cil8q8bqX1C-OlWddVSzshdEyLtHithfFUO5wY4_2JBRaF-Ggk9ShTQGr-5iM0teqiTFPcoif_2hc8SbUKuX5x5bS5CnVWz755QLmlVJD0NP6wV6vxbu1a09zGKy3RTBOaNRaH29r3K37UEi4-wF6Vt5WRjB08-OJFAorSwTgLXgw.jpg",
       "price": 199.0,
       "low180": 199.0,
@@ -9409,7 +9469,7 @@
       "id": "amazon-stanley-the-iceflow",
       "title": "Stanley The IceFlow",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/Stanley-IceFlow-Twist-Termos-%C5%9Ei%C5%9Fesi/dp/B0FLDJVHXV?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-3a7325618aa37729",
+      "url": "https://www.amazon.com.tr/Stanley-IceFlow-Twist-Termos-%C5%9Ei%C5%9Fesi/dp/B0FLDJVHXV?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-0f9fe25be01a9ab7",
       "image": "https://cdn4.telesco.pe/file/Wn6njE9VkF1W1QmZeZ7vXmO3X0H8dZ35Nho8NjXe9CpV6csamHfkwbsa9dujHave_AhMxQT8fi-IO4rF0DjUMilCD-NWu2mmUWJkzVwKVm7OGlAE310_0ily0F2dwKg0pKHG8qHfmP7vu7YQ7Debjw1tZf_Yd4AtnrGE80v_xDzOxb3IY8qkRRJ9BtSMO3XoUlhZVFiPDsS2T18EI3ZP7mG2UX9nZVeLtUHi6mu9mQJ6g_ARQ2gs3qRN6mUsp5s1k2aNg-hlIZcQmuIBF877R2sDc4qSinG0qHv-bjUzXFxLrw0JxV8iW_-VR1krsujlZMo--Rs-C36_bw2ZQq7yUA.jpg",
       "price": 334.0,
       "low180": 334.0,
@@ -9429,7 +9489,7 @@
       "id": "amazon-230561",
       "title": "230561₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H2F7T9NH?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-4036cb089955d16b",
+      "url": "https://www.amazon.com.tr/dp/B0H2F7T9NH?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-185e6cec113aac9f",
       "image": "",
       "price": 2200.0,
       "low180": 2200.0,
@@ -9449,7 +9509,7 @@
       "id": "amazon-amazon-10-000-tl-ye-1",
       "title": "Amazon 10.000 TL'ye 1.000 TL İndirim Kodu (Mobil Uygulamada Geçerli",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-31c1207ea6a96e5a",
+      "url": "https://www.amazon.com.tr?btn_type=ss&btn_ref=srctok-6a5d14e2aaabc5e3",
       "image": "",
       "price": 1000.0,
       "low180": 1000.0,
@@ -9529,7 +9589,7 @@
       "id": "amazon-philips-8000-serisi-aqua-plus-kablosuz",
       "title": "Philips 8000 Serisi Aqua Plus Kablosuz Dik Süpürge",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6/ref=cm_sw_r_as_gl_api_gl_i_dl_PXX3ZNCF5FBS4EYABQHN?btn_type=ss&btn_ref=srctok-152b11154d35cb88",
+      "url": "https://www.amazon.com.tr/dp/B0GQTR43D6/ref=cm_sw_r_as_gl_api_gl_i_dl_PXX3ZNCF5FBS4EYABQHN?btn_type=ss&btn_ref=srctok-78f97a33011e8ed8",
       "image": "https://cdn4.telesco.pe/file/KZKnWHrSTitqFshVGCtr_c1uhaemNW6vu6UbTCg5yiC_M1XivyYa2THqlP6ddyM0jsv_3izA8p5tlSn9r2rwzwJu3I3IE4gEzFmmKDtRf0LxfGB5D_B2KxocWBV0MkgoyU3bDqLZUcXzK6LGM-eahErnqelT8ea8qkAukU6cUgmeyv-670oo8z2dFo1edIu6Tyx0ZQf68hwrj5FUctWa-RjIrQ2XbY0SHSbQKRE_urFc-b4QMubegLJzX8kHEBvVQnUMPKmEuOcgUDLip0r-vfGTj4QhdQmMxeO6uVgx2krD87w2R4RojdN8PqgRwrFsXhLwFD6bZhEV31mRQpio_Q.jpg",
       "price": 13419.0,
       "low180": 13419.0,
@@ -9549,7 +9609,7 @@
       "id": "amazon-philips-6000-serisi-kablosuz-dikey-süpürge",
       "title": "Philips 6000 Serisi Kablosuz Dikey Süpürge, PowerCyclone 11",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DSKXG7WB/ref=cm_sw_r_as_gl_api_gl_i_BZPH5Y2QS5QGQA33XPDY?btn_type=ss&btn_ref=srctok-0c3fb4c29f93da51",
+      "url": "https://www.amazon.com.tr/dp/B0DSKXG7WB/ref=cm_sw_r_as_gl_api_gl_i_BZPH5Y2QS5QGQA33XPDY?btn_type=ss&btn_ref=srctok-124b434e94953b76",
       "image": "https://cdn4.telesco.pe/file/L5ibZoltij1OVBO786lnNzyyjM82PfD3d_haGYgqZ0LJU4JzoeBkawcHbNGt056CuorugbfxHze8zALZtES7uDGYo8PF_Xep6dlHMgKwBdN7c8TApXBxZ5DaIGzFnfaB4pEUZCS0JOQfxuViAG66TcSBAisq8NDUBKyAHdx2KitSNRFtNkMYeo1VhY-Q9gNiiiU2yfkbrKj9_QocH_sM3f2TAhA1xe-mjr5Wnvu4pJWtY7gUrPu2yxQKqW6nPyNFjyLzEf12EnMK14hu08D974uqueme892Fmufs_Of1s2rBUsnCPYLjtRs0MRo35sPM3aeBVJOxkyy3d1kbInnwKA.jpg",
       "price": 9159.0,
       "low180": 9159.0,
@@ -9569,7 +9629,7 @@
       "id": "amazon-fissler-vitaquick-elemental-düdüklü-tencere-6",
       "title": "Fissler Vitaquick Elemental Düdüklü Tencere 6 Litre",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FRNC6BL4/ref=cm_sw_r_as_gl_api_gl_i_X48TW7ZVZC94YJQET2Y2?btn_type=ss&btn_ref=srctok-33ae8be9277938a5",
+      "url": "https://www.amazon.com.tr/dp/B0FRNC6BL4/ref=cm_sw_r_as_gl_api_gl_i_X48TW7ZVZC94YJQET2Y2?btn_type=ss&btn_ref=srctok-42320993747d2d2e",
       "image": "https://cdn4.telesco.pe/file/nwbVqCPI1Z7vdoNAKOpKt_Xo8T78Bfyio-aj9C9tRohkQTdwtknb7GVwEdkFu1BfEbaTOtfoWeVjZtBfupW7rHmpXYIBfMTOFqz2FGBokCmNSEjY1r5c8mvCJEXGwt5CIJ5ww-ctxKSbM0a_aJO3msVylUWkI3NYMK4mPLjdZn15E7tjG0fI4dN1W6B1WVjqgJbWWw3yO-lRnOrQmxTm1yubNCFaEL_AZqQIp4uIbKogMy-ZCcUJ2DNNLCnQuCdUuDv7AskDZeGJf1hKRv65kzdI8iaiRJRasQzhiKHDzfTmt2fVDX_97N7HZ7XhTv3F1i0ldyWDAqjiAfzhUOW7Sw.jpg",
       "price": 10419.0,
       "low180": 10419.0,
@@ -9603,6 +9663,26 @@
       ],
       "history60": [
         166.0
+      ]
+    },
+    {
+      "id": "amazon-lego-speed-champions-visa-cash-app",
+      "title": "LEGO Speed Champions Visa Cash App RB VCARB 01 F1 Yarış Arabası 77246",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0DHS9JVGJ/ref=cm_sw_r_as_gl_api_gl_i_dl_YR1MFGX0SZGEQAK58JHN?btn_type=ss&btn_ref=srctok-00582c94972ec03b",
+      "image": "https://cdn4.telesco.pe/file/FnGfcDRq0VCH1QpN5ny7sTxQfmeMP9KQQHxytbCWlDuyCIk2Yi_ederjkHM_PRcLvQ-jQTkbpmMIpMl-ReF_BELcUuQBRFkslG3c5mMbGnVbKtmE5KVC7ccc31JLKXvIYjZXWSjabDtho4PU_0POa-DlxUM5OztZVrZJ7wpcEhliQ4EIIsGhMy4kZf7OVU9dXsUt6exmjyTu9vRmthYgNq7e72X_EDDYTMvfA4Z-q7k5ltjnCEP-zvVb58WiY6-8zFPgyIEnCebCQKQRtie6pidTaPKFJLYvovY5VV4GouoDvKDgH7ZKAm_ROlnhKt2bCYpI7xA9C8hBmnxznBZvQQ.jpg",
+      "price": 789.0,
+      "low180": 789.0,
+      "avg180": 789.0,
+      "isLowest180": true,
+      "low60": 789.0,
+      "avg60": 789.0,
+      "daysTracked": 1,
+      "history180": [
+        789.0
+      ],
+      "history60": [
+        789.0
       ]
     },
     {
