@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:55:34.120949+00:00",
+  "updatedAt": "2026-12-18T09:34:55.807842+00:00",
   "deals": [
     {
       "id": "amazon-sirma-doğal-maden-suyu-24x200-ml",
@@ -231,7 +231,7 @@
       "id": "amazon-adıdas-terrex-rockadia-m-erkek-outdoor",
       "title": "Adıdas TERREX ROCKADIA M Erkek Outdoor Ayakkabısı KJ0410",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/Ad%C4%B1das-ROCKADIA-Outdoor-Ayakkab%C4%B1s%C4%B1-KJ0410/dp/B0HQTWWW4G?__mk_tr_TR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1MYZ8U4FOZBT4&dib=eyJ2IjoiMSJ9.XOsOGJc3ADhvAqdCYA503DNNORdYQSRC86b3x3TWiSdsy4nS6SuCIhOLom94qn26-M1UpvFqsX29CY03M7OI7VERgkQGRewTvb9PhM4OwAo.ZiB2UCipJhi2mBf0HA-mwAzMBSAlk8SdtZDUpZaQNME&dib_tag=se&keywords=Ad%C4%B1das%2BTERREX%2BROCKADIA%2BM%2BErkek%2BOutdoor%2BAyakkab%C4%B1s%C4%B1&qid=1797489200&sprefix=ad%C4%B1das%2Bterrex%2Brockadia%2Bm%2Berkek%2Boutdoor%2Bayakkab%C4%B1s%C4%B1%2B%2Caps%2C208&sr=8-5&th=1&psc=1&btn_type=ss&btn_ref=srctok-3df1fd194874fe13",
+      "url": "https://www.amazon.com.tr/Ad%C4%B1das-ROCKADIA-Outdoor-Ayakkab%C4%B1s%C4%B1-KJ0410/dp/B0HQTWWW4G?__mk_tr_TR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1MYZ8U4FOZBT4&dib=eyJ2IjoiMSJ9.XOsOGJc3ADhvAqdCYA503DNNORdYQSRC86b3x3TWiSdsy4nS6SuCIhOLom94qn26-M1UpvFqsX29CY03M7OI7VERgkQGRewTvb9PhM4OwAo.ZiB2UCipJhi2mBf0HA-mwAzMBSAlk8SdtZDUpZaQNME&dib_tag=se&keywords=Ad%C4%B1das%2BTERREX%2BROCKADIA%2BM%2BErkek%2BOutdoor%2BAyakkab%C4%B1s%C4%B1&qid=1797489200&sprefix=ad%C4%B1das%2Bterrex%2Brockadia%2Bm%2Berkek%2Boutdoor%2Bayakkab%C4%B1s%C4%B1%2B%2Caps%2C208&sr=8-5&th=1&psc=1&btn_type=ss&btn_ref=srctok-53fd13e6624aad92",
       "image": "https://cdn4.telesco.pe/file/U8dmmvNdl5ZbHfxJbtAVe92vFoM_6MMdUDVLrTf3xL9jUNyP7VnisE8J1yV6kJTf2Lv6ILFPkEF_P1z5r107Mo2gowy0tBXxDg-jMM0V0IV5uHNuh55AVqY_4GMZ8dF0ym362PtPNzN5sjN7f_8HmeCrmi74MDtjeegB8LENxlrY24PE758LaLswRnNKDK8rZutADucrF4UsjFLufbbXLjPCmRKAhAVvKLGlMtVcervYaa_X_tgk9bUbqCqoeJVqDgLtd-4ySdVzzH1e5iOZxMtvpdDo9t2DUjl-8N-Oyp2vYJSDDBq6N_sM2oP0bmAuk2hea738ZfsHEB88To8M5w.jpg",
       "price": 2771.0,
       "low180": 2771.0,
@@ -827,7 +827,7 @@
       "id": "amazon-274999",
       "title": "274999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN88H44S?_encoding=UTF8&dib=eyJ2IjoiMSJ9.SoIqu3oXBAirWEEi49fS3joYRBZJzy5Kt3r8WTLvgFeZHW7-L4qFJYv36WgkP6DXRoI3s8aB2uEUt7fqKutp2hfH7v_M39oLXMZepZvEY3A.4QdmXO5hnquMqt4MARaEUS80_fNCYbCiCvNwevVaJks&dib_tag=se&keywords=gaming+laptop&qid=1794830917&s=computers&sr=1-78&xpid=nKXREZForWAJF&btn_type=ss&btn_ref=srctok-00b30b4eabae9f21",
+      "url": "https://www.amazon.com.tr/GIGABYTE-AORUS-MASTER-Gaming-Notebook/dp/B0HN88H44S?_encoding=UTF8&dib=eyJ2IjoiMSJ9.SoIqu3oXBAirWEEi49fS3joYRBZJzy5Kt3r8WTLvgFeZHW7-L4qFJYv36WgkP6DXRoI3s8aB2uEUt7fqKutp2hfH7v_M39oLXMZepZvEY3A.4QdmXO5hnquMqt4MARaEUS80_fNCYbCiCvNwevVaJks&dib_tag=se&keywords=gaming+laptop&qid=1794830917&s=computers&sr=1-78&xpid=nKXREZForWAJF&btn_type=ss&btn_ref=srctok-03f090a5fb7a13c3",
       "image": "",
       "price": 2200.0,
       "low180": 2200.0,
@@ -1099,20 +1099,22 @@
       "id": "amazon-schoner",
       "title": "SCHONER",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0H4NB753C?btn_type=ss&btn_ref=srctok-751501f08d7fd550",
-      "image": "https://cdn4.telesco.pe/file/m2toqlgEwt0xEIcUIJFzluGLvSsgJP9-z24-WOUjEk_4UHpzf0lat-8af2P2CwxYdGT2wPYNWBn4kfejWAlTdcm1vQxD634bRr_N8zChMqYDBf6yx1-1Vb1dm8Dga-en0-Wglx6gErBRpGw-vNrgxgmlNIctwo0E799oS7PuAgTImiYyhJnw7ovTwedODeg_7K5KB9zjIjQEZXYMSPSa5hsqJQrjSdFJP6Y4Kxg45Qb13kTot9SCGCCFXrXomuFBxXIaDR7jf4g6RJ75EfQ3SAjO6F83CV6lgyfSPVSsuRgt517XpBrMtHOV8RMieEzQnoyNBQY2G38j8qZ3CbiMtQ.jpg",
+      "url": "https://www.amazon.com.tr/dp/B0H4NB753C/ref=cm_sw_r_as_gl_api_gl_i_dl_GBH2B9QCP95W0WGZPFWD?btn_type=ss&btn_ref=srctok-300ee8c45a137a4b",
+      "image": "https://cdn4.telesco.pe/file/k9UjfSydXY9F9hq8mZCDHlL4ZzLSDDd70tLjAV05erE9hhhNjpDRNDt3mAwt0166E7Nx16RrjZC57FbFaD13KxJKTUAFkKJU0GNHMEeZh7fJiC7g_lQtgFFOlCw--HbTOc4Y_CvZ585PLiqDCSLk3t3S_wlveEp77Y2iK1lfXsh2m_3o_Esb68lH5z6K-gdqF-C3GJ0gYnbGd26a_XpZIOouKtH1x-oHXf5RWCyIeQGAjZRaW3uCAHTRfZiEwzxZ2d7tJCWW_xNCkbfNbJy2ZNd-MSkBIKCr5LysAhMbDR7HahnZ58NadUXT3fvHOZQ4aBGg9XRRRkcvH_bO6BkhiQ.jpg",
       "price": 9999.0,
       "low180": 9999.0,
       "avg180": 9999.0,
       "isLowest180": true,
       "low60": 9999.0,
       "avg60": 9999.0,
-      "daysTracked": 2,
+      "daysTracked": 3,
       "history180": [
+        9999.0,
         9999.0,
         9999.0
       ],
       "history60": [
+        9999.0,
         9999.0,
         9999.0
       ]
@@ -1387,7 +1389,7 @@
       "id": "amazon-stanley-iceflow-flip-straw-pipetli-termos",
       "title": "STANLEY IceFlow Flip Straw Pipetli Termos 0,89 Litre – Beyaz (Frost)",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FB8TK8JK?smid=A1UNQM1SR2CHM&th=1&btn_type=ss&btn_ref=srctok-701791fd404e94c2",
+      "url": "https://www.amazon.com.tr/dp/B0FB8TK8JK?smid=A1UNQM1SR2CHM&th=1&btn_type=ss&btn_ref=srctok-5def46de5003be24",
       "image": "https://cdn4.telesco.pe/file/AA1RUqKxPmjiXg8Z9qLOyELfOB-rr_pKeOTDDK4H-4W88TQffV13qHM5BlxsHM9_aZgfUaAwkWO80nHQjor7NpzAFfXOH4MdhbE6vnjEV8qCsbolEGaSaP7ZdJQ6-XUsDTsf5BTDzcCOVy5_rl-HWR4k3z_7l-EP200FBdvZgM1vABGFdAGkJ6KK0iuJhxdYXo5e0wVpSVN4fgdEUkFyMVuuWL7p302tEDaL1Qwqz0bV_UPphsTfWd6IIJEHXrH4qa-wqzaJY4_vnmLd7GOLm5jNo9awR79c05SlrIa-n4abvsz8PAVhWAXu4hEZuweoZ2Pcqrh8gCwdPq-bUzHZwQ.jpg",
       "price": 1341.0,
       "low180": 1341.0,
@@ -1520,7 +1522,7 @@
       "title": "Dijitsu 58 DQ 33000 58\" 146 Ekran UHD Google Smart QLED TV",
       "store": "Teknosa",
       "url": "https://www.teknosa.com/dijitsu-58-dq-33000-58-146-ekran-uhd-google-smart-qled-tv-p-100000059588?pfx=%7Btransaction_id%7D",
-      "image": "https://cdn4.telesco.pe/file/qP7tN7nM0CiOFXoSf45-3t5noMf8LVdZYmSecK79-Uaf_Shi8KVmWHJuCqfy6GaWP3xmokmVjh0rOsv6LUgEkCun98c_hNpHOUarZ13qdfng9nqUntRk8nCY7IxdZRwd50B_syjbskQxmylHZJnNUzilblqw_pI8cn4XyQyNP3zvEyal9zdoXoRArhzysX3H9E63D8rtDBQGcf6DpoLhiS1TCLVp0b3gUjP8git-bSY5klqcjC8AdDP6aqluItBPUMgGVNmdgdi_X1HFkGs1fPKMl_QwHnRPArCrqhbkWPPDjvcV2EknqtX3tcY7TxGM-YgM3z9NODciEwzmEgWpqg.jpg",
+      "image": "https://cdn4.telesco.pe/file/kg-VejeE8o5aeLMmed4N6CT-NqWJphOaZBNbm0YKFUxPfJU19NtUEJeixH-MrAr0O7Zj6yuEjqwKQFUAGe04LZEHBq4dWo3KucL4z81Gmz0RGcUF8uN7hQvVu9CqlB_45Kmkkq94CR8SFxzhvcXCxW3jHZlaMYGGOz49J4zuo84KnSSIPNoY28vy0rph-sdjRMp56Z3tNiOS37r0o6M2Ajl01-lliFRl747veJSm6e01eeVRH1ETJZ_XXom6Z4A6o5CkCb87y_CylMoIs5xAogS2wuFBQDVYre0onPyWCB7BLBJ2JMODbVoYOgYroIKpvRjEdi4lD00TL3rxhRdzNA.jpg",
       "price": 12157.0,
       "low180": 12157.0,
       "avg180": 12157.0,
@@ -1859,7 +1861,7 @@
       "id": "amazon-stanley-quencher-h2-0-flowstate-tumbler",
       "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli Termos Bardak 1.18 Litre",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0CNTT6QNP?btn_type=ss&btn_ref=srctok-205662cc49460995&th=1",
+      "url": "https://www.amazon.com.tr/dp/B0CNTT6QNP?btn_type=ss&btn_ref=srctok-2eec5d7afd46b437&th=1",
       "image": "https://cdn4.telesco.pe/file/Nm-J1aN1igI0JVbXZvVJFQobz2sl8f2RkxOw8R-WQJA-17Br2YRsYzKpuK-5gzBR_7XCTGQqa8B5oQp8IP2mb81LLEs93re1z5Pu_tRh4UixcgqBOAsozYA0DKEa3U-xbsMPwM7EdngRpwpSkqReOS4qquKTx6nMM7RCgUZ48jwWvWubV4UwVr2gp9Le4VA1kIzP5Vb4LtDGF1Jq0aDLNG-gWelRN2hrni8XqirZfqa_UrtUWILjA1BKMvuWqPee4cpnqfskv96626uXoS-zqxQD6tiZ1COuK29rOGIy_YMz7DIo4y0UpLSy1xM7pWk0E7_vgHYCyUmUpx6F1wCmag.jpg",
       "price": 1199.0,
       "low180": 1199.0,
@@ -5819,7 +5821,7 @@
       "id": "amazon-logitech-g-kablosuz-oyuncu-faresi-siyah",
       "title": "Logitech G Kablosuz Oyuncu Faresi – Siyah",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/Logitech-LIGHTSPEED-Kablosuz-Programlanabilir-Bildirim/dp/B07CGPZ3ZQ?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-073398fbce755d61",
+      "url": "https://www.amazon.com.tr/Logitech-LIGHTSPEED-Kablosuz-Programlanabilir-Bildirim/dp/B07CGPZ3ZQ?sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1&btn_type=ss&btn_ref=srctok-289673318ecc85b5",
       "image": "https://cdn4.telesco.pe/file/kQ9lljN9_p9zrrc8nksLnauWLMmlrdDYmrVDStU2lDKZYVoKugwm8NTX395bdcSXex7SbaLe43eG4q91KUXiMT2YcZexb8odRVvxeSh6cFzhVD6yDgICAPn-9MoQXcePUuLqMnOhQB4OCcvQ9BNFz2_IYtNM5_ZOr7esQecqBb9sRAmwfyc2e27teDXhoJOO3rSMSrbgxU6pbuneL0ycVJO4xAaObdo8Yoq1KkbobkoVXCnrgXD7RUyN5Mg_tPMUuW0VxN4vwE2nE01F8-R3LfHdcR6fCOaKBKiyNhMYnCQC2qqgiRyOmNzdl0kVeRgTelQw1EmXnpHHgqUWLLal1g.jpg",
       "price": 1549.0,
       "low180": 1549.0,
@@ -6979,7 +6981,7 @@
       "id": "amazon-1-569-tl",
       "title": "1.569 TL (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0FK2HSDCK/ref=cm_sw_r_as_gl_apa_gl_i_dl_F7RMTG5HRCJCEFPPAC2R?btn_type=ss&btn_ref=srctok-11284ba6dc2deb62",
+      "url": "https://www.amazon.com.tr/dp/B0FK2HSDCK/ref=cm_sw_r_as_gl_apa_gl_i_dl_F7RMTG5HRCJCEFPPAC2R?btn_type=ss&btn_ref=srctok-4a05770927251d13",
       "image": "https://cdn4.telesco.pe/file/bdJh8uQ2NFWhGavrzX5y3Jric-8i_EKyHKofMsf14i4coqp57tKF5OMgakTBSuoBhhg9RTw7WKmNwBCT03pPA3dPWKdyQiA3Y_4-ggFYUR-kzMg-dufIYsjwf2Int0ou4qF9yri-E66C2J8tXb137YJDyAdqG2tgTybJFvJXe1lFz7pSGLZweu8CTPB8xK3EP1kFbDuym_se0cU4GAN0YLkfGMBCjoQjTdEtjd-1fUx5uicVUO-7FEuHx_Qn_PzkOMdk58DWNYV1Hx9ZcMWDUPZNzNcORXh3MGN0iQnDfGKOdUzjreUhQTabMpHKFRgqnBufHNLAtnn8fSD-nmr6uw.jpg",
       "price": 1569.0,
       "low180": 1569.0,
@@ -6999,7 +7001,7 @@
       "id": "amazon-68999",
       "title": "68999₺ (",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-0fb14ed47a18f90e",
+      "url": "https://www.amazon.com.tr/dp/B0HD1G6FNQ?th=1&psc=1&psc=1&btn_type=ss&btn_ref=srctok-49f3de6403cf8e03",
       "image": "",
       "price": 68498.0,
       "low180": 68498.0,
@@ -9019,7 +9021,7 @@
       "id": "amazon-techfit-baskül-akıllı-tartı-bluetooth-vücut",
       "title": "Techfit Baskül Akıllı Tartı Bluetooth Vücut Analizi -Dijital Akıllı Tartı-Yağ Ölçer",
       "store": "Amazon",
-      "url": "https://www.amazon.com.tr/dp/B0DJDPS77B/ref=cm_sw_r_as_gl_api_gl_i_dl_9PQ84HMZRQ06ENCSGNB6?btn_type=ss&btn_ref=srctok-49b04c41fc01e2c4",
+      "url": "https://www.amazon.com.tr/dp/B0DJDPS77B/ref=cm_sw_r_as_gl_api_gl_i_dl_9PQ84HMZRQ06ENCSGNB6?btn_type=ss&btn_ref=srctok-3c955796f01fee1b",
       "image": "https://cdn4.telesco.pe/file/YcporHnDpq61sncNOvhIr1Ha41BJ7y75VfscxQnhBhTeR7bfrpSPkp-tuePx5SxrOYvIP5TFOpFvTvTD_hLO7-dfV4x1CmkO0fiipuFh0i1ixu76ZPAv7u37KqIx6Kkp8V33Nk6vF7C2EpD-Gx-gwbj34xaMpLuOoRRl5stor6O7eS4YOHuBMXtOiPHFZV2iTRAmNMc53XMDEZpd4KCNAz7DQ7Ss_YvCZ2NwnutqTeorw45htHVByAlT5iWG9msG7LFE5_070i--5rrL0mRvVDyEfpsgKTcc2U2NEyVryu0Z7KceyEEMvqMIyE6NvaW3czpEQLbMEe5PfFvnWAtWYQ.jpg",
       "price": 284.0,
       "low180": 284.0,
@@ -9033,6 +9035,106 @@
       ],
       "history60": [
         284.0
+      ]
+    },
+    {
+      "id": "amazon-urban-care-pink-grapefruit-pamelo-canlandırıcı",
+      "title": "Urban Care Pink Grapefruit & Pamelo Canlandırıcı ve Nemlendirici Duş Jeli, 750 ml",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0CVBF85WX?amp%3Bsmid=A1UNQM1SR2CHM&amp%3Bth=1&amp%3Bpsc=1",
+      "image": "https://cdn4.telesco.pe/file/Jx_ZxOHLUNTE_vlbMpQHsbLB5P35CBEtfWaOgkUZmfzMB51U0uuUBTSqLkh_1UyBOwUUrUNrr4f7Or1JCoVL8-7YliMETzor8HA-eY0deG6zS3wIWuuKs6DwelpRewC6fVCUEzzukZbhzEPSJJ77dQVbeQsFwvNWH_l5AbasUC_3uryCxghmhavohkjfSEULTLUgmpfH-oPVBvMa12CM1Q59kgt7mZ-cuHN3NFiV0kxNTXvY3IQLwG6TA_H55qC7I-L4QDCv_0K9DNqVrciUGyKcSiMr1_n9d_AH4EOc7kMSWupWU3q8lZH49X3JH_c8RCdQsyyPK6QyzMdNUnUNMg.jpg",
+      "price": 70.0,
+      "low180": 70.0,
+      "avg180": 70.0,
+      "isLowest180": true,
+      "low60": 70.0,
+      "avg60": 70.0,
+      "daysTracked": 1,
+      "history180": [
+        70.0
+      ],
+      "history60": [
+        70.0
+      ]
+    },
+    {
+      "id": "amazon-coverest-38-litre-katlanabilir-silikon-çamaşır",
+      "title": "Coverest 38 Litre Katlanabilir Silikon Çamaşır Sepeti",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0GCG67NYZ/ref=cm_sw_r_as_gl_api_gl_i_dl_Q6ERTHFEKV23B1E0VB6X?btn_type=ss&btn_ref=srctok-1c5834e39181f485",
+      "image": "https://cdn4.telesco.pe/file/c9uw3cE2W6xOhi2d83AOy_EVF-5ryvHEZ_25BoDUlrjqBzMPeV0Njrkv0sZ7_aChZk6LGvTif0fvSWH3TS39Z2Y1o4iVkqaDmf3mmcm6LfyZUmEmorN5Xjuxs6BZ_4bTIaI-nvSzJoliNBH_RSXQh8vvtZdhEHQV5D8s-Cmz0_aFqD3l4R1hU8LBFnoeC-WlGAjAoqEtt2hZNuRqzhTdslTIOk2qiE5JpJ-K7n7GCPs16o6lb6Y06WZkhmlUkrwkqdxQOX7dZf-n8JWQb4VQHnw6EhYAkrNVoE0S-Z4pUfUjdyc8yC_RnioQPj9tmxmvhr5mH2MBw7M7yw5Wiy0FVw.jpg",
+      "price": 300.0,
+      "low180": 300.0,
+      "avg180": 300.0,
+      "isLowest180": true,
+      "low60": 300.0,
+      "avg60": 300.0,
+      "daysTracked": 1,
+      "history180": [
+        300.0
+      ],
+      "history60": [
+        300.0
+      ]
+    },
+    {
+      "id": "amazon-old-spice-bearglove-erkek-duş-jeli",
+      "title": "Old Spice Bearglove Erkek Duş Jeli ve Şampuan 1000 Ml XL Büyük Boy",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0DW96BZTC/ref=cm_sw_r_as_gl_api_gl_i_dl_087XYD27APF61MEDRJQG?btn_type=ss&btn_ref=srctok-21b9320ae329fee0",
+      "image": "https://cdn4.telesco.pe/file/s6ZL94nru5zeMdvyz-KIPBmm2X5U7np_e1lAhajTabyPmk665GNQmTrkOqI_bIZjcg2QuGDvyti2KVPwp35w84OFl-4E-GIzikotBaMAJT5ZpMW9Yo2e7A7jOV9H5qP9rHsV8Dp7QbTOvBF6OzxbdbS8mkpBDxjDtKRW4PWQQnItXV5qnxGLaTXdh6mwTxaw0BvSChRySAUOcWiYDVxY5v10juPZrbEhiuoNL_J3PZjOFq7D1xPnZ23wKNc2gkPBzMnWZ96tJvQRSPdfK5upMMnyBg9RAqsQGqPVS2qBm3FCJVT22MYkfFi5P7ez865urz_1zbcWG0mLsfpdGS5dDg.jpg",
+      "price": 305.0,
+      "low180": 305.0,
+      "avg180": 305.0,
+      "isLowest180": true,
+      "low60": 305.0,
+      "avg60": 305.0,
+      "daysTracked": 1,
+      "history180": [
+        305.0
+      ],
+      "history60": [
+        305.0
+      ]
+    },
+    {
+      "id": "amazon-serenk-modernist-9-parça-rendeli-çelik",
+      "title": "Serenk Modernist 9 parça Rendeli Çelik Karıştırma ve Saklama Kabı Seti",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0CB4996KN/ref=cm_sw_r_as_gl_api_gl_i_dl_3FWN5RSBVGFQN05FVG6X?btn_type=ss&btn_ref=srctok-45fd7958e769f8e2",
+      "image": "https://cdn4.telesco.pe/file/GFDt79LGT222fTDbAE-ZeibJNeB0h29XNGOgEpParlZgBRd5CakPbDQuO1GnJrHGMh7vLgNuC3s186Z2KyW59fZj7ppz8oVNAOzMbRt-lgoQSKNB3Gi2Jed5J39Jr6dwszrf9LfCVoctJeEghmtLp4d9yhTN2_X2gbEnVsGl5GEFdFRNN371Hr8j6GD2j7lsnxpt49oafRkAnBu8sMsykaFNxc5E_2r5NVCizmAs1sq5roZ9JVOE2EehswzBnnIa_Tj34u_dcqeWUaumxGgxtEmy0bjs9IfmbJZN7sSHaObPHpKj41zGycK4dYQcYlgsSuKHM7XkdyKfv9CNLwwR2w.jpg",
+      "price": 989.0,
+      "low180": 989.0,
+      "avg180": 989.0,
+      "isLowest180": true,
+      "low60": 989.0,
+      "avg60": 989.0,
+      "daysTracked": 1,
+      "history180": [
+        989.0
+      ],
+      "history60": [
+        989.0
+      ]
+    },
+    {
+      "id": "amazon-waterpulse-pro-v580-beyaz-ağız-duşu",
+      "title": "Waterpulse Pro V580 Beyaz Ağız Duşu",
+      "store": "Amazon",
+      "url": "https://www.amazon.com.tr/dp/B0CDFRXF2Z/ref=cm_sw_r_as_gl_api_gl_i_dl_N2H4EP0XVQF6D5NZ1X62?btn_type=ss&btn_ref=srctok-49de5c8e9fd639f8",
+      "image": "https://cdn4.telesco.pe/file/qWjSjThHFj4uq6vf62yy87AKDfZEI54mfEaKsMH-7z0JipVDufPmICgF3BjwK4SnVTqXBMpnp5Mdh1UtgTkL_fiNaNEIjyeou-4mlFB7XngEXhGd8wKGDT9FP8mETYQWiDjwmaB1gD_BJeIFd8GnVAsqBxZZWC3pmSshPozp-9f3Z17yyJ5e3FGzQrgJSxZtOUb80xK5dk9nCc-llqdLVEA7FjR6RDbl55Oe65N1h3WWpyM-61xBBUmw2iYs6YkY8a6HL4US4-RgwLBXdKwLqNfHMf8mpK8NlPNOhQfzStd7-8n_AhQv_8vX3yD9ulrhYD_wfx4qhlGr8ry_IKQGag.jpg",
+      "price": 1299.0,
+      "low180": 1299.0,
+      "avg180": 1299.0,
+      "isLowest180": true,
+      "low60": 1299.0,
+      "avg60": 1299.0,
+      "daysTracked": 1,
+      "history180": [
+        1299.0
+      ],
+      "history60": [
+        1299.0
       ]
     },
     {
